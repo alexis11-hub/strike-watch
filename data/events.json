@@ -1,6 +1,188 @@
 {
- "updated": "2026-11-28T11:20",
+ "updated": "2026-11-28T19:03",
  "events": [
+  {
+   "id": "f44d9a4d5ddfd487",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "A Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale contre les violences faites aux femmes",
+   "summary": "Deux manifestations féministes se sont tenues samedi 28 novembre à Paris, rassemblant 12 500 personnes, selon la préfecture de police.",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
+   "published": "2026-11-28T19:48",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "0f3f182c48202d0c",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Manifestation du 28 novembre : des manifestants alertent sur les effets du gaz lacrymogène sur leur santé",
+   "summary": "Environ 2.000 personnes sont à nouveau descendues dans les rues de Montpellier samedi 28 novembre. Depuis le début de la mobilisation lycéenne et étudiante, de nombreux manifestants disent avoir des effets secondaires dû à l'utilisation des gaz lacrymogènes par les forces de l'ordre.",
+   "link": "https://www.ici.fr/occitanie/herault-34/manifestation-du-28-novembre-des-manifestants-alertent-sur-les-effets-du-gaz-lacrymogene-sur-leur-sante-1218138?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-11-28T19:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "9d3f12d762b0e51d",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Manifestations : 44 500 personnes ont défilé en France contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+   "summary": "Les deux manifestations organisées à Paris, à l'appel des associations féministes auxquelles se sont joints des syndicats, des organisations de jeunesse et des gilets jaunes, ont réuni 12 500 personnes, a annoncé la préfecture de police.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-28T18:47",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "31f59d1da7fbcb29",
+   "zone": "milano",
+   "affects": [
+    "firenze"
+   ],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sindacati base proclamano sciopero generale il 4 dicembre",
+   "summary": "Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_f7dd3b14-00b9-4139-a5c7-4b9ec1853f0d.html",
+   "published": "2026-11-28T18:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "3e4b6343e8284de6",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 28 novembre : 44.500 personnes ont marché samedi contre les violences faites aux femmes et la vie chère",
+   "summary": "La mobilisation de ce samedi contre les violences faites aux femmes et la vie chère a rassemblé 44.500 personnes partout en France, dont 12.500 à Paris, indique en fin de journée le ministère de l'Intérieur.",
+   "link": "https://www.ici.fr/infos/economie-social/mobilisation-du-28-novembre-44-500-personnes-ont-defile-samedi-contre-les-violences-faites-aux-femmes-et-la-vie-chere-1350363?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-28T17:55",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "8d24b9885254f24b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Tant que le patriarcat sera là, on sera là\" : des milliers de personnes défilent contre les violences faites aux femmes",
+   "summary": "Plus de 44.000 personnes ont défilé ce samedi dans plus d'une trentaine de villes, dont Paris, Mont-de-Marsan, Guéret, Lille, Toulouse, Lyon ou encore Marseille, pour dénoncer les violences faites aux femmes dans le sillage de la journée internationale du 25 novembre.",
+   "link": "https://www.ici.fr/infos/societe/tant-que-le-patriarcat-sera-la-on-sera-la-des-milliers-de-personnes-defilent-contre-les-violences-faites-aux-femmes-8431809?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-28T17:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "da0ce5f5e552d232",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "A un banquet du Canon français, à Biarritz, des manifestants bloquent les participants ; des policiers blessés",
+   "summary": "Un rassemblement contre cet événement cofinancé par le milliardaire Pierre-Edouard Stérin a tourné à l’affrontement entre les manifestants qui avaient annoncé un « rempart humain » pour empêcher les participants de rejoindre le site et les forces de l’ordre.",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-un-banquet-du-canon-francais-a-biarritz-des-manifestants-bloquent-les-participants-des-policiers-blesses_6816103_3225.html",
+   "published": "2026-11-28T17:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "e8abadff8a9de23f",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Tirs de mortiers, gaz lacrymogènes, policiers blessés… Un banquet du Canon français tourne à l’affrontement",
+   "summary": "Des affrontements ont éclaté ce samedi 28 novembre 2026 à Biarritz entre des manifestants antifascistes, des participants à un banquet du Canon français et les forces de l’ordre. Malgré les violences, qui ont...",
+   "link": "https://www.midilibre.fr/2026/11/28/tirs-de-mortiers-gaz-lacrymogenes-policiers-blesses-un-banquet-du-canon-francais-tourne-a-laffrontement-13676065.php",
+   "published": "2026-11-28T16:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "63f2c00d6c7c824c",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Albania, migliaia di persone ancora in piazza contro il governo: scontri tra polizia e manifestanti a Tirana",
+   "summary": "Scontri a Tirana fra polizia e attivisti dopo che migliaia di persone, molte delle quali arrivate da fuori, dal resto del Paese ma anche dall’estero, si sono ritrovate sulla piazza Skanderbeg per una nuova protesta contro il governo e con la richiesta di dimissioni del premier, Edi Rama . Otto pers…",
+   "link": "https://www.ilfattoquotidiano.it/2026/11/28/proteste-albania-scontri-tirana-notizie/8586862/",
+   "published": "2026-11-28T16:04",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "8d56e9826945a48a",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "“Albero del Dono” invece di albero di Natale in piazza Duomo a Milano. È scontro, Sala: “Polemica meschina”",
+   "summary": "A Milano anche l’ albero di Natale diventa terreno di scontro politico . A far discutere è il nome scelto per l’abete che dal 4 dicembre illuminerà piazza Duomo: non il tradizionale “Albero di Natale”, ma “ Albero del Dono ”. Una denominazione che ha acceso il dibattito sui social e provocato le re…",
+   "link": "https://www.ilfattoquotidiano.it/2026/11/28/albero-dono-milano-polemica-notizie/8586750/",
+   "published": "2026-11-28T15:16",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
   {
    "id": "7cd4217f943993ce",
    "zone": "fr_national",
@@ -35,7 +217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T02:56",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "8950fd13deaf802a",
@@ -53,7 +235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "e65280cef0c63b02",
@@ -107,7 +289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "303c1d53327765d6",
@@ -161,7 +343,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-26T02:33",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "e1cdbd9ff25bd478",
@@ -2150,24 +2332,6 @@
    "last_seen": "2026-11-08T01:57"
   },
   {
-   "id": "7dd952beea0a4437",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Verucchio, manifestazione con studenti e famiglie dopo i danneggiamenti di Halloween",
-   "summary": "La sindaca Lara Gobbi: \"Pronti a perdonare, ma chi ha sbagliato faccia il primo passo. Aiutateci a prenderci cura di ciò che è di tutti\"",
-   "link": "https://www.sanmarinortv.sm/news/italia-c7/verucchio-manifestazione-con-studenti-e-famiglie-dopo-i-danneggiamenti-di-halloween-a298190",
-   "published": "2026-11-07T10:49",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "8cb3d383365ae103",
    "zone": "fr_national",
    "affects": [],
@@ -2184,24 +2348,6 @@
    "soon": false,
    "first_seen": "2026-11-07T08:43",
    "last_seen": "2026-11-07T19:24"
-  },
-  {
-   "id": "8d621cbc15fa1113",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Call center, settore in crisi. Emergenza occupazionale. In cento rischiano il posto",
-   "summary": "la spezia Tra esuberi annunciati, ammortizzatori sociali e salari sempre più ridotti, è gravissima la crisi che sta attraversando il settore dei call center e rischia di trasformarsi in una vera e propria emergenza sociale e occupazionale. Anche a Spezia sono centinaia i lavoratori che vivono una c…",
-   "link": "https://www.lanazione.it/la-spezia/cronaca/call-center-settore-in-crisi-fee155cb",
-   "published": "2026-11-07T06:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T15:10"
   },
   {
    "id": "7abaf4d9a771867f",
@@ -2222,6 +2368,150 @@
    "last_seen": "2026-11-07T19:24"
   },
   {
+   "id": "b8dbbef190cfc47c",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’interdiction de la vente des mortiers d’artifice, utilisés dans les manifestations et dans certains lycées, prolongée jusqu’au 12 décembre",
+   "summary": "Le gouvernement avait déjà interdit la vente de certains mortiers d’artifice du 14 au 27 novembre, dénonçant alors quelque 6 000 tirs contre les forces de l’ordre depuis le 17 octobre.",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/l-interdiction-de-la-vente-des-mortiers-d-artifice-utilises-dans-les-manifestations-et-dans-certains-lycees-prolongee-jusqu-au-12-decembre_6816139_3224.html",
+   "published": "2026-11-28T19:24",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "c35f8ce7e2457277",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
+   "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
+   "published": "2026-11-28T19:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-20T18:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "d0945d82a83cd3ad",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Chants, danses, orchestre… un millier de manifestants rassemblés sur la place de la Comédie pourtant interdite",
+   "summary": "À Montpellier, plusieurs cortèges de manifestants ont convergé samedi place de la Comédie dès 16 h 15, bravant l’interdiction de rassemblement décidée par la préfète de l’Hérault Chantal Mauchet.",
+   "link": "https://www.midilibre.fr/2026/11/28/mobilisation-du-28-novembre-un-millier-de-manifestants-rassembles-sur-la-place-de-la-comedie-a-montpellier-13676139.php",
+   "published": "2026-11-28T18:58",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "ad2cbb8768964f69",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Banquet du Canon français à Biarritz : sept policiers blessés et des blocages près de la halle d'Iraty",
+   "summary": "Environ 2 000 opposants à la tenue du banquet du Canon français à Biarritz ont manifesté samedi. Des heurts ont éclaté avec la police. Sept policiers ont été blessés, dont un gravement, évacué à l'hôpital de Bayonne. ICI Pays Basque fait le point sur la situation ce samedi.",
+   "link": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/biarritz/banquet-du-canon-francais-a-biarritz-une-manifestation-et-des-blocages-annonces-pour-se-rendre-a-la-halle-d-iraty-9084142?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-28T18:36",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "f9d85ad31873e08b",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "La Cub proclama sciopero alla Scala il 4 e 7 dicembre, a rischio la Prima",
+   "summary": "Per il rinnovo del contratto, lunedì gli altri sindacati incontrano il sovrintendente",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/28/la-cub-proclama-sciopero-alla-scala-il-4-e-7-dicembre-a-rischio-la-prima_471c402f-9494-4d12-9bcd-6fcf6c69d53c.html",
+   "published": "2026-11-28T18:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "41b087bfa1aa0563",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo a Torino, occupata ex bocciofila sul fiume Po",
+   "summary": "Nuova occupazione a quasi un anno dallo sgombero di Askatasuna",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/corteo-a-torino-occupata-ex-bocciofila-sul-fiume-po_ebe8226b-9c60-455c-99cb-e5fc0807e0f8.html",
+   "published": "2026-11-28T18:24",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "5d1c31625058a004",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Torna in piazza Non una di meno: 'Dal governo Meloni solo dichiarazioni di propaganda'",
+   "summary": "È partito il corteo nazionale a Roma. Dall'inizio dell'anno 76 donne vittime di femimnicidio",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/torna-in-piazza-non-una-di-meno-rivendichiamo-il-futuro_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "published": "2026-11-28T17:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "e8653db83b176b32",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
+   "summary": "L'ancien directeur de cabinet de Marine Le Pen a été chargé de coordonner le programme présidentiel du parti d'extrême droite pour 2027. Il est suspecté d'avoir été le destinataire d'informations confidentielles via le ministère de l'Intérieur.",
+   "link": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-28T15:34",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
    "id": "c280ea871a7b06cf",
    "zone": "montpellier",
    "affects": [],
@@ -2237,7 +2527,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
+  },
+  {
+   "id": "406e002c9f246680",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Deux syndicats d'Aéroports de Paris appellent à la grève le premier week-end des vacances de Noël",
+   "summary": "Les syndicats CGT et FO d'Aéroports de Paris appellent à la grève du jeudi 17 décembre au dimanche 20 décembre. Une mobilisation qui intervient le premier week-end des vacances scolaires de Noël.",
+   "link": "https://www.ici.fr/ile-de-france/paris-75/paris/deux-syndicats-d-aeroports-de-paris-appellent-a-la-greve-le-premier-week-end-des-vacances-de-noel-8277374?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-28T11:49",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-28T19:01",
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "1c780176b12069b9",
@@ -2255,24 +2563,6 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
-  },
-  {
-   "id": "c35f8ce7e2457277",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
-   "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-11-28T11:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
    "last_seen": "2026-11-28T11:19"
   },
   {
@@ -2345,7 +2635,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "26177c366adebecd",
@@ -2381,7 +2671,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "a1ee86429b5f9c69",
@@ -2399,7 +2689,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "37c02320062e4269",
@@ -2417,7 +2707,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "4fcf463e9e522c1d",
@@ -2435,7 +2725,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "5004a460dd31471b",
@@ -2453,7 +2743,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "0d1a0e1d075115c9",
@@ -2471,7 +2761,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "c9d976bb4438ab9f",
@@ -2543,7 +2833,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "b9a54953284eae27",
@@ -2561,7 +2851,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "1640bf8b4157d3c7",
@@ -2615,7 +2905,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "d08ca5c9e4b87584",
@@ -2669,7 +2959,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "01109e165d178554",
@@ -2687,7 +2977,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "1b53e303013c6546",
@@ -2705,7 +2995,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "bcb3cb49ed81fc48",
@@ -2723,7 +3013,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "eafbadd951fba9ee",
@@ -3083,7 +3373,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "0f1b4e184a0cd541",
@@ -3137,7 +3427,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "9192fa72bf7f5a98",
@@ -3155,7 +3445,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-26T02:33",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "4d0d345cb156ccba",
@@ -3371,7 +3661,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-28T19:01"
   },
   {
    "id": "cbb02841a13afff6",
@@ -12270,42 +12560,6 @@
    "last_seen": "2026-11-10T11:45"
   },
   {
-   "id": "9824556c0966c1b4",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 7 novembre : la tête du cortège parisien arrive à Nation, la mobilisation en \"net recul\" sur l'ensemble du territoire, selon l'entourage du min…",
-   "summary": "De nouvelles manifestations se tiennent samedi sous haute sécurité, deux jours après une mobilisation nationale de grande ampleur à l'appel des syndicats.",
-   "link": "https://www.franceinfo.fr/economie/greve/direct-mobilisation-du-7-novembre-suivez-avec-nous-cette-nouvelle-journee-de-manifestations_8272010.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T16:04",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "d6d76a0414b0c312",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT Manifestations du 7 novembre : le cortège progresse dans Montpellier… Suivez l'évolution de la situation",
-   "summary": "Deux jours après la mobilisation du 5 novembre, de nouveaux rassemblements sont attendus en France ce samedi 7 novembre. 70 000 forces de l’ordre sont déployées. En Occitanie, plusieurs manifestations ont été...",
-   "link": "https://www.midilibre.fr/2026/11/07/en-direct-manifestations-du-7-novembre-des-rassemblements-dans-plusieurs-villes-de-france-pour-lacte-iv-les-dernieres-infos-13640394.php",
-   "published": "2026-11-07T15:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "7178384a1007f322",
    "zone": "it_national",
    "affects": [],
@@ -12342,42 +12596,6 @@
    "last_seen": "2026-11-08T01:57"
   },
   {
-   "id": "bfba62fa936392a0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Amiens, Rouen, Montpellier... Le point sur les manifestations du 7 novembre en régions",
-   "summary": "Plusieurs dizaines de manifestations sont en cours samedi lors de ce quatrième samedi de mobilisation, pour maintenir la pression sur le gouvernement deux jours avant une conférence sociale avec les syndicats et le patronat, convoquée lundi matin à Matignon.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/clermont-ferrand-pau-angouleme-les-premiers-corteges-et-rassemblements-du-7-novembre-en-regions_8272346.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T15:26",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "174c83633f781ad2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Deux porte-parole des gilets jaunes interpellés à Paris avant leur rassemblement interdit à la Concorde",
-   "summary": "La coordination des gilets jaunes a appelé à un rassemblement sur la place de la Concorde, dans le cadre de la mobilisation contre la vie chère et pour la jeunesse. La manifestation a été interdite par la préfecture de police de Paris.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/deux-porte-parole-des-gilets-jaunes-interpelles-a-paris-avant-leur-rassemblement-interdit-a-la-concorde_8272388.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T15:02",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "759858d0d65dade6",
    "zone": "it_national",
    "affects": [],
@@ -12396,60 +12614,6 @@
    "last_seen": "2026-11-08T01:57"
   },
   {
-   "id": "6dffadfb56f01307",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT, manifestations du 7 novembre : à Paris, la manifestants défilent vers la place de la Nation ; la situation est « globalement calme et maîtrisée », s…",
-   "summary": "Selon l’entourage du ministre de l’intérieur, la mobilisation de ce samedi 7 novembre marque « un net recul » du nombre de manifestants sur l’ensemble du territoire national, « confirmant la baisse observée au fil des dernières semaines ».",
-   "link": "https://www.lemonde.fr/societe/live/2026/11/07/en-direct-manifestations-du-7-novembre-a-paris-la-manifestation-quitte-la-place-de-la-republique-appel-a-la-greve-dans-l-education-mardi_6808254_3224.html",
-   "published": "2026-11-07T14:26",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "0139abeeba03f2a5",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 7 novembre : \"situation calme et maîtrisée\", participation en \"net recul\" selon le gouvernement",
-   "summary": "La coordination des gilets jaunes et les organisations de jeunesse ont appelé à de nouvelles actions ce samedi, pour \"l'acte IV\" du mouvement lancé le 17 octobre. Quelque 70.000 policiers et gendarmes ont de nouveau été mobilisés. Suivez la journée de mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/direct-mobilisation-du-7-novembre-suivez-l-acte-iv-des-manifestations-contre-la-vie-chere-1202790?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-07T14:20",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "ec13d6896ea67474",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 7 novembre : \"situation calme et maîtrisée\", participation en \"net recul\" selon le gouvernement",
-   "summary": "La coordination des gilets jaunes et les organisations de jeunesse ont appelé à de nouvelles actions ce samedi, pour \"l'acte IV\" du mouvement lancé le 17 octobre. Quelque 70.000 policiers et gendarmes ont de nouveau été mobilisés. Suivez la journée de mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/direct-mobilisation-du-7-novembre-suivez-l-acte-iv-des-manifestations-contre-la-vie-chere-1202790?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-07T14:20",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "24641fbdf8ab3104",
    "zone": "firenze",
    "affects": [],
@@ -12466,24 +12630,6 @@
    "soon": false,
    "first_seen": "2026-11-07T15:10",
    "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "1dc1d02e5c9a9c78",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Un nouvel appel à la grève mardi dans l'Éducation nationale",
-   "summary": "L'intersyndicale des personnels de l'Education nationale et l'intersyndicale de la jeunesse appellent à \"amplifier la mobilisation\".",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/un-nouvel-appel-a-la-greve-mardi-dans-l-education-nationale_8272193.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T12:08",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
   },
   {
    "id": "3603bfdee0592ee4",
@@ -12520,42 +12666,6 @@
    "soon": false,
    "first_seen": "2026-11-07T15:10",
    "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "ea8c69148883dec3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Il faut faire des choix financiers\" : au salon Paris pour l'emploi, la hausse du coût de la vie et le niveau du salaire au centre des préoccupations",
-   "summary": "Dans les allées du salon organisé vendredi dans le centre de la capitale, des demandeurs d'emploi témoignent de leurs difficultés à faire face à l'augmentation des dépenses et de leurs attentes en matière de rémunération.",
-   "link": "https://www.franceinfo.fr/economie/emploi/reportage-il-faut-faire-des-choix-financiers-au-salon-paris-pour-l-emploi-des-demandeurs-d-emploi-face-a-la-hausse-du-cout-de-la-vie_8272046.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T10:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "0e8ddacdcdff37c1",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 7 novembre : \"Le gouvernement est à l'écoute\", assure Éléonore Caroit, ministre déléguée chargée de la Francophonie",
-   "summary": "Éléonore Caroit, ministre déléguée chargée de la Francophonie, des Partenariats internationaux et des Français de l'étranger, est l'invitée politique de la matinale de franceinfo, samedi 7 novembre. L'occasion d'évoquer le rôle du gouvernement dans les mobilisations sociales actuelles.",
-   "link": "https://www.franceinfo.fr/replay-magazine/franceinfo/l-invite-politique/le-7-40-franceinfo-du-samedi-07-novembre-2026_8244943.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T10:34",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-07T15:10"
   },
   {
    "id": "f759896d4e53056f",
@@ -12610,42 +12720,6 @@
    "soon": false,
    "first_seen": "2026-11-07T08:43",
    "last_seen": "2026-11-07T22:52"
-  },
-  {
-   "id": "afad03d021f09912",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "‘L’oro blu’ e le sfide di Tiviroli: \"Con noi valore e occupazione\"",
-   "summary": "di Negli ultimi \"diciassette anni abbiamo ridistribuito sul territorio circa un miliardo e mezzo di euro. L’azienda oggi vale circa l’1% del Pil della provincia. Tutto questo è stato realizzato con gli investimenti, il personale, l’acquisto di beni e servizi e il versamento di utili e canoni ai Com…",
-   "link": "https://www.ilrestodelcarlino.it/pesaro/cronaca/loro-blu-e-le-sfide-0aa46b40",
-   "published": "2026-11-07T06:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
-   "id": "781ee064f13656cf",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Bellocchio? Ha causato turbamento fra i canapi\"",
-   "summary": "Bellocchio, che a luglio correva nella Torre, rischia un’ammonizione per un comportamento che, aveva detto anche a La Nazione, non riteneva di aver compiuto. Non pensava di essere responsabile di \"aver posto in essere un’azione di spinta verso il basso rispettando la giusta distanza e creando una s…",
-   "link": "https://www.lanazione.it/siena/cronaca/bellocchio-ha-causato-turbamento-fra-9ac52313",
-   "published": "2026-11-07T06:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T15:10"
   },
   {
    "id": "f9781d76df3675ec",
@@ -12792,24 +12866,6 @@
    "last_seen": "2026-11-09T02:51"
   },
   {
-   "id": "4b24e1cc64c6ac18",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 5 novembre : l’ampleur du mouvement l’oblige… Sébastien Lecornu prévoit une \"conférence sociale\" avec les syndicats et le patronat lundi",
-   "summary": "Entre 575 000 et 1,6 million de manifestants ont défilé jeudi 5 novembre pour réclamer une hausse du pouvoir d’achat. Face à cette mobilisation, le Premier ministre Sébastien Lecornu a convoqué une conférence sociale...",
-   "link": "https://www.midilibre.fr/2026/11/06/mobilisation-du-5-novembre-lampleur-du-mouvement-loblige-sebastien-lecornu-prevoit-une-conference-sociale-avec-les-syndicats-et-le-patronat-lundi-13639210.php",
-   "published": "2026-11-06T09:19",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-06T10:32",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "db872c8164cdd597",
    "zone": "montpellier",
    "affects": [],
@@ -12864,24 +12920,6 @@
    "last_seen": "2026-11-07T19:24"
   },
   {
-   "id": "fa9751adbb9a3f87",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_er",
-   "source": "ANSA 艾米利亚-罗马涅",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Fim e Fiom, 'situazione drammatica' alla Bcs con rischio per 430 posti di lavoro",
-   "summary": "Domani presidio a Milano davanti Assolombarda",
-   "link": "https://www.ansa.it/emiliaromagna/notizie/2026/11/05/fim-e-fiom-situazione-drammatica-alla-bcs-con-rischio-per-430_10a6a13d-3849-4aca-b4c3-4faf46e40ef4.html",
-   "published": "2026-11-05T16:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-06T02:59",
-   "last_seen": "2026-11-07T15:10"
-  },
-  {
    "id": "3df458d7c5184aec",
    "zone": "montpellier",
    "affects": [],
@@ -12934,24 +12972,6 @@
    "soon": false,
    "first_seen": "2026-11-05T17:40",
    "last_seen": "2026-11-08T08:37"
-  },
-  {
-   "id": "4495097fec7e9009",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Infirmière scolaire interpellée à Montpellier : réouverture de l'enquête",
-   "summary": "Le parquet de Montpellier fait savoir qu'il rouvre l'enquête pour outrages et participation à un rassemblement après sommations, après l'interpellation d'une infirmière scolaire devant le lycée Jean-Monnet lundi 2 novembre.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/reouverture-de-l-enquete-apres-l-interpellation-d-une-infirmiere-scolaire-a-montpellier-2546371?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-04T12:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-04T16:41",
-   "last_seen": "2026-11-07T15:10"
   },
   {
    "id": "88f1b3888b96ffe8",
