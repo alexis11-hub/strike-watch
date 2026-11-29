@@ -1,6 +1,78 @@
 {
- "updated": "2026-11-28T19:03",
+ "updated": "2026-11-29T00:35",
  "events": [
+  {
+   "id": "c8e804f3e5cce674",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Manifestations : quelque 44 500 personnes ont défilé contre les violences faites aux femmes et la vie chère, selon le ministère de l'Intérieur",
+   "summary": "Les deux manifestations organisées à Paris, à l'appel des associations féministes auxquelles se sont joints des syndicats, des organisations de jeunesse et des gilets jaunes, ont réuni 12 500 personnes, a annoncé la préfecture de police.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-nouvelle-journee-de-mobilisation-samedi-notamment-contre-les-violences-faites-aux-femmes_8304345.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-28T22:50",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T00:33"
+  },
+  {
+   "id": "af4b9becbe4128bc",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Roma, cori contro il marito di Roccella al corteo sulla violenza di genere. Solidarietà del governo: “Superato ogni limite”",
+   "summary": "“Roccella ce l’ha insegnato, gettarlo nel lago non è reato”. È il coro scandito a Roma , oggi, dalle attiviste di Non una di meno al corteo contro la violenza sulle donne. Il riferimento è al marito della ministra per la Famiglia, Luigi Cavallari , scomparso nel lago di Vico il 27 giugno scorso e r…",
+   "link": "https://www.ilfattoquotidiano.it/2026/11/28/roma-cori-contro-il-marito-di-roccella-al-corteo-sulla-violenza-di-genere-solidarieta-del-governo-superato-ogni-limite/8587004/",
+   "published": "2026-11-28T20:02",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T00:33"
+  },
+  {
+   "id": "db1ee1e2f572f24e",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "strike",
+   "severity": "high",
+   "title": "“Un obbligo essere in piazza contro la violenza sulle donne, soprattutto per gli uomini”: in migliaia al corteo di Non una di meno a Roma",
+   "summary": "La marea rosa che ha invaso le vie della capitale per il corteo organizzato da Non Una di Meno , il movimento transfemminista che quest’anno compie 10 anni, avviene al termine di una settimana che ha visto le attiviste scendere in piazza più volte in occasione della campagna degli Stati generali de…",
+   "link": "https://www.ilfattoquotidiano.it/2026/11/28/non-una-di-meno-corteo-roma-violenza-donne-notizie/8586994/",
+   "published": "2026-11-28T20:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T00:33"
+  },
+  {
+   "id": "c40e0ca52c498050",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
+   "summary": "Deux manifestations féministes se sont tenues samedi 28 novembre à Paris, rassemblant 12 500 personnes, selon la préfecture de police.",
+   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
+   "published": "2026-11-28T19:48",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T00:33"
+  },
   {
    "id": "f44d9a4d5ddfd487",
    "zone": "fr_national",
@@ -35,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "9d3f12d762b0e51d",
@@ -73,7 +145,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "3e4b6343e8284de6",
@@ -91,7 +163,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "8d24b9885254f24b",
@@ -109,7 +181,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "da0ce5f5e552d232",
@@ -145,7 +217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "63f2c00d6c7c824c",
@@ -163,7 +235,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "8d56e9826945a48a",
@@ -181,7 +253,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "7cd4217f943993ce",
@@ -217,7 +289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T02:56",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "8950fd13deaf802a",
@@ -235,7 +307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "e65280cef0c63b02",
@@ -289,7 +361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "303c1d53327765d6",
@@ -2278,24 +2350,6 @@
    "last_seen": "2026-11-09T02:51"
   },
   {
-   "id": "4151e2940c079f09",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "EN DIRECT Manifestations du 7 novembre : près de 5 000 personnes ont défilé à Montpellier selon la préfète de l’Hérault… Les dernières infos",
-   "summary": "Des syndicats, gilets jaunes et jeunes ont manifesté dans toute la France ce samedi 7 novembre, réunissant 146 000 personnes selon l’Intérieur. Un nombre en repli par rapport aux trois précédents samedis. À...",
-   "link": "https://www.midilibre.fr/2026/11/07/en-direct-manifestations-du-7-novembre-des-rassemblements-dans-plusieurs-villes-de-france-pour-lacte-iv-les-dernieres-infos-13640394.php",
-   "published": "2026-11-07T20:05",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-07T19:24"
-  },
-  {
    "id": "5cc5fb39514b4f83",
    "zone": "milano",
    "affects": [],
@@ -2332,40 +2386,40 @@
    "last_seen": "2026-11-08T01:57"
   },
   {
-   "id": "8cb3d383365ae103",
+   "id": "c35f8ce7e2457277",
    "zone": "fr_national",
    "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Que sait-on des effets sur la santé des gaz lacrymogènes utilisés par les forces de l'ordre dans les manifestations ?",
-   "summary": "Ces armes intermédiaires sont soupçonnées d'être à l'origine de troubles menstruels et de divers effets néfastes sur l'organisme. Mais en l'absence d'études épidémiologiques, les connaissances scientifiques actuelles ne permettent pas d'établir un lien de causalité.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/que-sait-on-des-effets-sur-la-sante-des-gaz-lacrymogenes-utilises-par-les-forces-de-l-ordre-dans-les-manifestations_8264093.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T10:33",
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
+   "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
+   "published": "2026-11-29T00:33",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T19:24"
+   "first_seen": "2026-11-20T18:01",
+   "last_seen": "2026-11-29T00:33"
   },
   {
-   "id": "7abaf4d9a771867f",
-   "zone": "fr_national",
+   "id": "2b76ab0e66dcb0db",
+   "zone": "it_national",
    "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
    "kind": "protest",
-   "severity": "high",
-   "title": "Mobilisation sociale : des avocats saisissent la Cour de justice de la République contre le ministre de l'intérieur",
-   "summary": "Plusieurs avocats ont annoncé vendredi 6 novembre leur intention de saisir la Cour de justice de la République contre le ministre de l'Intérieur, Laurent Nuñez, après les violences lors des manifestations lycéennes et la mobilisation sociale contre la vie chère.",
-   "link": "https://www.ici.fr/infos/faits-divers-justice/mobilisation-sociale-des-avocats-saisissent-la-cour-de-justice-de-la-republique-contre-le-ministre-de-l-interieur-5145005?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-06T17:54",
+   "severity": "medium",
+   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
+   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "published": "2026-11-28T23:58",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-06T17:40",
-   "last_seen": "2026-11-07T19:24"
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "b8dbbef190cfc47c",
@@ -2386,24 +2440,6 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
-   "id": "c35f8ce7e2457277",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
-   "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-11-28T19:01",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-28T19:01"
-  },
-  {
    "id": "d0945d82a83cd3ad",
    "zone": "montpellier",
    "affects": [],
@@ -2419,7 +2455,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "ad2cbb8768964f69",
@@ -2455,7 +2491,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "41b087bfa1aa0563",
@@ -2473,7 +2509,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "5d1c31625058a004",
@@ -2509,7 +2545,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "c280ea871a7b06cf",
@@ -2527,7 +2563,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "406e002c9f246680",
@@ -2545,7 +2581,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "1c780176b12069b9",
@@ -2635,7 +2671,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "26177c366adebecd",
@@ -2671,7 +2707,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "a1ee86429b5f9c69",
@@ -2689,7 +2725,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "37c02320062e4269",
@@ -2707,7 +2743,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "4fcf463e9e522c1d",
@@ -2725,7 +2761,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "5004a460dd31471b",
@@ -2743,7 +2779,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "0d1a0e1d075115c9",
@@ -2761,7 +2797,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "c9d976bb4438ab9f",
@@ -2833,7 +2869,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "b9a54953284eae27",
@@ -2851,7 +2887,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "1640bf8b4157d3c7",
@@ -2905,7 +2941,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "d08ca5c9e4b87584",
@@ -2959,7 +2995,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "01109e165d178554",
@@ -2977,7 +3013,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "1b53e303013c6546",
@@ -2995,7 +3031,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "bcb3cb49ed81fc48",
@@ -3013,7 +3049,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "eafbadd951fba9ee",
@@ -3373,7 +3409,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "0f1b4e184a0cd541",
@@ -3427,7 +3463,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "9192fa72bf7f5a98",
@@ -3661,7 +3697,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-28T19:01"
+   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "cbb02841a13afff6",
@@ -12344,24 +12380,6 @@
    "last_seen": "2026-11-08T08:37"
   },
   {
-   "id": "e3278fe7e93e60b3",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Liceali italiani in piazza a Cracovia durante gli spari,messi in salvo dall'ambasciata",
-   "summary": "Una scolaresca di 34 studenti e 3 accompagnatori si sono trovati in mezzo all'attacco",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/07/liceali-italiani-in-piazza-a-cracovia-durante-gli-sparimessi-in-salvo-dallambasciata_381fa448-e9a6-47fd-9747-109b59e9acaf.html",
-   "published": "2026-11-07T20:25",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T22:52",
-   "last_seen": "2026-11-07T22:52"
-  },
-  {
    "id": "dc21b7556cd15ea2",
    "zone": "montpellier",
    "affects": [],
@@ -12414,24 +12432,6 @@
    "soon": false,
    "first_seen": "2026-11-07T19:24",
    "last_seen": "2026-11-08T08:37"
-  },
-  {
-   "id": "dbdc958fde30c939",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Revivez les manifestations du 7 novembre : 146 000 personnes ont défilé dans le calme en France, selon le ministère de l’intérieur, 250 000, selon l’intersyndi…",
-   "summary": "Des défilés contre la vie chère globalement dans le calme et une mobilisation en baisse, mais toujours vivace : des dizaines de milliers de personnes sont descendues dans la rue, samedi, pour montrer leur colère et « maintenir la pression », avant des rendez-vous lundi avec le gouvernement.",
-   "link": "https://www.lemonde.fr/societe/live/2026/11/07/en-direct-manifestations-du-7-novembre-146-000-personnes-ont-defile-en-france-samedi-selon-le-ministere-de-l-interieur-250-000-selon-l-intersyndicale-de-la-jeunesse_6808254_3224.html",
-   "published": "2026-11-07T18:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-07T19:24"
   },
   {
    "id": "ea0e6f37c6f267d4",
@@ -12668,60 +12668,6 @@
    "last_seen": "2026-11-08T01:57"
   },
   {
-   "id": "f759896d4e53056f",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Le ministère de l'Education nationale a-t-il envoyé un mail demandant de signaler les enseignants grévistes solidaires de la mobilisation des lycéens ?",
-   "summary": "Un message a bien été envoyé aux recteurs, le 15 octobre, afin de pouvoir appliquer une retenue sur le salaire des professeurs en grève ou qui n'ont pas assuré leurs heures de cours lors des blocages. Mais ces consignes ne semblent pas avoir été suivies d'effets.",
-   "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-le-ministere-de-l-education-nationale-a-t-il-envoye-un-mail-demandant-de-signaler-les-enseignants-grevistes-solidaires-de-la-mobilisation-des-lyceens_8269187.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-07T07:24",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T19:24"
-  },
-  {
-   "id": "7b4363576de9a00d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Allarme di Cgil e Cisl. Lavoratori preoccupati per il rischio ‘spezzatino’",
-   "summary": "Prima la Cgil, poi la Cisl. Lontani i tempi delle dichiarazioni congiunte sottoscritte da tutte le sigle sindacali, il momento complicato che sta vivendo Banca Mps porta alla luce anche diversità di vedute e soprattutto tempistiche di intervento. Non era per esempio passato inosservato l’intervento…",
-   "link": "https://www.lanazione.it/siena/cronaca/allarme-di-cgil-e-cisl-478fecc7",
-   "published": "2026-11-07T06:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T22:52"
-  },
-  {
-   "id": "0cd0e65e6d164cf1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Consultazione popolare. L’apertura di Pierguidi: \"Se tocca a me, si farà\"",
-   "summary": "FIRENZE Toccasse a Michele Pierguidi indire la consultazione popolare non si tirerebbe di certo indietro. Anche se per il presidente del Q2 vista la natura della questione, tanto per la tramvia per Rovezzano quanto per l’oggetto del quesito popolare, la competenza in materia sarebbe \"comunale, non…",
-   "link": "https://www.lanazione.it/firenze/cronaca/consultazione-popolare-lapertura-di-pierguidi-8d8058f3",
-   "published": "2026-11-07T06:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T08:43",
-   "last_seen": "2026-11-07T22:52"
-  },
-  {
    "id": "f9781d76df3675ec",
    "zone": "fr_national",
    "affects": [],
@@ -12900,24 +12846,6 @@
    "soon": false,
    "first_seen": "2026-11-05T22:51",
    "last_seen": "2026-11-11T06:06"
-  },
-  {
-   "id": "2d8e5fe6d8c114c8",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Fim e Fiom, 'situazione drammatica' alla Bcs con rischio per 430 posti di lavoro",
-   "summary": "Domani presidio a Milano davanti Assolombarda",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/05/fim-e-fiom-situazione-drammatica-alla-bcs-con-rischio-per-430_7c4d8206-0915-4058-b5bf-ef7ac8342d5a.html",
-   "published": "2026-11-05T16:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-05T17:40",
-   "last_seen": "2026-11-07T19:24"
   },
   {
    "id": "3df458d7c5184aec",
