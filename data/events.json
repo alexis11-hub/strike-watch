@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-29T00:35",
+ "updated": "2026-11-29T07:58",
  "events": [
+  {
+   "id": "0d3ef61716309ee3",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Villa Maria, scontro sui tempi di vestizione dei dipendenti. I sindacati: \"Pronti a mobilitarci\"",
+   "summary": "Quattordici minuti a turno per indossare e togliere la divisa da lavoro. Un tempo che, secondo i sindacati, si traduce in oltre 60-70 ore all’anno per ciascun dipendente, a fronte delle 15 che l’azienda sarebbe disposta a riconoscere. È scontro tra la direzione della casa di cura Villa Maria di Rim…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/villa-maria-scontro-sui-tempi-cd84efb3",
+   "published": "2026-11-29T05:29",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
   {
    "id": "c8e804f3e5cce674",
    "zone": "fr_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "af4b9becbe4128bc",
@@ -35,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "db1ee1e2f572f24e",
@@ -53,7 +71,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "c40e0ca52c498050",
@@ -107,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "9d3f12d762b0e51d",
@@ -145,7 +163,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "3e4b6343e8284de6",
@@ -163,7 +181,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "8d24b9885254f24b",
@@ -181,7 +199,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "da0ce5f5e552d232",
@@ -217,7 +235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "63f2c00d6c7c824c",
@@ -289,7 +307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T02:56",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "8950fd13deaf802a",
@@ -307,7 +325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "e65280cef0c63b02",
@@ -361,7 +379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "303c1d53327765d6",
@@ -2368,22 +2386,22 @@
    "last_seen": "2026-11-09T10:41"
   },
   {
-   "id": "8c33626aa954ca62",
+   "id": "2b76ab0e66dcb0db",
    "zone": "it_national",
    "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
    "kind": "protest",
-   "severity": "high",
-   "title": "Trieste, scontri tra manifestanti e polizia dopo i morti al Porto Vecchio. Ma sull’accoglienza anche gli agenti accusano la politica",
-   "summary": "Tre poliziotti feriti, una donna denunciata e una manifestazione per ricordare due giovani morti trasformata in una serata di scontri. È il bilancio di venerdì 6 novembre a Trieste , quando circa 200 persone si sono ritrovate in piazza Libertà per chiedere risposte dopo l’incendio nel Porto Vecchio…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/07/trieste-scontri-tra-manifestanti-e-polizia-dopo-i-morti-al-porto-vecchio-ma-sullaccoglienza-anche-gli-agenti-accusano-la-politica/8564034/",
-   "published": "2026-11-07T14:12",
+   "severity": "medium",
+   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
+   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
+   "published": "2026-11-29T08:26",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-08T01:57"
+   "first_seen": "2026-11-29T00:33",
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "c35f8ce7e2457277",
@@ -2396,30 +2414,138 @@
    "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
    "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-11-29T00:33",
+   "published": "2026-11-29T07:57",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
-   "id": "2b76ab0e66dcb0db",
-   "zone": "it_national",
+   "id": "9b8d39b4cc6aa26f",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
    "severity": "medium",
-   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
-   "published": "2026-11-28T23:58",
+   "title": "Fonctionnaires et salariés de nouveau appelés à la grève mardi pour réclamer de meilleurs salaires",
+   "summary": "Les syndicats accusent notamment le patronat de freiner les négociations salariales qui doivent se tenir.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/fonctionnaires-et-salaries-de-nouveau-appeles-a-la-greve-mardi-pour-reclamer-de-meilleurs-salaires_8305452.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-29T07:51",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T00:33"
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "3bf93cfd6c5724cc",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "À Sainte-Soline, une manifestation dimanche pour protester contre une décision du gouvernement ouvrant la voie au remplissage de la mégabassine",
+   "summary": "Le collectif Bassines Non Merci organise un convoi de vélos et de tracteurs en direction de la mégabassine contestée. Une décision du ministère de la Transition écologique permet à la préfecture des Deux-Sèvres de reprendre la main dans le dossier.",
+   "link": "https://www.franceinfo.fr/environnement/transition-ecologique-de-l-agriculture/megabassine/megabassine-de-sainte-soline/a-sainte-soline-une-manifestation-dimanche-pour-protester-contre-une-decision-du-gouvernement-ouvrant-la-voie-au-remplissage-de-la-megabassine_8304969.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-11-29T07:09",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "00bf7e602a3e212d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Ex Officine Galileo: il 2027 è l’anno della svolta. Centro giovani, ludoteca e 50 appartamenti Ers",
+   "summary": "FIRENZE Per l’ex Meccanotessile il 2027 si preannuncia come l’anno della svolta dopo anni di varianti, progetti naufragati e occupazioni. Nel complesso che ospitò le Officine Galileo, le bonifiche sono concluse e i cantieri procedono rispettando il cronoprogramma. Entro l’estate 2027 dovrebbero chi…",
+   "link": "https://www.lanazione.it/firenze/cronaca/ex-officine-galileo-il-2027-bd0febf5",
+   "published": "2026-11-29T06:14",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "76345782ab50fa61",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Aiuto, abbiamo i ladri in casa\". Anziani lanciato l’allarme nella chat. I vicini mettono in fuga i malviventi",
+   "summary": "\"Aiuto, ci sono i ladri in casa nostra\". Poche parole scritte nella chat di quartiere, mentre i malviventi stavano rovistando nella camera da letto. È la richiesta di soccorso lanciata da due anziani riminesi di circa 85 anni, vittime l’altra sera di un tentato furto nella loro abitazione di via Sa…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/aiuto-abbiamo-i-ladri-in-6ea15c9a",
+   "published": "2026-11-29T06:08",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "de13b9d73333721d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A bordo di uno scuolabus fino a Capo Nord: \"Navigatore vietato, un viaggio unico\"",
+   "summary": "FIRENZE Il clacson del ‘Giallone’ si è fatto sentire alle 10,30 in piazza Duomo, con mezzora di ritardo sulla tabella di marcia. Ma gliel’hanno ben perdonata i fan – una cinquantina in piazza, 168mila sui social – di Lorenzo Raugi e Roberto Failli, in arte i ‘Du Toscani’ , pronti a festeggiare il r…",
+   "link": "https://www.lanazione.it/firenze/cronaca/a-bordo-di-uno-scuolabus-ce41da32",
+   "published": "2026-11-29T05:55",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "0231b37c28bd46e4",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Scatta la magia del Bim Christmas. Oggi si accendono le luminarie",
+   "summary": "Il Natale comincia oggi, sotto le Vele dell’Isola dei Platani. Bellaria Igea Marina accende le luminarie e inaugura un calendario di appuntamenti che accompagnerà la città fino al 10 gennaio. Il primo ritrovo è alle 16 in piazzetta Fellini: a dare voce all’attesa saranno una sessantina di ragazzi d…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/scatta-la-magia-del-bim-c02b858c",
+   "published": "2026-11-29T05:07",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
+  },
+  {
+   "id": "a59415f358ddf2ae",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Torniamo in piazza\"",
+   "summary": "Le stelle tornano a brillare a Santarcangelo. Assente alle urne per due volte di fila, prima alle elezioni comunali del 2019 e poi a quelle del 2024, il M5s è riuscito a creare negli ultimi tempi un nuovo gruppo di attivisti. Una rinascita dopo anni di assenza. Nel 2019 il gruppo dei pentastellati…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/torniamo-in-piazza-19ae1f26",
+   "published": "2026-11-29T04:48",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T07:56",
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "b8dbbef190cfc47c",
@@ -2455,7 +2581,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "ad2cbb8768964f69",
@@ -2491,7 +2617,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "41b087bfa1aa0563",
@@ -2509,7 +2635,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "5d1c31625058a004",
@@ -2563,7 +2689,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "406e002c9f246680",
@@ -2581,7 +2707,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "1c780176b12069b9",
@@ -2653,7 +2779,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-28T11:19"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "34e9e914cb1ed02a",
@@ -2671,7 +2797,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "26177c366adebecd",
@@ -2707,7 +2833,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "a1ee86429b5f9c69",
@@ -2725,7 +2851,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "37c02320062e4269",
@@ -2743,7 +2869,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "4fcf463e9e522c1d",
@@ -2761,7 +2887,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "5004a460dd31471b",
@@ -2779,7 +2905,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "0d1a0e1d075115c9",
@@ -2797,7 +2923,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "c9d976bb4438ab9f",
@@ -2869,7 +2995,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "b9a54953284eae27",
@@ -2887,7 +3013,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "1640bf8b4157d3c7",
@@ -2941,7 +3067,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "d08ca5c9e4b87584",
@@ -3013,7 +3139,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "1b53e303013c6546",
@@ -3049,7 +3175,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "eafbadd951fba9ee",
@@ -3697,7 +3823,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-29T00:33"
+   "last_seen": "2026-11-29T07:56"
   },
   {
    "id": "cbb02841a13afff6",
@@ -12272,42 +12398,6 @@
    "last_seen": "2026-11-08T08:37"
   },
   {
-   "id": "0e557b6579431ab6",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Calo dei dehors in centro, Raffini apre sugli sgravi: “Valutare costi e benefici”",
-   "summary": "Imola, 8 novembre 2026 – I dehors possono continuare a essere una risorsa per il commercio e la vitalità del centro storico, ma per capire come incentivarli occorre partire dai numeri e dalle condizioni in cui operano oggi bar e ristoranti. È la linea dell’assessore al Centro storico e al Commercio…",
-   "link": "https://www.ilrestodelcarlino.it/imola/economia/calo-dehors-centro-sgravi-tx474xek",
-   "published": "2026-11-08T01:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T01:57",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "b023c27576dc1bd6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La riforma sanitaria nel mirino. Il sindacato: “Anziani dimenticati”",
-   "summary": "La Spezia, 8 novembre 2026 – “Non si può governare la sanità regionale come se tutti i territori avessero gli stessi bisogni”. A ventiquattro ore dalla manifestazione contro la nuova riforma sanitaria regionale, è Laura Ruocco, segretaria provinciale di Spi Cgil, a mettere nel mirino il disegno del…",
-   "link": "https://www.lanazione.it/la-spezia/cronaca/la-riforma-sanitaria-nel-mirino-il-sindacato-anziani-dimenticati-pdlwbyhp",
-   "published": "2026-11-08T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T01:57",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
    "id": "891a7793167891fa",
    "zone": "fr_national",
    "affects": [],
@@ -12342,24 +12432,6 @@
    "soon": false,
    "first_seen": "2026-11-07T19:24",
    "last_seen": "2026-11-08T15:35"
-  },
-  {
-   "id": "d398c35599d53913",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 7 novembre : 146.000 manifestants selon le gouvernement, 250.000 selon l'intersyndicale",
-   "summary": "La coordination des gilets jaunes et les organisations de jeunesse ont appelé à de nouvelles actions ce samedi, pour \"l'acte IV\" du mouvement lancé le 17 octobre. 146.000 personnes ont défilé en France, selon le ministère de l'Intérieur, 250.000 selon l'intersyndicale de la jeunesse.",
-   "link": "https://www.ici.fr/infos/societe/direct-mobilisation-du-7-novembre-suivez-l-acte-iv-des-manifestations-contre-la-vie-chere-1202790?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-07T20:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-08T01:57"
   },
   {
    "id": "254f2523acfdfb11",
@@ -12488,42 +12560,6 @@
    "last_seen": "2026-11-12T10:00"
   },
   {
-   "id": "13ab53ad81fdc83c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Malgré l'interdiction de la préfecture, plusieurs milliers de personnes ont manifesté dans les rues de Montpellier",
-   "summary": "Nouvelle manifestation ce samedi aprés midi dans les rues de Montpellier. Malgré l'interdiction de la préfecture de l'Hérault plusieurs milliers de personnes, surtout des jeunes, ont défilé dans le secteur de la place Albert 1er. La police a pour sa part empêché tout accès aux rues de l'écusson.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/malgre-l-interdiction-de-la-prefecture-environ-2000-personnes-ont-manifeste-ce-samedi-dans-les-rues-de-montpellier-2354886?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-07T16:59",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "b92325c1695a8c88",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Torino, in migliaia in corteo contro riarmo e carovita: in testa un trattore",
-   "summary": "Si è mosso intorno alle 16 da piazza Castello a Torino il corteo contro il carovita e il riarmo, con alcune migliaia di manifestanti tra studenti, lavoratori, docenti e agricoltori. Ad aprire la manifestazione, diretta verso via Po e piazza Vittorio Veneto, un trattore degli Agricoltori Autonomi It…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/07/corteo-torino-riarmo-carovita-notizie/8564243/",
-   "published": "2026-11-07T16:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
    "id": "c37e3940fb51c494",
    "zone": "montpellier",
    "affects": [],
@@ -12578,60 +12614,6 @@
    "last_seen": "2026-11-10T11:45"
   },
   {
-   "id": "968908086449bd8f",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Vannacci a Firenze, tensione manifestanti-polizia",
-   "summary": "",
-   "link": "https://www.lanazione.it/video/vannacci-a-firenze-tensione-manifestanti-polizia-ttnxat7d",
-   "published": "2026-11-07T15:56",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "759858d0d65dade6",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "“Non voglio i soldi di chi non mi piace. Ho vissuto 10 anni super povero, in Amazzonia mangiando scarafaggi. Manganellare chi protesta è come curare un mal di…",
-   "summary": "“Io non voglio tutti sotto il mio palco. A me la maggior parte delle persone non piace. Non voglio i loro soldi, non voglio che facciano fila insieme al mio pubblico “. È una presa di posizione netta e totalmente estranea alle logiche del mercato discografico quella che segna la densa intervista ri…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/07/non-voglio-i-soldi-di-chi-non-mi-piace-ho-vissuto-10-anni-super-povero-in-amazzonia-mangiando-scarafaggi-manganellare-chi-protesta-e-come-curare-un-mal-di-pancia-spaccando-la-testa-cosi-gio-e/8564122/",
-   "published": "2026-11-07T14:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
-   "id": "24641fbdf8ab3104",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il 9 novembre Presidio a Firenze per la tutela dei crinali dell’Appennino dal mega eolico ai confini del Parco Nazionale Foreste Casentinesi",
-   "summary": "Arezzo, 7 novembre 2026 – Si svolgerà lunedì il presidio promosso da Tess, Transizione Energetica Senza Speculazione, Comitato Crinali Liberi Londa, Comitati territoriali riuniti dell’Appennino Mugellano e del Casentino in programma il 9 novembre, dalle ore 16 alle 19, in piazza Duomo 10, a F irenz…",
-   "link": "https://www.lanazione.it/arezzo/cronaca/il-9-novembre-presidio-a-firenze-per-la-tutela-dei-crinali-dellappennino-dal-mega-eolico-ai-confini-del-parco-nazionale-foreste-casentinesi-hb390gpx",
-   "published": "2026-11-07T13:26",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-08T01:57"
-  },
-  {
    "id": "3603bfdee0592ee4",
    "zone": "fr_national",
    "affects": [],
@@ -12648,24 +12630,6 @@
    "soon": false,
    "first_seen": "2026-11-07T15:10",
    "last_seen": "2026-11-08T15:35"
-  },
-  {
-   "id": "be015aea8536d6f4",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Vannacci ai contestatori: “Puzzoni e fannulloni”. Tensione all’inaugurazione della nuova sede di Firenze",
-   "summary": "Firenze, 7 novembre 2026 – Centinaia di persone sono scese in strada questa mattina a Coverciano per contestare l'apertura della seconda sede fiorentina di Futuro Nazionale , il partito guidato da Roberto Vannacci . Una mobilitazione che ha coinvolto soprattutto gli abitanti del quartiere, ritrovat…",
-   "link": "https://www.lanazione.it/firenze/cronaca/vannacci-sede-firenze-q3z7kybc",
-   "published": "2026-11-07T11:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T15:10",
-   "last_seen": "2026-11-08T01:57"
   },
   {
    "id": "f9781d76df3675ec",
@@ -12774,24 +12738,6 @@
    "soon": false,
    "first_seen": "2026-11-08T08:37",
    "last_seen": "2026-11-12T10:00"
-  },
-  {
-   "id": "6cf8fa5603fc5562",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Dispositif policier, \"acte IV\", manifestations : à quoi s'attendre pour la mobilisation du 7 novembre dans l'Hérault ?",
-   "summary": "La préfecture de l'Hérault annonce un dispositif de sécurité renforcé pour ce samedi 7 novembre, alors qu'une nouvelle journée de contestation a lieu dans tout le pays. Contrairement aux trois samedis précédents, aucune demande officielle pour manifester n'a été déposée à Montpellier.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/dispositif-policier-acte-iv-manifestations-a-quoi-s-attendre-pour-la-mobilisation-du-7-novembre-dans-l-herault-5911750?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-06T18:58",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-06T22:23",
-   "last_seen": "2026-11-08T01:57"
   },
   {
    "id": "ad7350d1fb57d60a",
