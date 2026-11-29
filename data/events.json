@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:43",
+ "updated": "2026-11-29T22:55",
  "events": [
   {
    "id": "c40366e4d731981f",
@@ -17,7 +17,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "c9467b18038550e6",
@@ -53,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "1af7a16578e29c01",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "470485764b8c8031",
@@ -89,7 +89,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "c7720915f27b9a08",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "0d3ef61716309ee3",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "c8e804f3e5cce674",
@@ -233,7 +233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "9d3f12d762b0e51d",
@@ -271,7 +271,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "3e4b6343e8284de6",
@@ -343,7 +343,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "63f2c00d6c7c824c",
@@ -487,7 +487,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "303c1d53327765d6",
@@ -2468,12 +2468,48 @@
    "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
    "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-11-29T16:42",
+   "published": "2026-11-29T22:54",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
+  },
+  {
+   "id": "4752c970729f14bb",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Une usine à 18 M€ en projet, un rassemblement contre l’expulsion du syndicat et des associations, un tableau mythique de retour, l’essentiel de l’actu",
+   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité en région sur midilibre.fr.",
+   "link": "https://www.midilibre.fr/2026/11/29/une-usine-a-18-meur-en-projet-un-rassemblement-contre-lexpulsion-du-syndicat-et-des-associations-un-tableau-mythique-de-retour-lessentiel-de-lactu-13677430.php",
+   "published": "2026-11-29T20:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T22:54",
+   "last_seen": "2026-11-29T22:54"
+  },
+  {
+   "id": "0e6a692888707eca",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Gardois blessé à Montpellier le 17 octobre : la femme qui a reconnu avoir tiré va-t-elle sortir de prison ?",
+   "summary": "La femme de 53 ans, incarcérée après avoir reconnu être à l'origine du tir qui a blessé Killian, un jeune Gardois de 21 ans, en marge de la mobilisation du 17 octobre à Montpellier, comparaitra mardi. La justice doit se prononcer sur son maintien en détention provisoire.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/gardois-blesse-a-montpellier-le-17-octobre-la-femme-qui-a-reconnu-avoir-tire-va-t-elle-sortir-de-prison-8541182?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-11-29T20:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-29T22:54",
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "d8d43b09e27e4a1f",
@@ -2491,7 +2527,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "80ec280adf8214e9",
@@ -2509,7 +2545,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "7a2d46d45b151c92",
@@ -2527,7 +2563,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "797c5a053071e254",
@@ -2563,7 +2599,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "e363d2838bac0764",
@@ -2581,7 +2617,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "9b8d39b4cc6aa26f",
@@ -2635,7 +2671,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "76345782ab50fa61",
@@ -2653,7 +2689,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "de13b9d73333721d",
@@ -2671,7 +2707,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "0231b37c28bd46e4",
@@ -2689,7 +2725,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "a59415f358ddf2ae",
@@ -2707,7 +2743,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "b8dbbef190cfc47c",
@@ -2743,7 +2779,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "ad2cbb8768964f69",
@@ -2797,7 +2833,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "5d1c31625058a004",
@@ -2833,7 +2869,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "c280ea871a7b06cf",
@@ -2851,7 +2887,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "406e002c9f246680",
@@ -2941,7 +2977,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T07:56"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "34e9e914cb1ed02a",
@@ -2959,7 +2995,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "26177c366adebecd",
@@ -2995,7 +3031,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "a1ee86429b5f9c69",
@@ -3013,7 +3049,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "37c02320062e4269",
@@ -3031,7 +3067,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "4fcf463e9e522c1d",
@@ -3049,7 +3085,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "5004a460dd31471b",
@@ -3067,7 +3103,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "0d1a0e1d075115c9",
@@ -3085,7 +3121,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "c9d976bb4438ab9f",
@@ -3175,7 +3211,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "1640bf8b4157d3c7",
@@ -3301,7 +3337,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "1b53e303013c6546",
@@ -3337,7 +3373,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "eafbadd951fba9ee",
@@ -3985,7 +4021,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-29T16:42"
+   "last_seen": "2026-11-29T22:54"
   },
   {
    "id": "cbb02841a13afff6",
