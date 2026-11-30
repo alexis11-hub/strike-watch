@@ -1,6 +1,24 @@
 {
- "updated": "2026-11-30T03:53",
+ "updated": "2026-11-30T14:46",
  "events": [
+  {
+   "id": "095f20f5ad26aa13",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale del 4 dicembre: a rischio treni, aerei, bus e metro. Coinvolte anche scuola e sanità. Gli orari e le fasce di garanzia",
+   "summary": "Venerdì 4 dicembre sarà una giornata di sciopero generale per i lavoratori del settore pubblico e privato, con disagi per chi deve spostarsi e possibili ricadute anche su scuola, con eventuali ripercussioni sul regolare svolgimento delle lezioni, e sanità, per la quale saranno assicurati in ogni ca…",
+   "link": "https://www.ilfattoquotidiano.it/2026/11/30/sciopero-generale-4-dicembre-trasporti-notizie/8588119/",
+   "published": "2026-11-30T12:14",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
+  },
   {
    "id": "c40366e4d731981f",
    "zone": "fr_national",
@@ -71,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "470485764b8c8031",
@@ -107,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "0d3ef61716309ee3",
@@ -125,7 +143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "c8e804f3e5cce674",
@@ -233,7 +251,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "9d3f12d762b0e51d",
@@ -271,7 +289,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "3e4b6343e8284de6",
@@ -470,24 +488,6 @@
    "soon": false,
    "first_seen": "2026-11-27T20:32",
    "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "f5f360ddc2dc29ac",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "high",
-   "title": "\"Nous méritons une reconnaissance financière \", Bruno Mengibar du syndicat de police Un1té FO dans l'Hérault",
-   "summary": "Une journée de mobilisation nationale dans la police, ce jeudi, il y a eu des rassemblements devant les commissariats, dont Montpellier, pour demander une hausse de la prime de risque.",
-   "link": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-herault/bruno-mengibar-du-syndicat-de-police-un1te-fo-dans-l-herault-3563450?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-27T07:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-30T03:51"
   },
   {
    "id": "303c1d53327765d6",
@@ -2422,22 +2422,40 @@
    "last_seen": "2026-11-10T19:06"
   },
   {
-   "id": "5cc5fb39514b4f83",
-   "zone": "milano",
+   "id": "feabc2036e45c5ff",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Manifestazione proPal e contro il caro-vita a Milano",
-   "summary": "Corteo in vista anche processo per palestinesi detenuti e sciopero generale",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/07/manifestazione-propal-e-contro-il-caro-vita-a-milano_a4d25d49-425d-40f4-9b6a-835b5826f0b1.html",
-   "published": "2026-11-07T16:21",
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation lycéenne : des tirs de mortiers dans une salle de classe à Grenoble",
+   "summary": "La rentrée en cours ce lundi matin a encore été mouvementée dans certains lycées de l'agglomération de Grenoble. Des mortiers d'artifice ont été tirés dans une salle de classe du lycée Vaucanson. Des tirs de mortiers ont aussi eu lieu au lycée Mounier.",
+   "link": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/grenoble/mobilisation-lyceenne-des-tirs-de-mortiers-dans-une-salle-de-classe-a-grenoble-2533973?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-30T15:33",
    "dates": "",
-   "national": false,
+   "national": true,
    "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-09T10:41"
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
+  },
+  {
+   "id": "4cd45319b2e6d6bf",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Mobilisation sociale : un nouvel appel à la grève dans la fonction publique ce mardi",
+   "summary": "Les syndicats représentants les salariés de la fonction publique ont lancé un appel pour une nouvelle journée de grève, mardi 1er décembre. Un mouvement destiné à réclamer des hausses de salaires.",
+   "link": "https://www.ici.fr/infos/economie-social/nouvel-appel-a-la-greve-dans-la-fonction-publique-pour-le-mardi-1er-decembre-7436080?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-11-30T14:46",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "c35f8ce7e2457277",
@@ -2450,12 +2468,66 @@
    "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
    "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-11-30T03:51",
+   "published": "2026-11-30T14:44",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
+  },
+  {
+   "id": "700eb615c1f14683",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Après quarante-trois jours de grève, les agents des finances publiques encaissent de nouveau les chèques au Trésor",
+   "summary": "Le travail a repris, lundi 30 novembre, dans le dernier centre d’encaissement des chèques au Trésor, à Rennes. Le personnel menacé par la fermeture a obtenu quelques garanties. Les centaines de milliers de chèques en souffrance devraient être traités d’ici à la fin de l’année.",
+   "link": "https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html",
+   "published": "2026-11-30T12:33",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
+  },
+  {
+   "id": "d7cfbd0b51914037",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
+   "summary": "Cori contro il ministro e il governo Meloni, 'tetti per le scuole non sugli studenti'",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
+   "published": "2026-11-30T11:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
+  },
+  {
+   "id": "c0a03c407f2b7a0b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "People mover alla Foster. Blitz di Funaro da Ferrovie: \"Subito il nuovo progetto\"",
+   "summary": "Una preoccupazione lunga un chilometro, da viale Belfiore fino a Santa Maria Novella. Nessuno è più disposto a metterci la mano sul fuoco, ma il tempo scorre veloce quanto i lavori per la realizzazione della stazione ‘Foster’ : maggio 2029, per chi si occupa di questioni strategiche com’è l’alta ve…",
+   "link": "https://www.lanazione.it/firenze/cronaca/people-mover-alla-foster-blitz-4ff4e1c9",
+   "published": "2026-11-30T04:40",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-30T14:44",
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "4752c970729f14bb",
@@ -2473,7 +2545,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T22:54",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "0e6a692888707eca",
@@ -2491,7 +2563,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T22:54",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "d8d43b09e27e4a1f",
@@ -2527,7 +2599,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "7a2d46d45b151c92",
@@ -2545,7 +2617,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "797c5a053071e254",
@@ -2581,7 +2653,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "e363d2838bac0764",
@@ -2599,7 +2671,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "9b8d39b4cc6aa26f",
@@ -2653,7 +2725,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "76345782ab50fa61",
@@ -2671,7 +2743,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "de13b9d73333721d",
@@ -2689,7 +2761,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "0231b37c28bd46e4",
@@ -2707,7 +2779,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "a59415f358ddf2ae",
@@ -2725,7 +2797,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "b8dbbef190cfc47c",
@@ -2815,7 +2887,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "5d1c31625058a004",
@@ -2977,7 +3049,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "26177c366adebecd",
@@ -3013,7 +3085,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "a1ee86429b5f9c69",
@@ -3031,7 +3103,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "37c02320062e4269",
@@ -3049,7 +3121,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "4fcf463e9e522c1d",
@@ -3067,7 +3139,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "5004a460dd31471b",
@@ -3085,7 +3157,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "0d1a0e1d075115c9",
@@ -3103,7 +3175,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "c9d976bb4438ab9f",
@@ -3193,7 +3265,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "1640bf8b4157d3c7",
@@ -3284,6 +3356,24 @@
    "soon": false,
    "first_seen": "2026-11-27T11:55",
    "last_seen": "2026-11-28T11:19"
+  },
+  {
+   "id": "f5f360ddc2dc29ac",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Nous méritons une reconnaissance financière \", Bruno Mengibar du syndicat de police Un1té FO dans l'Hérault",
+   "summary": "Une journée de mobilisation nationale dans la police, ce jeudi, il y a eu des rassemblements devant les commissariats, dont Montpellier, pour demander une hausse de la prime de risque.",
+   "link": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-herault/bruno-mengibar-du-syndicat-de-police-un1te-fo-dans-l-herault-3563450?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-11-27T07:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-11-27T11:55",
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "16b0c3ebbfb0fe3f",
@@ -4003,7 +4093,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-30T03:51"
+   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "cbb02841a13afff6",
@@ -11786,60 +11876,6 @@
    "last_seen": "2026-11-11T06:06"
   },
   {
-   "id": "2fc56d3bf047d15d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation des lycéens : Edouard Geffray redit son refus de modifier les dates du baccalauréat",
-   "summary": "Sébastien Lecornu recevra les représentants des lycéens et des étudiants dans la foulée de la conférence sociale avec les syndicats et le patronat.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-des-lyceens-les-representants-du-mouvement-recus-par-le-premier-ministre-lundi-apres-midi_8274272.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-09T11:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "e272d355bc5a8b77",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Crise des carburants : vers une reconduction de l’aide aux gros rouleurs pour calmer la colère sociale ? La piste envisagée par le gouvernement",
-   "summary": "Au cœur de l’entrevue entre le Premier ministre Sébastien Lecornu et les syndicats ce lundi 9 novembre, le gouvernement prévoit la revalorisation du Smic au-delà de 1 500 euros nets dès le 1er décembre ainsi que la...",
-   "link": "https://www.midilibre.fr/2026/11/09/crise-des-carburants-vers-une-reconduction-de-laide-aux-gros-rouleurs-pour-calmer-la-colere-sociale-la-piste-envisagee-par-le-gouvernement-13643704.php",
-   "published": "2026-11-09T11:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "6d6a9288c336b17e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Consultations à Matignon, manifestations… En quête d'une sortie de crise, le gouvernement entame une nouvelle semaine sociale chargée",
-   "summary": "Le Premier ministre reçoit lundi matin à Matignon les partenaires sociaux, avant de rencontrer dans l'après-midi les représentants de la jeunesse. Un appel à faire grève et à manifester a déjà été lancé par l'intersyndicale de l'Education pour mardi.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/consultations-a-matignon-manifestations-en-quete-d-une-sortie-de-crise-le-gouvernement-entame-une-nouvelle-semaine-sociale-chargee_8274125.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-09T10:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
    "id": "83f471a7bc7023af",
    "zone": "rimini",
    "affects": [],
@@ -11876,24 +11912,6 @@
    "last_seen": "2026-11-10T11:45"
   },
   {
-   "id": "0ba8bb861a6c96cd",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation lycéenne : pour rattraper les heures perdues, le ministre de l’éducation propose des « cours de rattrapage » pendant les vacances",
-   "summary": "Edouard Geffray a de nouveau dénoncé, lundi sur France 2, les élèves qui « empêchent [leurs] camarades d’aller en cours », et a affirmé que ces pratiques, bien qu’elles ne « remettent pas en cause la légitimité des revendications », sont « illégales », rappelant le « droit à l’éducation » des élève…",
-   "link": "https://www.lemonde.fr/education/article/2026/11/09/heures-perdues-par-les-lyceens-edouard-geffray-propose-des-cours-de-rattrapage-ou-d-entrainement_6808629_1473685.html",
-   "published": "2026-11-09T09:30",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
    "id": "4d8f6dd867bcb4fb",
    "zone": "firenze",
    "affects": [],
@@ -11910,42 +11928,6 @@
    "soon": false,
    "first_seen": "2026-11-09T21:05",
    "last_seen": "2026-11-10T03:31"
-  },
-  {
-   "id": "a8673666495231e9",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mouvement social : négociations à Matignon lundi, grève dans l’éducation mardi, à quoi s'attendre cette semaine ?",
-   "summary": "Après un quatrième samedi de mobilisation contre la vie chère, le gouvernement reçoit syndicats, patronat et jeunesse lundi à Matignon. L’intersyndicale décidera de la suite du mouvement. Voici ce à quoi s'attendre cette semaine.",
-   "link": "https://www.ici.fr/infos/economie-social/mouvement-social-negociations-a-matignon-lundi-greve-dans-l-education-mardi-a-quoi-s-attendre-cette-semaine-3749711?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-09T08:29",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T19:57",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "a389c32186da0aa2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mouvement social : négociations à Matignon lundi, grève dans l’éducation mardi, à quoi s'attendre cette semaine ?",
-   "summary": "Après un quatrième samedi de mobilisation contre la vie chère, le gouvernement reçoit syndicats, patronat et jeunesse lundi à Matignon. L’intersyndicale décidera de la suite du mouvement. Voici ce à quoi s'attendre cette semaine.",
-   "link": "https://www.ici.fr/infos/economie-social/mouvement-social-negociations-a-matignon-lundi-greve-dans-l-education-mardi-a-quoi-s-attendre-cette-semaine-3749711?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-09T08:29",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-08T19:57",
-   "last_seen": "2026-11-09T10:41"
   },
   {
    "id": "15522a378135a201",
@@ -12002,78 +11984,6 @@
    "last_seen": "2026-11-13T11:32"
   },
   {
-   "id": "0f942da10f9f0c19",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "I nostri giovani e i social: \"È un mare aperto, insegniamo a nuotare\"",
-   "summary": "di MONTEPULCIANO Un’impennata dell’ansia, della depressione e dei disturbi emotivi tra gli adolescenti a partire dal 2012, anno in cui la diffusione degli smartphone e delle piattaforme social è diventata capillare. E poi un’esplosione dell’azzardo telematico, per lo più illegale, che nel 2026 ha g…",
-   "link": "https://www.lanazione.it/siena/cronaca/i-nostri-giovani-e-i-e49b40bd",
-   "published": "2026-11-09T05:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "94510544515a1803",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Fotovoltaico, aree di tutela da preservare\"",
-   "summary": "↪Forum Ferrara partecipata e il coordinamento provinciale nobiogas/ nobiometano promuovono per oggi, alle 14,30, in piazzetta Municipale, in concomitanza con il consiglio comunale, un presidio per esprimere contrarietà al provvedimento approvato in Parlamento che elimina il divieto di installazione…",
-   "link": "https://www.ilrestodelcarlino.it/ferrara/cronaca/fotovoltaico-aree-di-tutela-23bb58dc",
-   "published": "2026-11-09T05:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "069088a3c0ca90de",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Silent reading\" in biblioteca. Ospite. Adrian Bravi",
-   "summary": "Dopo il successo delle precedenti iniziative, il Sistema Bibliotecario dell’Università di Macerata annuncia una nuova edizione del \" Silenziando. Silent reading party in biblioteca \". L’appuntamento si terrà domani, dalle 17,30 alle 20, nella Sala Sbriccoli della Biblioteca Didattica d’Ateneo in pi…",
-   "link": "https://www.ilrestodelcarlino.it/macerata/cronaca/silent-reading-in-biblioteca-ospite-0f666aa6",
-   "published": "2026-11-09T04:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "198bbe712ffda9f3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le ministre de l'Enseignement supérieur exclut tout semestre validé d'office pour les étudiants pendant la mobilisation sociale en cours",
-   "summary": "Le casse-tête du rattrapage des cours et de la validation des examens est similaire à celui posé pour le baccalauréat chez les lycéens, pour lequel le ministre de l'Education nationale a rejeté toute possibilité de changement de calendrier samedi.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/le-ministre-de-l-enseignement-superieur-exclut-tout-semestre-valide-d-office-pour-les-etudiants-pendant-la-mobilisation-sociale-en-cours_8273630.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-08T19:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-08T19:57",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
    "id": "efe170427d9ff8d9",
    "zone": "montpellier",
    "affects": [],
@@ -12090,24 +12000,6 @@
    "soon": false,
    "first_seen": "2026-11-08T19:57",
    "last_seen": "2026-11-10T03:31"
-  },
-  {
-   "id": "638509b8ec02f98d",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Cinq interpellations, deux policiers blessés, un cocktail Molotov jeté… premier bilan de la mobilisation du 7 novembre à Montpellier",
-   "summary": "Près de 4 800 personnes, selon la préfecture, ont participé samedi 7 novembre à un rassemblement interdit dans le centre-ville de Montpellier. Dans son bilan provisoire, la préfecture fait état de cinq...",
-   "link": "https://www.midilibre.fr/2026/11/08/cinq-interpellations-deux-policiers-blesses-un-cocktail-molotov-jete-premier-bilan-de-la-mobilisation-du-7-novembre-a-montpellier-13642410.php",
-   "published": "2026-11-08T10:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T15:35",
-   "last_seen": "2026-11-09T10:41"
   },
   {
    "id": "9b41a3cf30473248",
@@ -12128,24 +12020,6 @@
    "last_seen": "2026-11-11T06:06"
   },
   {
-   "id": "cf54f695c84214df",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 7 novembre : moins de monde, mais plus de calme pour ce samedi de l’Acte IV, avant une nouvelle journée d’action mardi",
-   "summary": "Entre 146 000 et 250 000 personnes ont manifesté contre la vie chère, avec des incidents qui sont restés limités avec les forces de l’ordre, avant les négociations prévues ce lundi.",
-   "link": "https://www.midilibre.fr/2026/11/08/manifestation-du-7-novembre-moins-de-monde-mais-plus-de-calme-pour-ce-samedi-de-lacte-iv-avant-une-nouvelle-journee-daction-mardi-13641866.php",
-   "published": "2026-11-08T06:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T08:37",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
    "id": "b747791020de1822",
    "zone": "montpellier",
    "affects": [],
@@ -12162,42 +12036,6 @@
    "soon": false,
    "first_seen": "2026-11-08T08:37",
    "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "dc21b7556cd15ea2",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Les chevaux de Przewalski en danger, le canal du Midi hiberne et 50 jours de grève pour les femmes de chambre de l’Imperator... L'essentiel de l'actu en région",
-   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité régionale sur midilibre.fr",
-   "link": "https://www.midilibre.fr/2026/11/07/les-chevaux-de-przewalski-en-danger-le-canal-du-midi-hiberne-et-50-jours-de-greve-pour-les-femmes-de-chambre-de-limperator-lessentiel-de-lactu-en-13641641.php",
-   "published": "2026-11-07T20:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T22:52",
-   "last_seen": "2026-11-09T10:41"
-  },
-  {
-   "id": "3be93c4d0e5395fe",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 7 novembre à Montpellier : 5 000 manifestants défilent dans le calme, une soirée sous tension presque inéluctable",
-   "summary": "Hier à Montpellier, environ 300 manifestants ont réussi à atteindre la place de la Comédie en fin d’après-midi, après avoir été repoussés toute la journée par un important dispositif policier. La tension est montée...",
-   "link": "https://www.midilibre.fr/2026/11/07/manifestation-du-7-novembre-a-montpellier-5-000-manifestants-defilent-dans-le-calme-une-soiree-sous-tension-presque-ineluctable-13641790.php",
-   "published": "2026-11-07T20:15",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-07T19:24",
-   "last_seen": "2026-11-09T10:41"
   },
   {
    "id": "b0692f3b9299f00d",
@@ -12270,24 +12108,6 @@
    "soon": false,
    "first_seen": "2026-11-07T15:10",
    "last_seen": "2026-11-10T11:45"
-  },
-  {
-   "id": "9493f5f86f412c0d",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Bernini incontra a Torino gli studenti contrari all'occupazione Campus",
-   "summary": "La ministra, non esistono diritti di serie A e B",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/06/bernini-incontra-a-torino-gli-studenti-contrari-alloccupazione-campus_5e673bc1-36b0-4aad-bad6-bf183a3bdcb1.html",
-   "published": "2026-11-06T20:43",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-06T22:23",
-   "last_seen": "2026-11-09T10:41"
   },
   {
    "id": "711831d093938304",
@@ -12378,24 +12198,6 @@
    "soon": false,
    "first_seen": "2026-11-01T19:02",
    "last_seen": "2026-11-11T21:24"
-  },
-  {
-   "id": "51d41084e4b87a37",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "libertas",
-   "source": "Libertas.sm",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Patenti sammarinesi, problemi nella conversione in Italia: cresce la preoccupazione sui social",
-   "summary": "Il nuovo modello introdotto nel 2024 sarebbe all’origine delle difficoltà. I cittadini temono di non poter più guidare regolarmente dopo L'articolo Patenti sammarinesi, problemi nella conversione in Italia: cresce la preoccupazione sui social proviene da libertas .",
-   "link": "https://www.libertas.sm/patenti-sammarinesi-problemi-nella-conversione-in-italia-cresce-la-preoccupazione-sui-social/",
-   "published": "2026-10-28T15:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-10-28T20:26",
-   "last_seen": "2026-11-09T10:41"
   }
  ]
 }
