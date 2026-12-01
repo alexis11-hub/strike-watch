@@ -4,35 +4,8 @@
   "name": "San Marino RTV",
   "ok": true,
   "items": 20,
-  "kept": 0,
-  "ms": 497,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 5,
-  "ms": 173,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 7,
-  "ms": 920,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 54,
-  "kept": 6,
-  "ms": 953,
+  "kept": 1,
+  "ms": 436,
   "error": ""
  },
  {
@@ -40,26 +13,35 @@
   "name": "Libertas.sm",
   "ok": true,
   "items": 100,
-  "kept": 0,
-  "ms": 1052,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
   "kept": 1,
-  "ms": 27,
+  "ms": 609,
   "error": ""
  },
  {
-  "id": "ici_nat",
-  "name": "ICI 全国",
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 44,
-  "kept": 2,
-  "ms": 167,
+  "items": 53,
+  "kept": 5,
+  "ms": 697,
+  "error": ""
+ },
+ {
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
+  "ok": true,
+  "items": 40,
+  "kept": 3,
+  "ms": 392,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 9,
+  "ms": 1116,
   "error": ""
  },
  {
@@ -68,43 +50,43 @@
   "ok": true,
   "items": 29,
   "kept": 1,
-  "ms": 381,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 22,
-  "kept": 1,
-  "ms": 1523,
+  "ms": 413,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 29,
+  "items": 37,
   "kept": 0,
-  "ms": 1528,
+  "ms": 1253,
   "error": ""
  },
  {
   "id": "ansa_lom",
   "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 45,
-  "kept": 1,
-  "ms": 1565,
+  "items": 65,
+  "kept": 3,
+  "ms": 1259,
   "error": ""
  },
  {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 373,
+  "items": 30,
+  "kept": 1,
+  "ms": 1261,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 1,
+  "ms": 175,
   "error": ""
  },
  {
@@ -112,8 +94,17 @@
   "name": "Midi Libre",
   "ok": true,
   "items": 100,
-  "kept": 5,
-  "ms": 1056,
+  "kept": 3,
+  "ms": 723,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 44,
+  "kept": 1,
+  "ms": 163,
   "error": ""
  },
  {
@@ -121,8 +112,26 @@
   "name": "Il Fatto Quotidiano",
   "ok": true,
   "items": 25,
+  "kept": 5,
+  "ms": 243,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 1,
+  "ms": 403,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 136,
   "kept": 2,
-  "ms": 378,
+  "ms": 513,
   "error": ""
  },
  {
@@ -131,16 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1203,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 109,
-  "kept": 3,
-  "ms": 806,
+  "ms": 1180,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 84233,
+  "ms": 83518,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
