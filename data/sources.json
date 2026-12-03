@@ -5,16 +5,16 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 702,
+  "ms": 520,
   "error": ""
  },
  {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 100,
+  "items": 76,
   "kept": 8,
-  "ms": 1330,
+  "ms": 711,
   "error": ""
  },
  {
@@ -22,8 +22,35 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 4,
-  "ms": 675,
+  "kept": 5,
+  "ms": 427,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 59,
+  "kept": 3,
+  "ms": 1026,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 32,
+  "kept": 1,
+  "ms": 1030,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 28,
+  "kept": 1,
+  "ms": 1039,
   "error": ""
  },
  {
@@ -32,16 +59,7 @@
   "ok": true,
   "items": 100,
   "kept": 1,
-  "ms": 1402,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 59,
-  "kept": 6,
-  "ms": 1581,
+  "ms": 1134,
   "error": ""
  },
  {
@@ -49,8 +67,26 @@
   "name": "Le Monde",
   "ok": true,
   "items": 16,
+  "kept": 2,
+  "ms": 155,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 44,
   "kept": 0,
-  "ms": 102,
+  "ms": 155,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 11,
+  "ms": 1319,
   "error": ""
  },
  {
@@ -58,44 +94,8 @@
   "name": "franceinfo",
   "ok": true,
   "items": 29,
-  "kept": 1,
-  "ms": 319,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 25,
-  "kept": 1,
-  "ms": 1869,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 37,
-  "kept": 1,
-  "ms": 1871,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 57,
-  "kept": 3,
-  "ms": 1906,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 43,
   "kept": 0,
-  "ms": 597,
+  "ms": 467,
   "error": ""
  },
  {
@@ -104,16 +104,7 @@
   "ok": true,
   "items": 25,
   "kept": 1,
-  "ms": 441,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 5,
-  "ms": 1222,
+  "ms": 380,
   "error": ""
  },
  {
@@ -122,16 +113,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 866,
+  "ms": 641,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 139,
+  "items": 138,
   "kept": 1,
-  "ms": 786,
+  "ms": 722,
   "error": ""
  },
  {
@@ -140,7 +131,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 1632,
+  "ms": 1306,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 5,
+  "ms": 1570,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 83163,
+  "ms": 84350,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
