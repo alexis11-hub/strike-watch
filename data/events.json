@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-03T20:16",
+ "updated": "2026-12-04T10:17",
  "events": [
+  {
+   "id": "289c8742902d0fea",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale, metro, tram e bus in servizio a Milano",
+   "summary": "Possibili disagi su alcune linee di superficie per corteo in centro",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html",
+   "published": "2026-12-04T10:51",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "b846736f8fad4441",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale dei sindacati di base, corteo a Milano",
+   "summary": "Alcune centinaia di manifestanti in largo Cairoli",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-dei-sindacati-di-base-corteo-a-milano_93695c19-8d24-4022-90b1-ce061d6d0614.html",
+   "published": "2026-12-04T10:49",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "9b5e2dd3d927df00",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale dei sindacati di base, disagi dalla scuola ai trasporti",
+   "summary": "Protesta anche nella sanità. Nel tpl assicurate le fasce di garanzia",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/sciopero-generale-dei-sindacati-di-base-disagi-dalla-scuola-ai-trasporti_7e13c490-a563-4d8e-8399-2c73351ca2a7.html",
+   "published": "2026-12-04T09:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "277296019feeb460",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Présidentielle 2027 : Jordan Bardella pris à partie en Guadeloupe par des manifestants et empêché de se rendre sur un plateau télévisé",
+   "summary": "Une cinquantaine de personnes ont tenté jeudi 3 décembre soir à Pointe-à-Pitre de bloquer l’accès de Jordan Bardella à Guadeloupe la Première. Les gendarmes ont utilisé des gaz lacrymogènes et le président du RN a pu...",
+   "link": "https://www.midilibre.fr/2026/12/04/presidentielle-2027-jordan-bardella-pris-a-partie-en-guadeloupe-par-des-manifestants-et-empeche-de-se-rendre-sur-un-plateau-televise-13685874.php",
+   "published": "2026-12-04T08:41",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "6ae0875c18072209",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Arrestati militanti del centro sociale Askatasuna: 14 misure cautelari nell’inchiesta sugli scontri al corteo dopo lo sgombero",
+   "summary": "Militanti di Askatasuna arrestati a Torino , per gli scontri durante la manifestazione di protesta del 20 dicembre 2025, seguita allo sgombero dello storico centro sociale di corso Regina Margherita, occupato dal 1996. Secondo il giudice delle indagini preliminari, contro gli agenti è stato condott…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/askatasuna-arrestati-militanti-scontri-notizie/8592755/",
+   "published": "2026-12-04T07:45",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "562fc4e45d7df4dc",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale del 4 dicembre, trasporti e servizi a rischio in Toscana: treni in ritardo e voli cancellati",
+   "summary": "Firenze, 4 dicembre 2026 – Giornata di disagi in Toscana per lo sciopero generale nazionale di 24 ore in programma oggi, venerdì 4 dicembre , che coinvolge sia il settore pubblico sia quello privato. La mobilitazione, proclamata da diverse sigle sindacali, interessa trasporti, scuola, sanità, pubbl…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sciopero-4-dicembre-toscana-bus-treni-tramvia-disagi-xhfnnpzx",
+   "published": "2026-12-04T07:14",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
   {
    "id": "33b6825caf9f2c63",
    "zone": "milano",
@@ -37,7 +145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "c38272aab5a0b5ef",
@@ -2154,94 +2262,364 @@
    "last_seen": "2026-11-13T11:32"
   },
   {
-   "id": "5d08cf5c33d31c3b",
+   "id": "f3dc49cf459e420d",
    "zone": "fr_national",
    "affects": [],
    "source_id": "lemonde",
    "source": "Le Monde",
    "kind": "protest",
-   "severity": "high",
-   "title": "Violences policières lors des manifestations : Laurent Nuñez s’engage à protéger les journalistes et faire respecter le droit d’informer",
-   "summary": "Plusieurs plaintes pénales ont été déposées par des reporters blessés lors des récentes manifestations en France. Le ministre de l’intérieur, qui a rencontré une intersyndicale de la profession, a promis que le rappel des règles du maintien de l’ordre sera adressé à toutes les forces de police dès…",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/13/violences-policieres-lors-des-manifestations-laurent-nunez-s-engage-a-proteger-les-journalistes-et-faire-respecter-le-droit-d-informer_6809257_3224.html",
-   "published": "2026-11-13T01:37",
+   "severity": "medium",
+   "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
+   "summary": "Afin de tenter d’apaiser la mobilisation, le gouvernement avait déjà annoncé fin octobre la création de 20 000 places dans l’enseignement supérieur, le remplacement de Parcoursup et des créations de postes dans le second degré.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
+   "published": "2026-12-04T10:22",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-13T03:35",
-   "last_seen": "2026-11-13T03:35"
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
   },
   {
-   "id": "74ca42b86040a79a",
+   "id": "45904b984e52416a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation de la jeunesse : le Premier ministre promet \"des annonces importantes\" lundi",
+   "summary": "Plus de deux mois après le début du mouvement, Sébastien Lecornu promet ce vendredi \"des annonces importantes concernant les lycéens et les étudiants, qui seront intégrées au budget 2027\".",
+   "link": "https://www.ici.fr/infos/education/mobilisation-de-la-jeunesse-le-premier-ministre-promet-des-annonces-importantes-lundi-1044006?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-04T09:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "7e76e07ba3be1edb",
    "zone": "fr_national",
    "affects": [],
    "source_id": "franceinfo",
    "source": "franceinfo",
    "kind": "protest",
-   "severity": "high",
-   "title": "\"Rappelez à l'ordre vos forces de l'ordre\" : les journalistes demandent à Laurent Nuñez le respect du droit d'informer en manifestation",
-   "summary": "Les syndicats et des directions de médias dénoncent depuis plusieurs jours des violences policières à l'encontre de journalistes. Plusieurs plaintes ont été déposées.",
-   "link": "https://www.franceinfo.fr/faits-divers/police/violences-policieres/rappelez-a-l-ordre-vos-forces-de-l-ordre-les-journalistes-demandent-a-laurent-nunez-le-respect-du-droit-d-informer-en-manifestation_8280080.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-12T22:40",
+   "severity": "medium",
+   "title": "Les agriculteurs de la Coordination rurale lèvent le blocage de l'A20, mais promettent d'autres actions avant Noël",
+   "summary": "Après deux jours de mobilisation sur l'autoroute A20, les agriculteurs de la Coordination rurale du Lot ont levé leur barrage, jeudi 3 décembre 2026, à hauteur de Montfaucon. Si aucune avancée immédiate n'a été obtenue, le syndicat estime avoir réussi à faire entendre ses revendications. D'autres m…",
+   "link": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/autoroute-a20-rouverte-les-agriculteurs-de-la-coordination-rurale-levent-le-blocage-mais-promettent-d-autres-actions-avant-noel-3460598.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T09:23",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-12T23:40",
-   "last_seen": "2026-11-13T03:35"
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
   },
   {
-   "id": "097fa347e38b5a1c",
+   "id": "cb74ebbfac297ca9",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics, après le blocage du convoi de Jordan Bardella",
+   "summary": "Quelques dizaines de militants ont chahuté le déplacement du président du Rassemblement national en Guadeloupe.",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T08:30",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "9257d9f5b1a40d9d",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En \"colère\", les pompiers professionnels manifestent devant les préfectures",
+   "summary": "Les pompiers profitent de leur fête nationale, la Sainte-Barbe, pour se faire entendre ce vendredi 4 décembre. Ils sont invités par les syndicats à déposer leur casque devant les préfectures en signe de contestation, pour de meilleurs salaires et de meilleures conditions de travail.",
+   "link": "https://www.ici.fr/infos/societe/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures-8553158?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-04T08:22",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "ceddca3c8322d28e",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Prima l’invasione di topi in piazza Duomo e poi la puzza di fogna in tutta la città: cosa sta succedendo a Milano",
+   "summary": "Un odore acre, pungente, del tutto simile a quello delle fognature , che ristagna nell’aria fredda e umida fino a rendere pesante il respiro; e, a terra, piccoli roditori che in pieno giorno scorrazzano, squittiscono e cercano cibo tra le aiuole, sotto gli occhi sbigottiti dei passanti e gli obiett…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/prima-linvasione-di-topi-in-piazza-duomo-e-poi-la-puzza-di-fogna-in-tutta-la-citta-cosa-sta-succedendo-a-milano/8592764/",
+   "published": "2026-12-04T08:22",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "84bcb89aeee1ef06",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Figer ou éloigner\" les sangliers pour éviter les accidents : comment fonctionnent les piquets anti-collision qui ont fait leur apparition dans l’Hérault",
+   "summary": "150 dispositifs ont été positionnés sur trois secteurs : deux dans le Pic Saint-Loup et un à Boisseron. Objectif : éviter les accidents avec \"la grande faune\". Si l’expérience est convaincante, ils seront déployés...",
+   "link": "https://www.midilibre.fr/2026/12/04/figer-ou-eloigner-les-sangliers-pour-eviter-les-accidents-comment-fonctionnent-les-piquets-anti-collision-qui-ont-fait-leur-apparition-dans-lherault-13683271.php",
+   "published": "2026-12-04T06:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "d79b6f50b8e5a423",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Tari, stangata imprese. Ira di Confcommercio: \"Più tasse e meno incassi. Aumenti insostenibili\"",
+   "summary": "La Tari aumenta del 4,84% , le imprese pagano il 65% del gettito e gli sgravi per i cantieri della tramvia slittano. È il doppio fronte di protesta aperto da Confcommercio, che contesta il peso crescente della tassa sui rifiuti sulle attività economiche e i tempi con cui vengono riconosciute le age…",
+   "link": "https://www.lanazione.it/firenze/cronaca/tari-stangata-imprese-ira-23af0efd",
+   "published": "2026-12-04T06:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "1e2887251c2b25ab",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sanità privata, esplode la rabbia: \"Contratti scaduti da anni . Stop ai fondi senza rinnovo\"",
+   "summary": "Contratti scaduti da otto anni nella sanità privata e da quattordici nelle Rsa. Sono circa cinquemila in Toscana i lavoratori interessati dalla vertenza per il rinnovo dei contratti nazionali Aiop-Aris. Ieri mattina, per la mobilitazione nazionale, Fp Cgil, Cisl Fp e Uil Fpl hanno organizzato un pr…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sanita-privata-esplode-la-rabbia-f8c6d3eb",
+   "published": "2026-12-04T06:10",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "f727846024d38bbd",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Regione Toscana a misura di mamma. Spazi per allattamento",
+   "summary": "Spazi per l’allattamento e fasciatoi nelle sedi della Regione Toscana in modo da dare un servizio agli utenti che hanno bambini. È l’iniziativa presentata ieri mattina a dall’assessora alle pari opportunità della Toscana, Cristina Manetti, promossa nell’ambito delle politiche regionali per la parit…",
+   "link": "https://www.lanazione.it/firenze/cronaca/regione-toscana-a-misura-di-7b1e6171",
+   "published": "2026-12-04T06:03",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "86ecbbcb71dadd56",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
+   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
+   "published": "2026-12-04T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "ef21100195f94888",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sos ‘Le Civette’. Oggi fiaccolata per salvare la Rsa: \"Venite tutti\"",
+   "summary": "La vera novità è il \"silenzio\", il fatto che \"non ci sono vere novità\". È una corsa contro il tempo per salvare l’Rsa Le Civette, un punto importante per Firenze che resterà aperto fino al 30 giugno 2027 (dopo aver ottenuto la proroga). Ma sul futuro non c’è alcuna certezza. Per questo motivo il co…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sos-le-civette-oggi-c84c6382",
+   "published": "2026-12-04T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "6bb7acef1ca27e96",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Critiche al nuovo Franchi. Il Comune difende i lavori: \"Cittadini sempre coinvolti\"",
+   "summary": "FIRENZE La copertura del Franchi cambia il profilo dello stadio e, inevitabilmente, anche quello degli edifici che gli sorgono intorno. In viale Fanti e nelle strade vicine c’è chi comincia a fare i conti con una visuale ridotta e con meno luce nelle proprie abitazioni. A sollevare il problema è st…",
+   "link": "https://www.lanazione.it/firenze/cronaca/critiche-al-nuovo-franchi-il-1eb4bb9b",
+   "published": "2026-12-04T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "0f75480bb6292625",
    "zone": "fr_national",
    "affects": [],
    "source_id": "lemonde",
    "source": "Le Monde",
    "kind": "protest",
-   "severity": "high",
-   "title": "Après l’éborgnement d’une adolescente lors des manifestations du 17 octobre, le parquet de Mulhouse saisit le juge d’instruction",
-   "summary": "La victime, Maïssa, a déposé plainte avec sa mère. Selon des témoins, elle aurait été blessée par une grenade lacrymogène lors des manifestations du 17 octobre.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/12/apres-l-eborgnement-d-une-adolescente-lors-des-manifestations-du-17-octobre-le-parquet-de-mulhouse-saisit-le-juge-d-instruction_6809131_3224.html",
-   "published": "2026-11-12T17:39",
+   "severity": "medium",
+   "title": "Jordan Bardella pris à partie par des manifestants en Guadeloupe",
+   "summary": "Près de 50 personnes, parmi lesquelles des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, à Pointe-à-Pitre, alors qu’il se rendait au siège de la chaîne de télévision publique locale.",
+   "link": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
+   "published": "2026-12-04T05:41",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-13T03:35"
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
   },
   {
-   "id": "58c5fadfdcb8575b",
+   "id": "8e80b366de3624ed",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "San Lorenzo 220 controlli e sanzioni per 40.000 euro",
+   "summary": "Oltre 220 controlli e più di settanta violazioni rilevate. E un banco abusivo per il quale è scattato il sequestro. È il bilancio dei servizi mirati effettuati dalla polizia municipale in San Lorenzo da inizio anno. Gli agenti hanno eseguito 223 verifiche sui posteggi riservati ai banchi, con una i…",
+   "link": "https://www.lanazione.it/firenze/cronaca/san-lorenzo-220-controlli-e-82b00685",
+   "published": "2026-12-04T05:34",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "ed9bb88157d7b455",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Amici a quattro zampe in corsia. Una carezza aiuta a stare meglio",
+   "summary": "Il giovedì mattina all’ospedale Infermi va in scena un appuntamento speciale. I corridoi si riempiono di zampette che passeggiano, si fermano ed entrano nelle stanze. E tra i pazienti c’è chi li osserva, poi allunga la mano piano piano. Sono Arwen, Cuba, Pepper, Willy e Freeda e ogni settimana fann…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/amici-a-quattro-zampe-e0e4034e",
+   "published": "2026-12-04T05:22",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "9add25befc2b7283",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Una fondazione in nome di Lorena . E la \"sua\" palestra si mobilita : \"Una panchina per ricordarla\"",
+   "summary": "firenze Una mobilitazione per Lorena Isceri organizzata dalla palestra, la ZeroUno di via Caboto, che la donna amava frequentare e dove aveva tante amiche. E’ quella che è in programma domenica 13 dicembre quando sarà inaugurata una panchina rossa , nel parcheggio della palestra, dedicata a Lorena.…",
+   "link": "https://www.lanazione.it/firenze/cronaca/una-fondazione-in-nome-di-5ad5230c",
+   "published": "2026-12-04T05:21",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "1531ced350e99b65",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Almax, spunta un acquirente. Colpo di scena in Regione. I sindacati: \"Siamo pessimisti\"",
+   "summary": "Vertenza Almax , spunta un possibile acquirente. I sindacati: \"Non siamo ottimisti\", nove giorni per verificare. Il colpo di scena è arrivato durante l’ultimo tavolo di crisi nel palazzo della Regione in piazza del Duomo a Firenze. La proprietà ha annunciato di avere un imprenditore interessato a r…",
+   "link": "https://www.lanazione.it/firenze/cronaca/almax-spunta-un-acquirente-colpo-7f89b547",
+   "published": "2026-12-04T05:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
+  },
+  {
+   "id": "6a4e9542ceb12f3a",
    "zone": "firenze",
    "affects": [],
    "source_id": "nazione_fi",
    "source": "La Nazione · 佛罗伦萨",
    "kind": "strike",
-   "severity": "high",
-   "title": "Mobilitazione per il diritto alla casa. Sale la protesta",
-   "summary": "Una casa popolare in centro può diventare un problema, anziché una soluzione. È il paradosso denunciato durante la giornata di mobilitazione per il diritto all’abitare , che ieri ha portato associazioni, sindacati e movimenti davanti ad alcuni blocchi di edilizia residenziale pubblica e poi in via…",
-   "link": "https://www.lanazione.it/firenze/cronaca/mobilitazione-per-il-diritto-alla-d325dcb3",
-   "published": "2026-11-12T09:17",
+   "severity": "medium",
+   "title": "Strade più illuminate e più sicure. Sostituiti oltre 2mila lampioni",
+   "summary": "GREVE IN CHIANTI Più visibilità nelle ore serali, attraversamenti sicuri e un taglio ai consumi energetici. Giunge alle battute finali il piano comunale per la sicurezza stradale a Greve in Chianti, che porta su tutto il territorio una ventina di nuovi attraversamenti pedonali illuminati da proiett…",
+   "link": "https://www.lanazione.it/firenze/cronaca/strade-piu-illuminate-e-piu-2d2b2357",
+   "published": "2026-12-04T04:39",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-12T10:00",
-   "last_seen": "2026-11-13T03:35"
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
   },
   {
-   "id": "2258ca60dcadaed2",
-   "zone": "montpellier",
+   "id": "a8cc8ebce92fe501",
+   "zone": "rimini",
    "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "high",
-   "title": "L’Espagne n’avait pas connu ça depuis 2012 : pourquoi une grève générale paralyse le pays à l’approche des élections",
-   "summary": "Les salariés espagnols ont lancé une grève générale ce mercredi 11 novembre, soutenue par les principaux syndicats, pour protester contre la crise du logement. Avec une participation de 90 % dans les ports et...",
-   "link": "https://www.midilibre.fr/2026/11/11/lespagne-navait-pas-connu-ca-depuis-2012-pourquoi-une-greve-generale-paralyse-le-pays-a-lapproche-des-elections-13647431.php",
-   "published": "2026-11-11T16:19",
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rifiuti, caos nella raccolta: \"Chi risponde?\"",
+   "summary": "Tre giorni di telefonate, la plastica da ritirare e un servizio di raccolta dei rifiuti del quale non si riesce a individuare nemmeno un referente. A denunciare il disservizio è il titolare del Charles, un hotel residence di Rimini, aperto tutto l’anno, che ha affidato a una lettera la propria prot…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/rifiuti-caos-nella-raccolta-chi-d75c20a0",
+   "published": "2026-12-04T04:20",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-11T21:24",
-   "last_seen": "2026-11-13T03:35"
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "be7048e8d015e852",
@@ -2259,7 +2637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "27435bdc4a119286",
@@ -2277,7 +2655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "0e4c6b4bc01694a7",
@@ -2295,7 +2673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "3cbe66b860832892",
@@ -2313,7 +2691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "a3a7d79628f1b2b4",
@@ -2331,7 +2709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "675b004b560fdd4c",
@@ -2385,7 +2763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "e091af0642b05cfc",
@@ -2403,7 +2781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "a63b7042bc92b3ea",
@@ -2421,7 +2799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "d9e7244e0766a7b9",
@@ -2439,7 +2817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "0dc4a0a3c36921ad",
@@ -2457,7 +2835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "2c7bdd9a4f55eebe",
@@ -2475,7 +2853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "4b92df6c7b6a4fb1",
@@ -2493,7 +2871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "73a15194a733990d",
@@ -2511,7 +2889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "0ba2c7b68a4983f6",
@@ -2529,7 +2907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "a8ccf6966620de08",
@@ -2601,7 +2979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "a8a972a71056f2b5",
@@ -2619,7 +2997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "7d1e0512df4cf05b",
@@ -2655,7 +3033,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "b22711da5fe071d5",
@@ -2673,7 +3051,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "59baa49cd34d5a5a",
@@ -2691,7 +3069,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "63e37fd8dad859bb",
@@ -2709,7 +3087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "435aa25f47444749",
@@ -2745,7 +3123,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "533b2f4caed56841",
@@ -2763,7 +3141,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "14b3508ee5fb50e6",
@@ -2781,7 +3159,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "6126f4655774a0be",
@@ -2853,7 +3231,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "48f2839457114a50",
@@ -2871,7 +3249,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "3064ba7bc1361049",
@@ -2889,7 +3267,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "2c3f3566e78bb5b1",
@@ -3141,7 +3519,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "36add25a82687d90",
@@ -5085,7 +5463,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-03T20:14"
+   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "cbb02841a13afff6",
@@ -11104,96 +11482,6 @@
    "last_seen": "2026-11-13T11:32"
   },
   {
-   "id": "73eeafaf5dd5abd9",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "5 novembre : retrouvez les mobilisations près de chez vous !",
-   "summary": "Jeudi 5 novembre : grève généralisée Face à la vie chère, aux salaires qui stagnent, à la précarité et à la dégradation des services publics, il est urgent de faire entendre les revendications du monde du travail. Augmentation des salaires et des pensions, moyens pour les services publics, financem…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation/5-novembre-retrouvez-les-mobilisations-pres-de-chez-vous",
-   "published": "2026-11-13T03:35",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-10-30T15:01",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "6b0b5974afde77ff",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La catena della solidarietà. In Valdera prende il via la maxi colletta alimentare",
-   "summary": "Pontedera, 13 novembre 2026 – A poco più di un mese dal Natale, la solidarietà torna protagonista tra le corsie dei supermercati. Sabato prossimo Pontedera e tutta la Valdera risponderanno all’appello della Giornata Nazionale della Colletta Alimentare che quest’anno tocca lo straordinario risultato…",
-   "link": "https://www.lanazione.it/pontedera/la-catena-della-solidarieta-mfb3r9ft",
-   "published": "2026-11-13T01:17",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T03:35",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "a5ddab24565b3076",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Nous sommes devenus des cibles\" : le syndicat des proviseurs appelle au rassemblement ce vendredi",
-   "summary": "Après l'agression de plusieurs proviseurs en marge des blocus et manifestations lycéennes ces dernières semaines, le Syndicat national des personnels de direction de l’Éducation nationale appelle les proviseurs à se rassembler devant leur établissement ce vendredi 13 novembre à 15h.",
-   "link": "https://www.ici.fr/infos/societe/nous-sommes-devenus-des-cibles-le-syndicat-des-proviseurs-appelle-au-rassemblement-vendredi-13-novembre-6810349?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-12T21:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-12T23:40",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "234d2daeb1b592be",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Revendications communes, \"acte V\" contre la vie chère : à quoi s'attendre pour la mobilisation du 14 novembre ?",
-   "summary": "Un cinquième week-end de mobilisation réunira ce samedi 14 novembre des gilets jaunes, syndicats, organisations de jeunesse et associations dans la rue partout en France contre la vie chère. Voici à quoi il faut s'attendre.",
-   "link": "https://www.ici.fr/infos/societe/revendications-communes-acte-v-contre-la-vie-chere-a-quoi-s-attendre-pour-la-mobilisation-du-14-novembre-3411431?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-12T18:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "5ef6fac482d75641",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Gli avvocati scioperano contro la tutela delle vittime di reato in Costituzione: “Mette a rischio i diritti degli accusati”",
-   "summary": "Cinque giorni di sciopero contro una frase: “ La Repubblica tutela le vittime di reato ”. L’ Unione delle Camere penali , l’associazione “politica” degli avvocati penalisti, proclama l’astensione dalle udienze dal 23 al 27 novembre per contestare la proposta di legge bipartisan che inserisce all’ a…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/12/sciopero-camere-penali-tutela-vittime-costituzione-notizie/8569772/",
-   "published": "2026-11-12T18:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
    "id": "dd3c58597fc1f6ba",
    "zone": "montpellier",
    "affects": [],
@@ -11248,60 +11536,6 @@
    "last_seen": "2026-11-15T08:02"
   },
   {
-   "id": "be7e7e56cc07c7f5",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Ponte sulla Greve in via Pisana, nel 2027 al via i lavori. Giorgio: “Infrastruttura che serve ogni giorno”",
-   "summary": "Firenze, 12 novembre 2026 – Il ponte sul fiume Greve in via Pisana a Firenze sarà oggetto di un intervento di manutenzione da 200.000 euro. Il progetto di fattibilità tecnica è stato approvato dalla giunta comunale su proposta dell'assessore alla mobilità Andrea Giorgio . La lunghezza del ponte Il…",
-   "link": "https://www.lanazione.it/firenze/cronaca/ponte-sulla-greve-nel-2027-al-via-i-lavori-6548f18f",
-   "published": "2026-11-12T13:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "5fd6c68360915ded",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "San Giovanni, doppio appuntamento con “Le piazze del sapere”: nel fine settimana due incontri letterari a Palomar",
-   "summary": "Arezzo, 12 novembre 2026 – Due autori, due libri e altrettanti incontri per approfondire temi di grande attualità attraverso la letteratura. Entra nel vivo il cartellone autunnale de “Le piazze del sapere”, la rassegna dedicata alla promozione della lettura organizzata dal Comune di San Giovanni Va…",
-   "link": "https://www.lanazione.it/arezzo/cronaca/san-giovanni-doppio-appuntamento-con-le-piazze-del-sapere-nel-fine-settimana-due-incontri-letterari-a-palomar-esltk6sj",
-   "published": "2026-11-12T09:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
-   "id": "1d25cb7e623e7390",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le mosse. San Marino, ora il riscatto. Bielorussia allo Stadium. Cevoli: \"Sblocchiamoci»",
-   "summary": "L’ultimo ballo casalingo dell’anno per raccogliere quanto seminato e cancellare quello zero in classifica che grida vendetta. La Nazionale di San Marino torna in campo questa sera al San Marino Stadium (calcio d’inizio alle 20.45, diretta in chiaro su San Marino Rtv canale 550 Dtt) per affrontare l…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/sport/le-mosse-san-marino-ora-a80f47c2",
-   "published": "2026-11-12T09:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-12T10:00",
-   "last_seen": "2026-11-13T03:35"
-  },
-  {
    "id": "423c2446b51fe710",
    "zone": "montpellier",
    "affects": [],
@@ -11318,24 +11552,6 @@
    "soon": false,
    "first_seen": "2026-11-12T10:00",
    "last_seen": "2026-11-16T06:56"
-  },
-  {
-   "id": "f5f7911082cd2196",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il futuro del Santa Chiara. Si riparte da Chipperfield e dal centro congressi",
-   "summary": "PISA Sul futuro del vecchio Santa Chiara il presidente della Regione Toscana, Eugenio Giani non entra nel merito delle trattative della vendita in blocco del complesso monumentale che sarà liberato con il trasferimento dell’ospedale a Cisanello. \"Sono consapevole che non si può tenere il silenzio s…",
-   "link": "https://www.lanazione.it/pisa/cronaca/il-futuro-del-santa-chiara-aad24796",
-   "published": "2026-11-12T09:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-12T10:00",
-   "last_seen": "2026-11-13T03:35"
   },
   {
    "id": "f902a544b3aaec3e",
@@ -11444,24 +11660,6 @@
    "soon": false,
    "first_seen": "2026-11-10T19:06",
    "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "fcae8a0a6d1b4dae",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo per funerali pregiudicato: arcivescovo Palermo, 'aprire riflessione'",
-   "summary": "\"Chiedere di abbassare saracinesche ci riporta al passato\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/corteo-per-funerali-pregiudicato-arcivescovo-palermo-aprire-riflessione_f9f8df74-2c9b-41f5-baa4-9619776ff97e.html",
-   "published": "2026-11-10T09:38",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-10T11:45",
-   "last_seen": "2026-11-13T03:35"
   },
   {
    "id": "bdd8f97cacaaed38",
