@@ -1,6 +1,114 @@
 {
- "updated": "2026-12-04T10:17",
+ "updated": "2026-12-04T19:19",
  "events": [
+  {
+   "id": "aa2c9af2c98d4079",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Sciopero generale, a Milano chiudono le linee M1, M2 e M3",
+   "summary": "Atm, restano aperte M4 ed M5",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-a-milano-chiudono-le-linee-m1-m2-e-m3_4c55fefd-37eb-4afe-947c-225374e72df7.html",
+   "published": "2026-12-04T18:58",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "196ca138cd931cb5",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Studenti in corteo a Firenze, arrestato un ventenne",
+   "summary": "La manifestazione vicino alla questura. Cariche delle forze dell'ordine",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/studenti-in-corteo-a-firenze-arrestato-un-ventenne_8d838d75-8625-4f9b-acc2-7f6486a60bbd.html",
+   "published": "2026-12-04T18:31",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "96a06699c91ccdbe",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Erika, licenciée après avoir fermé sa bijouterie pendant une manifestation sans l’autorisation de sa hiérarchie",
+   "summary": "Le 31 octobre à Montpellier, Erika, responsable d’une boutique rue de la Loge, ferme par anticipation en raison d’affrontements en marge d’une manifestation. Son employeur lui reproche de ne pas avoir suivi les...",
+   "link": "https://www.midilibre.fr/2026/12/04/erika-licenciee-apres-avoir-ferme-sa-bijouterie-pendant-une-manifestation-sans-lautorisation-de-sa-hierarchie-13680857.php",
+   "published": "2026-12-04T17:43",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "ed22caa9e2463c53",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Scontri al corteo, giovane arrestato con le nuove norme del pacchetto sicurezza. E i compagni si barricano fuori dalla Questura",
+   "summary": "Firenze, 4 dicembre 2026 – Scattano a Firenze le nuove norme del pacchetto sicurezza . Un ventenne è stato arrestato in seguito alle tensioni tra manifestanti e forze dell’ordine durante il corteo promosso dagli Studenti autorganizzati Firenze (Saf) e dai collettivi delle scuole cittadine contro il…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scontri-corteo-arresto-pacchetto-sicurezza-fx64svqf",
+   "published": "2026-12-04T17:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "7c0b1f4047ec6f50",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Gattino seviziato nel Napoletano, in piazza per no alla violenza sugli animali",
+   "summary": "Iniziativa promossa col deputato di Avs Borrelli dopo il video choc virale sul web",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/gattino-seviziato-nel-napoletano-in-piazza-per-no-alla-violenza-sugli-animali_76dc53de-7719-434f-a035-c1bd1d03c659.html",
+   "published": "2026-12-04T17:07",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "3cac8fc7a16831c1",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
+   "severity": "high",
+   "title": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
+   "summary": "Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).",
+   "link": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T16:56",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
   {
    "id": "289c8742902d0fea",
    "zone": "milano",
@@ -12,12 +120,30 @@
    "title": "Sciopero generale, metro, tram e bus in servizio a Milano",
    "summary": "Possibili disagi su alcune linee di superficie per corteo in centro",
    "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html",
-   "published": "2026-12-04T10:51",
+   "published": "2026-12-04T16:08",
    "dates": "",
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "d282666fcfcc14f9",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Manifestazione sanità, le opposizioni: “Dal governo solo tagli. Meloni scenda dal palco di Atreju e incontri i lavoratori”",
+   "summary": "Mentre medici, infermieri e pazienti sfileranno per le strade della Capitale in difesa della sanità pubblica, a poche centinaia di metri, al Circo Massimo, la premier Giorgia Meloni interverrà ad Atreju, la tradizionale festa di Fratelli d’Italia. Poco più a nord, nelle sale di Montecitorio, va ava…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/manifestazione-sanita-opposizioni-meloni-atreju-notizie/8593179/",
+   "published": "2026-12-04T15:50",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "b846736f8fad4441",
@@ -35,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "9b5e2dd3d927df00",
@@ -71,7 +197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "6ae0875c18072209",
@@ -107,7 +233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "33b6825caf9f2c63",
@@ -145,7 +271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "c38272aab5a0b5ef",
@@ -2136,24 +2262,6 @@
    "last_seen": "2026-11-14T04:15"
   },
   {
-   "id": "b7400a1540346944",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Lycées : des enseignants accusés de \"complicité\" avec les violences par Sébastien Lecornu, les syndicats en colère",
-   "summary": "Sébastien Lecornu a estimé jeudi que certains personnels de l’Éducation nationale sont \"complices\" des violences dans des lycées. Les syndicats dénoncent des accusations sans preuve. Au moins 40 cas de complicité ont été recensés, selon franceinfo.",
-   "link": "https://www.ici.fr/infos/education/lycees-les-syndicats-en-colere-apres-les-propos-de-sebastien-lecornu-sur-des-enseignants-complices-des-violences-8688651?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-13T11:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
    "id": "86628bc3eaaed42b",
    "zone": "montpellier",
    "affects": [],
@@ -2190,76 +2298,274 @@
    "last_seen": "2026-11-13T23:54"
   },
   {
-   "id": "d3d6d41574ed78aa",
-   "zone": "firenze",
+   "id": "bf65ebb65c236399",
+   "zone": "milano",
    "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Nel 2026 assalto al pronto soccorso. Ma l’Emergenza regge bene l’urto",
-   "summary": "FOLIGNO Crescono gli accessi al pronto soccorso del San Giovanni Battista , ma la Usl 2 promuove il nuovo sistema integrato del dipartimento di Emergenza, guidato da Giuseppe Calabrò. \"Una struttura - così l’azienda sanitaria - capace di gestire l’aumento dei volumi attraverso un modello flessibile…",
-   "link": "https://www.lanazione.it/umbria/cronaca/nel-2026-assalto-al-pronto-f6941c46",
-   "published": "2026-11-13T10:00",
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Trenord, in circolazione poco meno del 40% dei treni durante lo sciopero",
+   "summary": "Rilevamento effettuato alle 17, prima delle corse garantite serali",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/trenord-in-circolazione-poco-meno-del-40-dei-treni-durante-lo-sciopero_c02b09af-d5cc-4be6-9a03-1271bdf95087.html",
+   "published": "2026-12-04T19:26",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
   },
   {
-   "id": "8dda957bd189623d",
-   "zone": "firenze",
+   "id": "13024d91bd4457f6",
+   "zone": "montpellier",
    "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
+   "source_id": "midilibre",
+   "source": "Midi Libre",
    "kind": "protest",
-   "severity": "high",
-   "title": "Caso manganelli, \"rivedere regole d’ingaggio. Ordine pubblico, chiediamo norme più precise\"",
-   "summary": "Il sindacato Fsp polizia di Pisa, con il segretario Lorenzo Cardogna, esprime \"piena solidarietà ai 9 polizioti all’epoca in servizio alla Questura di Pisa e il Reparto Mobile di Firenze, destinatari della citazione diretta a giudizio per i fatti avvenuti il 23 febbraio 2024 durante la manifestazio…",
-   "link": "https://www.lanazione.it/pisa/cronaca/caso-manganelli-rivedere-regole-dingaggio-4ad61095",
-   "published": "2026-11-13T09:59",
+   "severity": "medium",
+   "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
+   "summary": "Cluster 17 a dévoilé, jeudi 3 décembre, son nouveau sondage sur le rejet des personnalités politiques, ainsi que le rejet des blocs politiques selon la priorité. Voici ce qu’il faut retenir de ce dernier baromètre.",
+   "link": "https://www.midilibre.fr/2026/12/04/sondage-presidentielle-2027-faire-barrage-a-lfi-plutot-quau-rn-lecart-se-resserre-la-defiance-vis-a-vis-de-jean-luc-melenchon-en-baisse-13686608.php",
+   "published": "2026-12-04T18:47",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
   },
   {
-   "id": "eb99fdf613a1a8f1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "“Una domenica per la salute”. Ecografie mammarie e prevenzione cardiovascolare",
-   "summary": "Una domenica per la salute. Domenica 22 novembre, dalle 10 alle 16, a Porcari, sarà possibile eseguire ecografie mammarie all’interno del palazzo comunale e controlli per la prevenzione cardiovascolare con il Cardiocamper, in piazza Orsi. L’iniziativa, promossa anche dalla Commissione Pari Opportun…",
-   "link": "https://www.lanazione.it/lucca/cronaca/una-domenica-per-la-salute-7da25cdf",
-   "published": "2026-11-13T09:58",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "83b7bec39b52da82",
+   "id": "9a6ad94a477846d6",
    "zone": "fr_national",
    "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
    "kind": "protest",
-   "severity": "high",
-   "title": "VIDÉOS - Mobilisation des lycéens : \"Il y a de la peur\", dénonce le SNPDEN, premier syndicat des proviseurs",
-   "summary": "Insultés, menacés, voire blessés en marge des mobilisations lycéennes de ces dernières semaines, les proviseurs sont appelés à se rassembler ce vendredi pour dénoncer des violences \"inacceptables\", défend sur ICI Gironde Nicolas Bonnet, proviseur à Libourne et représentant du SNPDEN.",
-   "link": "https://www.ici.fr/emissions/l-invite-de-ici-gironde/mobilisation-des-lyceens-il-y-a-de-la-peur-denonce-le-snpden-premier-syndicat-des-proviseurs-5877970?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T07:44",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
+   "summary": "Quelques dizaines de militants ont chahuté le déplacement du président du Rassemblement national.",
+   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T18:07",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "912de8e9fa0614cc",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Acceso l'Albero del Dono, l'abete di 26 m in piazza Duomo a Milano",
+   "summary": "Piazza gremita di cittadini e turisti nonostante le polemiche dei giorni scorsi",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/acceso-lalbero-del-dono-in-piazza-duomo-a-milano_ea290c67-12d9-492d-8932-67fb8e48d27c.html",
+   "published": "2026-12-04T17:44",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "a96909fbd3c197b3",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "PHOTOS - Les pompiers de l'Hérault montent un cortège symbolique pour dénoncer le manque de moyens et reconnaissance",
+   "summary": "Les pompiers se sont réunis à Montpellier et Béziers ce vendredi 4 décembre, jour de la sainte-Barbe devant les préfectures. Ils suivent la mobilisation nationale de la profession et ont déposé casques et cercueils au sol pour dénoncer un manque de moyens et de reconnaissance de la profession.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/photos-les-pompiers-de-l-herault-font-un-cortege-symbolique-pour-denoncer-le-manque-de-moyens-et-reconnaissance-4980366?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-04T17:18",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "b8d3c655796af252",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il Servizio Sanitario Nazionale siamo noi. Perché andare in piazza il 5 dicembre",
+   "summary": "Sabato 5 dicembre in piazza, a Roma, cittadini e medici insieme per salvare la sanità pubblica . “Più salute e meno armi” è la ragione sostanziale per cui il Sindacato Medici italiani, unico sindacato della Medicina Generale, ha deciso di aderire all’iniziativa. I tagli reali al fondo sanitario, i…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/sciopero-sanita-pubblica-roma-5-dicembre-ragioni-analisi/8592806/",
+   "published": "2026-12-04T15:52",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "53f957bca5884f1a",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Curarsi è diventato un privilegio”. Medici, infermieri e pazienti in piazza per la sanità pubblica e contro la manovra del governo Meloni",
+   "summary": "Uniti per salvare il Servizio sanitario nazionale . Medici, infermieri, specializzandi, studenti universitari. Ma anche associazioni di pazienti e ordini professionali. Le organizzazioni che hanno aderito alla manifestazione nazionale in difesa della sanità pubblica , in programma sabato 5 dicembre…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/manifestazione-sanita-pubblica-roma-5-dicembre-notizie/8591201/",
+   "published": "2026-12-04T15:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "1d5f87dc698a5f2e",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "“Stanchi di lavorare in condizioni precarie mentre si buttano soldi per i gettonisti”: 7mila in corteo a Genova e sale operatorie chiuse per lo sciopero della…",
+   "summary": "“Siamo stanchi di dover lavorare in condizioni precarie, vedendo risorse buttate a mare con i gettonisti, con i servizi esterni, con gli esami che non si possono fare”. Sono oltre 7mila , secondo Fp Cgil e Uil Fp, le persone scese in piazza a Genova per lo sciopero regionale della sanità . Medici,…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/04/sciopero-sanita-liguria-genova-corteo-notizie/8593225/",
+   "published": "2026-12-04T15:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "a19cb2e27b44088c",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Après des mois de blocage, les experts de l'ONU sur le climat arrachent un budget pour leurs travaux, mais toujours pas de calendrier pour leurs prochains rapp…",
+   "summary": "Les scientifiques du Giec étaient dans le flou depuis des mois quant au budget alloué par les gouvernements pour financer leurs futurs travaux.",
+   "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-des-mois-de-blocage-les-experts-de-l-onu-sur-le-climat-arrachent-un-budget-pour-leurs-travaux-mais-toujours-pas-de-calendrier-sur-leurs-prochains-rapports_8314368.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T14:52",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "bc705ef5fba204c9",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo degli studenti a Firenze, carica delle forze dell'ordine",
+   "summary": "Intervento quando i manifestanti hanno tentato raggiungere piazza della Signoria",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-degli-studenti-a-firenze-carica-delle-forze-dellordine_96b96f08-719a-411a-a993-b795486c0cc7.html",
+   "published": "2026-12-04T14:36",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "1bacd793b1054e2d",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : Marine Le Pen qualifiée de \"camionneuse\"… des vieux tweets de David Lisnard ressortis par les députés RN",
+   "summary": "Le maire de Cannes et candidat à la présidentielle David Lisnard fait face aux critiques d’élus du Rassemblement national après l’exhumation de deux anciens messages publiés sur X en décembre 2010 et mars 2011,...",
+   "link": "https://www.midilibre.fr/2026/12/04/presidentielle-2027-marine-le-pen-qualifiee-de-camionneuse-des-vieux-tweets-de-david-lisnard-ressortis-par-les-deputes-rn-13686236.php",
+   "published": "2026-12-04T14:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "eb82a2eb263a8f3a",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo studenti a Firenze, carica delle forze dell'ordine",
+   "summary": "Intervento quando i manifestanti hanno tentato raggiungere piazza della Signoria",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-studenti-a-firenze-carica-delle-forze-dellordine_ded364a5-4fb5-4fba-a4dd-411ef7fcccf8.html",
+   "published": "2026-12-04T13:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "704e133875ca65f2",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo degli studenti, carica delle forze dell’ordine a Firenze e momenti di tensione. Arrestato un 20enne",
+   "summary": "Firenze, 4 dicembre 2026 – Momenti di tensione questa mattina nel centro storico di Firenze, in occasione della manifestazione studentesca contro il caro vita e il riarmo. Le forze dell’ordine hanno effettuato una carica di alleggerimento in piazza San Firenze. PRESSPHOTO Firenze, corteo studenti R…",
+   "link": "https://www.lanazione.it/firenze/cronaca/corteo-studenti-tensione-carica-polizia-ozn970vw",
+   "published": "2026-12-04T12:15",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "5b874c2e045e43a6",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Corteo per sciopero a Milano aperto dai lavoratori della Scala",
+   "summary": "",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/corteo-per-sciopero-a-milano-aperto-dai-lavoratori-della-scala_4fefaf46-e0a8-480d-83cf-6a3de4b84d85.html",
+   "published": "2026-12-04T11:56",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "6b89cb47e2b455ab",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Il faut repartir au combat\" : atteint de leucémie, le petit Elio fait face à une rechute, six mois après une greffe de moelle osseuse grâce à une mobilisation…",
+   "summary": "Six mois après une greffe de moelle osseuse à l'hôpital de la Timone à Marseille, le petit garçon de 5 ans est victime d'une rechute. \"Un nouvel Everest à franchir\", écrivent les parents effondrés.",
+   "link": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/il-faut-repartir-au-combat-elio-le-petit-garcon-atteint-d-une-leucemie-fait-face-a-une-rechute-six-mois-apres-sa-greffe-3460658.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-04T10:55",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "f3dc49cf459e420d",
@@ -2385,7 +2691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "d79b6f50b8e5a423",
@@ -2403,7 +2709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "1e2887251c2b25ab",
@@ -2421,7 +2727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "f727846024d38bbd",
@@ -2439,25 +2745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "86ecbbcb71dadd56",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
-   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
-   "published": "2026-12-04T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "ef21100195f94888",
@@ -2475,7 +2763,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
+  },
+  {
+   "id": "86ecbbcb71dadd56",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
+   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
+   "published": "2026-12-04T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "6bb7acef1ca27e96",
@@ -2493,7 +2799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "0f75480bb6292625",
@@ -2529,7 +2835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "ed9bb88157d7b455",
@@ -2547,7 +2853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "9add25befc2b7283",
@@ -2565,7 +2871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "1531ced350e99b65",
@@ -2583,7 +2889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "6a4e9542ceb12f3a",
@@ -2601,7 +2907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "a8cc8ebce92fe501",
@@ -2619,7 +2925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "be7048e8d015e852",
@@ -2637,7 +2943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "27435bdc4a119286",
@@ -2655,7 +2961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "0e4c6b4bc01694a7",
@@ -2673,7 +2979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "3cbe66b860832892",
@@ -2691,7 +2997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "a3a7d79628f1b2b4",
@@ -2709,7 +3015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "675b004b560fdd4c",
@@ -2781,7 +3087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "a63b7042bc92b3ea",
@@ -2799,7 +3105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "d9e7244e0766a7b9",
@@ -2817,7 +3123,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "0dc4a0a3c36921ad",
@@ -2835,7 +3141,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "2c7bdd9a4f55eebe",
@@ -2853,7 +3159,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "4b92df6c7b6a4fb1",
@@ -2871,7 +3177,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "73a15194a733990d",
@@ -3069,7 +3375,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "63e37fd8dad859bb",
@@ -3087,7 +3393,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "435aa25f47444749",
@@ -3123,7 +3429,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "533b2f4caed56841",
@@ -3141,7 +3447,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "14b3508ee5fb50e6",
@@ -3159,7 +3465,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "6126f4655774a0be",
@@ -3231,7 +3537,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "48f2839457114a50",
@@ -3249,7 +3555,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "3064ba7bc1361049",
@@ -3267,7 +3573,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "2c3f3566e78bb5b1",
@@ -3519,7 +3825,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "36add25a82687d90",
@@ -5463,7 +5769,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-04T10:16"
+   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "cbb02841a13afff6",
@@ -10978,42 +11284,6 @@
    "last_seen": "2026-11-14T04:15"
   },
   {
-   "id": "412dde5597b2bbef",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Sciopero trasporti, dalle 18 metrò M1, M2 e M3 chiuse a Milano",
-   "summary": "Atm: 'Tram, bus e filobus sono in servizio ma potrebbero esserci rallentamenti'",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/13/sciopero-trasporti-dalle-18-metro-m1-m2-e-m3-chiuse-a-milano_16b3452d-ad12-45be-96f8-de5ec0398284.html",
-   "published": "2026-11-13T18:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
-   "id": "7286a3987a514923",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Crise sociale : le gouvernement veut systématiser les sanctions disciplinaires contre les élèves impliqués dans les blocages de lycées",
-   "summary": "\"Une procédure disciplinaire doit être systématiquement et rapidement engagée à l'encontre de tout élève ayant participé à la déstabilisation de l'établissement\", écrivent les ministres Edouard Geffray et Laurent Nuñez dans un télégramme adressé aux recteurs et aux préfets.",
-   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/direct-crise-sociale-les-syndicats-de-fonctionnaires-recu-vendredi-matin-par-le-premier-ministre-pour-reclamer-de-meilleurs-salaires_8280482.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-13T18:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
    "id": "a4cec68658be5f40",
    "zone": "fr_national",
    "affects": [],
@@ -11086,24 +11356,6 @@
    "last_seen": "2026-11-14T11:39"
   },
   {
-   "id": "b0515e19fe1d0aab",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lycées : le gouvernement veut systématiser les sanctions disciplinaires en cas de blocages",
-   "summary": "Le gouvernement veut renforcer et systématiser les sanctions disciplinaires à l'encontre des élèves et des personnels de l'Éducation nationale participant à des blocages de lycées, selon un télégramme envoyé ce vendredi aux recteurs et préfets et consulté par franceinfo et France Inter.",
-   "link": "https://www.ici.fr/infos/faits-divers-justice/lycees-le-gouvernement-veut-systematiser-les-sanctions-disciplinaires-en-cas-de-blocages-2264214?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-13T17:44",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
    "id": "1a1d8b64ead0ddbb",
    "zone": "it_national",
    "affects": [],
@@ -11122,78 +11374,6 @@
    "last_seen": "2026-11-14T04:15"
   },
   {
-   "id": "4c6b6e8b96a83fae",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "De CrowdStrike à Facebook, ces grandes pannes qui ont révélé notre dépendance aux géants de la tech",
-   "summary": "La panne mondiale du service de messagerie de Microsoft rappelle plusieurs incidents survenus ces dernières années qui ont perturbé les activités des entreprises et des institutions du monde entier, de plus en plus dépendantes des outils des Gafam.",
-   "link": "https://www.franceinfo.fr/internet/panne-informatique-mondiale/panne-mondiale-d-outlook-de-crowdstrike-a-facebook-ces-grandes-pannes-qui-ont-revele-notre-dependance-aux-geants-de-la-tech_8281130.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-13T16:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
-   "id": "8bf1caf64aca42e5",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : la Préfecture de police de Paris redoute une manifestation « à forte coloration antipolice »",
-   "summary": "Une note indique des risques de troubles à l’ordre public samedi, liés notamment à l’opposition au projet de loi sur la présomption d’usage légitime des armes par les forces de l’ordre qui arrive au Sénat le 19 novembre, et à la tenue du procès des policiers qui ont passé à tabac Michel Zecler.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/13/mobilisation-du-14-novembre-la-prefecture-de-police-de-paris-redoute-une-manifestation-a-forte-coloration-anti-police_6809334_3224.html",
-   "published": "2026-11-13T15:37",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
-   "id": "0e68eb5f66e7c3e2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Les syndicats de fonctionnaires sortent remontés de Matignon, la CFDT rejoint l'appel à la grève du 17 novembre",
-   "summary": "Le Premier ministre Sébastien Lecornu a reçu ce vendredi les syndicats de la fonction publique qui attendent des annonces sur les salaires. Un rendez-vous qui intervient quelques jours après un coup de pouce pour le Smic, qui ne les concerne pas, et avant une grève annoncée le 17 novembre.",
-   "link": "https://www.ici.fr/infos/economie-social/les-syndicats-de-fonctionnaires-recus-a-matignon-pour-reclamer-de-meilleurs-salaires-1971703?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T15:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
-   "id": "6c9bdaa170271155",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation sociale : l'intersyndicale appelle à la grève dans la fonction publique le 17 novembre",
-   "summary": "La CFDT a annoncé ce vendredi se joindre à l'appel à la grève et à la mobilisation dans le public le 17 novembre, lancé lundi dernier par plusieurs syndicats, après une réunion à Matignon sur les rémunérations où le gouvernement a annoncé l'ouverture d'une discussion d'un mois sur les bas salaires.",
-   "link": "https://www.ici.fr/infos/economie-social/mobilisation-sociale-une-intersyndicale-appelle-a-la-greve-dans-la-fonction-publique-le-17-novembre-3108517?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T15:10",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-13T18:44"
-  },
-  {
    "id": "e7ff31f618dc88db",
    "zone": "fr_national",
    "affects": [],
@@ -11210,60 +11390,6 @@
    "soon": false,
    "first_seen": "2026-11-13T18:44",
    "last_seen": "2026-11-14T04:15"
-  },
-  {
-   "id": "7b432ec0134cf38b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Plus de 50 manifestations attendues samedi lors de l’acte V des mobilisations sociales ; 70 000 policiers et gendarmes devraient être mobilisés",
-   "summary": "« On aura le même dispositif que samedi dernier » et que depuis le 24 octobre, a annoncé Laurent Nuñez sur LCI, précisant néanmoins que ce nombre serait affiné lors d’une réunion vendredi.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/13/acte-v-des-mobilisations-sociales-entre-50-et-60-defiles-sur-l-ensemble-du-territoire-national-prevoit-le-ministre-de-l-interieur_6809320_3224.html",
-   "published": "2026-11-13T12:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "a4be387f562506f8",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Nous sommes seuls\" face à \"une guérilla urbaine\" : le syndicat des proviseurs appelle au rassemblement ce vendredi",
-   "summary": "Après l'agression de plusieurs proviseurs en marge des blocus et manifestations lycéennes ces dernières semaines, le Syndicat national des personnels de direction de l’Éducation nationale appelle les proviseurs à se rassembler devant leur établissement ce vendredi 13 novembre à 15h.",
-   "link": "https://www.ici.fr/infos/societe/nous-sommes-devenus-des-cibles-le-syndicat-des-proviseurs-appelle-au-rassemblement-vendredi-13-novembre-6810349?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T11:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "8012b04bc331a7f5",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Attentat raciste de Trappes : le Rassemblement national annonce déposer une plainte en diffamation « très prochainement » contre Marine Tondelier",
-   "summary": "Après que les enquêteurs ont retrouvé des autocollants « Vive la France, RN, fier d’être français » chez Kevin Tessier, auteur de l’attentat, la patronne des Ecologistes avait déclaré : « Qu’est-ce qu’on fait de ce parti ? On considère qu’il est un parti comme les autres, alors que des gens tuent e…",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/13/attentat-raciste-de-trappes-le-rassemblement-national-annonce-deposer-une-plainte-en-diffamation-tres-prochainement-contre-marine-tondelier_6809304_823448.html",
-   "published": "2026-11-13T10:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
   },
   {
    "id": "086b0d1da7224a0f",
@@ -11356,42 +11482,6 @@
    "last_seen": "2026-11-13T23:54"
   },
   {
-   "id": "b47d366801f96eee",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Glicemia, pressione e controlli della vista. In Piazza Costa la prevenzione è gratuita",
-   "summary": "CITTÀ DI CASTELLO Alle Fiere di San Florido anche una finestra sulla prevenzione e la solidarietà . Controllare gratuitamente glicemia, colesterolo, pressione, ma anche donare occhiali usati per sostenere progetti solidali. Sono queste le opportunità concrete offerte ai cittadini in occasione delle…",
-   "link": "https://www.lanazione.it/umbria/cronaca/glicemia-pressione-e-controlli-della-417d92ba",
-   "published": "2026-11-13T10:02",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "e67bd56303f2627e",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Distretti bio e Slow Food in allarme per il negoziato europeo sull’agricoltura",
-   "summary": "Il negoziato europeo sulla politica agricola Comune per il periodo 2028-2034 apre scenari di profonda trasformazione per il settore primario, spingendo verso una maggiore autonomia degli Stati membri nella gestione dei fondi e delle misure di sostegno. L’orientamento emerso a Bruxelles rischia tutt…",
-   "link": "https://www.lanazione.it/pontedera/cronaca/distretti-bio-e-slow-food-7e4a0b75",
-   "published": "2026-11-13T10:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
    "id": "89972b80124662fa",
    "zone": "milano",
    "affects": [],
@@ -11410,24 +11500,6 @@
    "last_seen": "2026-11-15T08:02"
   },
   {
-   "id": "72b047d96c783dd4",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Riccione, il Comune mette in vendita posti auto e terreni: quattro procedure tra novembre e dicembre",
-   "summary": "Aperte le procedure per i parcheggi interrati del Palazzo dei Congressi, il suolo dei posti auto-box in piazzale Curiel, posti auto in piazzale Curiel e un tratto di via Del Monte",
-   "link": "https://www.sanmarinortv.sm/news/italia-c7/riccione-il-comune-mette-in-vendita-posti-auto-e-terreni-quattro-procedure-tra-novembre-e-dicembre-a298460",
-   "published": "2026-11-13T09:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
    "id": "a79018b54afaf43f",
    "zone": "montpellier",
    "affects": [],
@@ -11444,42 +11516,6 @@
    "soon": false,
    "first_seen": "2026-11-13T11:32",
    "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "60274f8fc85f4fc4",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Comment voulez-vous qu'on rattrape ça ?\" : face aux blocages de leur lycée, des proviseurs parisiens racontent leur désarroi",
-   "summary": "Le syndicat SNPDEN-Unsa appelle les proviseurs à se rassembler devant leur établissement vendredi à 15 heures. Deux chefs d'établissement interrogés par franceinfo déplorent une situation \"intenable\".",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/comment-voulez-vous-qu-on-rattrape-ca-face-aux-blocages-de-leur-lycee-des-proviseurs-parisiens-racontent-leur-desarroi_8279750.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-13T07:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "2713f7fbf7be44f6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Blocage de l'université : un étudiant de La Rochelle porte plainte pour harcèlement en ligne et menaces de mort",
-   "summary": "Opposé au blocage de l'université de La Rochelle, un étudiant est la cible de harcèlement en ligne depuis deux semaines. Il a porté plainte au commissariat de La Rochelle. Le parquet dit prendre l'affaire très au sérieux et a ouvert une enquête.",
-   "link": "https://www.ici.fr/nouvelle-aquitaine/charente-maritime-17/la-rochelle/blocage-de-l-universite-un-etudiant-de-la-rochelle-porte-plainte-pour-harcelement-en-ligne-et-menaces-de-mort-4986784?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T06:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T11:32"
   },
   {
    "id": "dd3c58597fc1f6ba",
@@ -11590,24 +11626,6 @@
    "last_seen": "2026-11-14T11:39"
   },
   {
-   "id": "eb7e96d2924d8563",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Medici e studenti uniti per la sanità, il 5 dicembre in piazza",
-   "summary": "Anche gli infermieri contro la manovra: 'Si investe sul privato'. Protestano i presidi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/medici-e-studenti-uniti-per-la-sanita-il-5-dicembre-in-piazza_f0ee4eeb-dc12-4f70-91da-79dace74b2bb.html",
-   "published": "2026-11-10T18:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-10T19:06",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
    "id": "366ff23e1992c701",
    "zone": "sanmarino",
    "affects": [],
@@ -11624,78 +11642,6 @@
    "soon": false,
    "first_seen": "2026-11-10T19:06",
    "last_seen": "2026-11-19T12:21"
-  },
-  {
-   "id": "0ba1891151ac9f17",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "DirigentiScuola riprende stato di agitazione e annuncia sciopero fame e sete",
-   "summary": "Fratta, chiediamo perequazione stipendi e rispetto degli impegni presi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/dirigentiscuola-riprende-stato-di-agitazione-e-annuncia-sciopero-fame-e-sete_b1e79295-b2a9-45e4-aad3-f08469f23db7.html",
-   "published": "2026-11-10T13:58",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-10T19:06",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "6a048cc0b9edcc2e",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Con il nuovo decreto sicurezza nel Torinese 30 sanzioni per i cortei",
-   "summary": "I movimenti lanciano vademecum e cassa per far fronte alle multe",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/10/con-il-nuovo-decreto-sicurezza-nel-torinese-30-sanzioni-per-i-cortei_fce30813-3cab-4431-81a2-e0b0da97fb4c.html",
-   "published": "2026-11-10T12:39",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-10T19:06",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "bdd8f97cacaaed38",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Certains commerces ont perdu 80% de chiffre d'affaires\", Laurent Roy président des commerçants du jeu de Paume",
-   "summary": "Quel est l'impact des manifestations sur les commerces du centre-ville de Montpellier ? Pour limiter la perte de chiffre d'affaires, la préfecture autorise l'ouverture les dimanches jusqu'à Noël.",
-   "link": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-herault/certains-commerces-ont-perdu-80-de-chiffre-d-affaire-laurent-roy-psdt-des-commercants-du-jeu-de-paume-1440418?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-09T07:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-13T11:32"
-  },
-  {
-   "id": "103b668c8c628d4c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Jordan Bardella en superstar à la Grande Motte, la popularité du Président du RN y reste manifestement intacte",
-   "summary": "Jordan Bardella a passé l'après-midi de ce dimanche à La Grande Motte. Le président du Rassemblement national est venu y signer son troisième et dernier livre intitulé \"Gouverner\" aux éditions Fayard. Et il a fallu s'armer de patience avant de pouvoir l'approcher et obtenir ainsi sa signature.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/jordan-bardella-en-superstar-a-la-grande-motte-la-popularite-du-president-du-rn-y-reste-manifestement-intacte-4777139?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-09T07:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-09T10:41",
-   "last_seen": "2026-11-13T11:32"
   },
   {
    "id": "b747791020de1822",
