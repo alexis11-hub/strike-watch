@@ -1,6 +1,78 @@
 {
- "updated": "2026-12-05T10:11",
+ "updated": "2026-12-05T18:47",
  "events": [
+  {
+   "id": "9a0df1689d688e28",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »",
+   "summary": "Le préfet a salué le fait que les organisateurs de la manifestation avaient respecté le caractère uniquement « statique » du rassemblement. Tout en critiquant les « violences » menées par 250 personnes, qui ont, selon lui, procédé à « des jets de pierre, des jets d’excréments et des jets de peintur…",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html",
+   "published": "2026-12-05T19:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "c4c72e368cc172fc",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Firenze, 200 in piazza per l'arresto del 20enne. Il provvedimento era scattato in base alle nuove norme sulla sicurezza nei cortei",
+   "summary": "Firenze, 5 dicembre 2026 – Circa 200 manifestanti stanno sfilando da piazza Santissima Annunziata al mercato di Sant'Ambrogio a Firenze in segno di protesta dopo l'arresto, ieri, di un ragazzo di 20 anni, durante gli scontri avvenuti al corteo studentesco. I manifestanti, che protestano contro le d…",
+   "link": "https://www.lanazione.it/firenze/cronaca/firenze-200-in-piazza-per-larresto-del-20enne-il-provvedimento-era-scattato-in-base-alle-nuove-norme-sulla-sicurezza-nei-cortei-shfd4tr2",
+   "published": "2026-12-05T15:36",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "ef404bfa9b0ace9f",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Canon français à Vannes : des affrontements violents entre manifestants et policiers, tandis que le banquet a commencé",
+   "summary": "À Vannes, les forces de l’ordre ont utilisé samedi un canon à eau et des grenades lacrymogènes face aux opposants au banquet du Canon français. Quelque 650 policiers et gendarmes sont mobilisés, une semaine après les...",
+   "link": "https://www.midilibre.fr/2026/12/05/canon-francais-a-vannes-des-affrontements-violents-entre-manifestants-et-policiers-tandis-que-le-banquet-a-commence-13687955.php",
+   "published": "2026-12-05T12:57",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "fe8774ef0c40013a",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Banquet du Canon français à Vannes : 650 policiers mobilisés et déjà plusieurs interpellations… Va-t-on assister à de nouvelles scènes de violence ce samedi ?",
+   "summary": "Un important dispositif de sécurité est déployé ce samedi 5 décembre à Vannes pour un banquet du Canon français, où quelque 3 000 convives sont attendus. Un rassemblement d’opposants est prévu, une semaine après les...",
+   "link": "https://www.midilibre.fr/2026/12/05/banquet-du-canon-francais-a-vannes-jusqua-3-000-opposants-attendus-et-650-policiers-mobilises-va-t-on-assister-a-de-nouvelles-violences-ce-samedi-13687800.php",
+   "published": "2026-12-05T11:09",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
   {
    "id": "15d139098f8a55a8",
    "zone": "montpellier",
@@ -71,7 +143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "aa2c9af2c98d4079",
@@ -89,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "196ca138cd931cb5",
@@ -107,7 +179,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "96a06699c91ccdbe",
@@ -125,7 +197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "ed22caa9e2463c53",
@@ -143,7 +215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "7c0b1f4047ec6f50",
@@ -161,7 +233,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "3cac8fc7a16831c1",
@@ -197,7 +269,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "d282666fcfcc14f9",
@@ -233,7 +305,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "9b5e2dd3d927df00",
@@ -305,7 +377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "33b6825caf9f2c63",
@@ -343,7 +415,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "c38272aab5a0b5ef",
@@ -2134,24 +2206,6 @@
    "last_seen": "2026-11-17T08:20"
   },
   {
-   "id": "471330871f082967",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "DIRECT Manifestations du 14 novembre : 3 500 personnes à Montpellier, six interpellations d'après la préfète… les dernières informations",
-   "summary": "Une nouvelle journée de mobilisations \"contre la vie chère\" est prévue ce samedi 14 novembre, dans toute la France, à l’appel des gilets jaunes et de plusieurs organisations de la jeunesse. Entre 50 et 60 défilés...",
-   "link": "https://www.midilibre.fr/2026/11/14/direct-manifestations-du-14-novembre-suivez-avec-nous-la-journee-de-mobilisation-a-lappel-des-gilets-jaunes-et-dorganisation-de-la-jeunesse-13652337.php",
-   "published": "2026-11-14T17:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
    "id": "88c0ccc0ee9e06af",
    "zone": "fr_national",
    "affects": [],
@@ -2226,24 +2280,6 @@
    "last_seen": "2026-11-17T00:30"
   },
   {
-   "id": "71293921bc9671c5",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "DIRECT Manifestations du 14 novembre : entre 50 et 60 défilés dans toute la France, 70 000 policiers mobilisés et des craintes de débordements",
-   "summary": "Une nouvelle journée de mobilisations \"contre la vie chère\" est prévue ce samedi 14 novembre, dans toute la France, à l’appel des gilets jaunes et de plusieurs organisations de la jeunesse. Entre 50 et 60 défilés...",
-   "link": "https://www.midilibre.fr/2026/11/14/direct-manifestations-du-14-novembre-suivez-avec-nous-la-journee-de-mobilisation-a-lappel-des-gilets-jaunes-et-dorganisation-de-la-jeunesse-13652337.php",
-   "published": "2026-11-14T11:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
    "id": "20a3edb38c2039ed",
    "zone": "it_national",
    "affects": [],
@@ -2280,6 +2316,258 @@
    "last_seen": "2026-11-15T01:18"
   },
   {
+   "id": "e9c1e7d731cf893b",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Canon français à Vannes : 84 infractions, trois gardes à vue et des armes saisies, bilan des tensions au banquet ce samedi",
+   "summary": "Le banquet du Canon français et la manifestation de ses opposants se sont déroulés sans incident majeur samedi à Vannes. Un dispositif de 650 policiers et gendarmes était mobilisé. Trois personnes ont été placées en...",
+   "link": "https://www.midilibre.fr/2026/12/05/canon-francais-a-vannes-84-infractions-trois-gardes-a-vue-et-des-armes-saisies-bilan-des-tensions-au-banquet-ce-samedi-13688419.php",
+   "published": "2026-12-05T19:22",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "50d5034430862b16",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
+   "summary": "Les marins contestent la procédure d'infraction de la Commission européenne demandant à la France, l'Italie et l'Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l'obligation de battre le pavillon national pour les navires de remorquage.",
+   "link": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-05T18:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "52e6bd09bfb72e69",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"On n'est pas nombreux mais suffisamment\" : à Montpellier, les manifestants veulent que le mouvement continue",
+   "summary": "Quelques centaines de personnes se sont à nouveau réunies à Montpellier, samedi 5 décembre, sur les places Albert 1er et Jean-Jaurès. Une mobilisation en baisse, avec peu de lycéens et d'étudiants, mais qui ne décourage pas ceux qui manifestent.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/on-n-est-pas-nombreux-mais-suffisamment-a-montpellier-les-manifestants-veulent-que-le-mouvement-continue-2621246?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-05T18:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "62677c49bdb9309a",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : jets d’œufs et projectiles, Éric Zemmour chassé par des manifestants à Amiens, il se réfugie dans une cathédrale",
+   "summary": "Éric Zemmour a écourté ce samedi 5 décembre sa visite au marché de Noël d’Amiens, visé par des slogans hostiles et des jets de projectiles, a constaté l’AFP. Le candidat Reconquête à la présidentielle s’est réfugié...",
+   "link": "https://www.midilibre.fr/2026/12/05/presidentielle-2027-jets-doeufs-et-projectiles-eric-zemmour-chasse-par-des-manifestants-a-amiens-il-se-refugie-dans-une-cathedrale-13688358.php",
+   "published": "2026-12-05T18:28",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "5cb09132c0e95ef0",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
+   "summary": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
+   "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
+   "published": "2026-12-05T18:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "53c9b77f13a84613",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "‘La Terra chiamò’, migliaia in piazza a Roma per il clima. Schlein: “Una priorità dei progressisti”. Conte: “Paghi chi inquina”",
+   "summary": "Accelerare l’uscita dai combustibili fossili e lo sviluppo delle rinnovabili, finanziare e attuare con urgenza il Piano nazionale di adattamento ai cambiamenti climatici, tassare gli extraprofitti dell’industria fossile e portare al 30% la superficie terrestre e marina protetta. Sono le richieste p…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/05/manifestazione-clima-roma-terra-chiamo-notizie/8594003/",
+   "published": "2026-12-05T16:36",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "40ca509d314c3ee4",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_tos",
+   "source": "ANSA 托斯卡纳",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestante arrestato a Firenze, corteo di protesta sfila in centro",
+   "summary": "In 200 da piazza Santissima Annunziata al mercato di Sant'Ambrogio",
+   "link": "https://www.ansa.it/toscana/notizie/2026/12/05/manifestante-arrestato-a-firenze-corteo-di-protesta-sfila-in-centro_7d88ffae-350e-4465-90a6-d7154bb27824.html",
+   "published": "2026-12-05T16:09",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "8fea45534e9da8d6",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "'Difendiamo la sanità pubblica', migliaia in corteo a Roma",
+   "summary": "Presenti oltre 60 organizzazioni, rivendicano aumenti e assunzioni",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/difendiamo-la-sanita-pubblica-migliaia-in-corteo-a-roma_c0189ac7-8f3f-41de-8b34-004b8fe664b9.html",
+   "published": "2026-12-05T16:06",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "8034d9d42344426e",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Soldi alla sanità pubblica, né ai privati né alla guerra”: medici, infermieri e pazienti in corteo a Roma. I sindacati: “Siamo in 10mila”",
+   "summary": "Da piazza Vittorio Emanuele II, passando per via Merulana, piazza di Santa Maria Maggiore e via Cavour, fino ai Fori Imperiali. Il corteo di medici, infermieri, specializzandi e cittadini percorre le strade della Capitale , in difesa della sanità pubblica e del diritto alla salute. Secondo i sindac…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/05/manifestazione-sanita-pubblica-roma-corteo-notizie/8594026/",
+   "published": "2026-12-05T15:47",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "4e18554ca1134b26",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le coup d'envoi de Manchester United-Coventry retardé à cause d'une manifestation de supporters ayant bloqué la route du bus mancunien",
+   "summary": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
+   "link": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-05T15:24",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "b89848d51a1b4dc0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Campus fermé à Paul-Valéry, cours et examens à distance : ces blocages étudiants qui fracturent un peu plus le monde universitaire",
+   "summary": "Dans la foulée du mouvement lycéen, les étudiants maintiennent des blocus sur de nombreux campus. À Paul-Valéry, à Montpellier, la situation est tendue et l’instauration de cours à distance divise la communauté...",
+   "link": "https://www.midilibre.fr/2026/12/05/campus-ferme-a-paul-valery-cours-et-examens-a-distance-ces-blocages-etudiants-qui-fracturent-un-peu-plus-le-monde-universitaire-13684511.php",
+   "published": "2026-12-05T14:25",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T10:10",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "4a19fb3d58dc5b41",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lycée Jean-Monnet à Montpellier : retour en distanciel dès le 7 décembre après de nouveaux blocages et incidents",
+   "summary": "Après de nouveaux blocages et des incidents, le lycée Jean-Monnet est le dernier établissement montpelliérain encore perturbé. Les cours repasseront en distanciel dès ce lundi 7 décembre, selon les informations de la...",
+   "link": "https://www.midilibre.fr/2026/12/05/lycee-jean-monnet-a-montpellier-retour-en-distanciel-des-le-7-decembre-apres-de-nouveaux-blocages-et-incidents-13686952.php",
+   "published": "2026-12-05T12:18",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "2399da7e9c34fd75",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Louane dans la fausse playlist de Jordan Bardella : la chanteuse en profite pour tacler le président du Rassemblement national",
+   "summary": "Louane a réagi vendredi 4 décembre à une fausse playlist Spotify de Jordan Bardella publiée par Quotidien, qui inclut une de ses chansons. La chanteuse en a profité pour critiquer le président du Rassemblement...",
+   "link": "https://www.midilibre.fr/2026/12/05/louane-dans-la-fausse-playlist-de-jordan-bardella-la-chanteuse-en-profite-pour-tacler-le-president-du-rassemblement-national-13687920.php",
+   "published": "2026-12-05T12:10",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "13024d91bd4457f6",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
+   "summary": "Cluster 17 a dévoilé, jeudi 3 décembre, son nouveau sondage sur le rejet des personnalités politiques, ainsi que le rejet des blocs politiques selon la priorité. Voici ce qu’il faut retenir de ce dernier baromètre.",
+   "link": "https://www.midilibre.fr/2026/12/04/sondage-presidentielle-2027-faire-barrage-a-lfi-plutot-quau-rn-lecart-se-resserre-la-defiance-vis-a-vis-de-jean-luc-melenchon-en-baisse-13686608.php",
+   "published": "2026-12-05T11:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T19:18",
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
    "id": "b5462b1c33ba65a0",
    "zone": "montpellier",
    "affects": [],
@@ -2295,25 +2583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
-   "id": "b89848d51a1b4dc0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Campus fermé à Paul-Valéry, cours et examens à distance : ces blocages étudiants qui fracturent un peu plus le monde universitaire",
-   "summary": "Dans la foulée du mouvement lycéen, les étudiants maintiennent des blocus sur de nombreux campus. À Paul-Valéry, à Montpellier, la situation est tendue et l’instauration de cours à distance divise la communauté...",
-   "link": "https://www.midilibre.fr/2026/12/05/campus-ferme-a-paul-valery-cours-et-examens-a-distance-ces-blocages-etudiants-qui-fracturent-un-peu-plus-le-monde-universitaire-13684511.php",
-   "published": "2026-12-05T07:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "ecf47c022985673c",
@@ -2331,7 +2601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "1588b8fd57b1148c",
@@ -2349,7 +2619,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
+  },
+  {
+   "id": "f2ffaae4f97a3faf",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Svolta per via Salvagnoli: \"Oltre 30 nuove residenze\". E si ristrutturano gli alloggi Erp",
+   "summary": "FIRENZE \"Sblocchiamo una trasformazione urbanistica con cui un edificio storico della nostra città tornerà alla vita, e che al tempo stesso libererà risorse preziose a beneficio della città e per la tutela del suo patrimonio storico e architettonico\". Canta vittoria l’assessora all’Urbanistica Cate…",
+   "link": "https://www.lanazione.it/firenze/cronaca/alloggi-erp-in-area-unesco-0e77434d",
+   "published": "2026-12-05T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T18:46",
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "1a9926251442c8cc",
@@ -2385,7 +2673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "52f418739e3ad7e8",
@@ -2403,7 +2691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "68cf8b650742b8eb",
@@ -2421,7 +2709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "bf65ebb65c236399",
@@ -2439,25 +2727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
-   "id": "13024d91bd4457f6",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
-   "summary": "Cluster 17 a dévoilé, jeudi 3 décembre, son nouveau sondage sur le rejet des personnalités politiques, ainsi que le rejet des blocs politiques selon la priorité. Voici ce qu’il faut retenir de ce dernier baromètre.",
-   "link": "https://www.midilibre.fr/2026/12/04/sondage-presidentielle-2027-faire-barrage-a-lfi-plutot-quau-rn-lecart-se-resserre-la-defiance-vis-a-vis-de-jean-luc-melenchon-en-baisse-13686608.php",
-   "published": "2026-12-04T18:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "9a6ad94a477846d6",
@@ -2493,7 +2763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "a96909fbd3c197b3",
@@ -2511,7 +2781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "b8d3c655796af252",
@@ -2601,7 +2871,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "1bacd793b1054e2d",
@@ -2637,7 +2907,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "704e133875ca65f2",
@@ -2655,7 +2925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "5b874c2e045e43a6",
@@ -2673,7 +2943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "6b89cb47e2b455ab",
@@ -2835,7 +3105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "1e2887251c2b25ab",
@@ -2853,7 +3123,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "f727846024d38bbd",
@@ -2871,7 +3141,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "86ecbbcb71dadd56",
@@ -2889,7 +3159,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "ef21100195f94888",
@@ -2907,7 +3177,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "6bb7acef1ca27e96",
@@ -2925,7 +3195,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "0f75480bb6292625",
@@ -2961,7 +3231,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "ed9bb88157d7b455",
@@ -2979,7 +3249,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "9add25befc2b7283",
@@ -2997,7 +3267,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "1531ced350e99b65",
@@ -3015,7 +3285,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "6a4e9542ceb12f3a",
@@ -3033,7 +3303,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "a8cc8ebce92fe501",
@@ -3051,7 +3321,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "be7048e8d015e852",
@@ -3123,7 +3393,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "a3a7d79628f1b2b4",
@@ -3267,7 +3537,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "2c7bdd9a4f55eebe",
@@ -3501,7 +3771,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "63e37fd8dad859bb",
@@ -3519,7 +3789,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "435aa25f47444749",
@@ -3951,7 +4221,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "36add25a82687d90",
@@ -5895,7 +6165,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-05T10:10"
+   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "cbb02841a13afff6",
@@ -10762,60 +11032,6 @@
    "last_seen": "2026-11-17T23:58"
   },
   {
-   "id": "a74272f3f89da153",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 14 novembre : 200.000 manifestants selon les syndicats, 106.000 selon le ministère",
-   "summary": "De nouvelles manifestations ont eu lieu pour le cinquième samedi consécutif de mobilisation contre la \"vie chère\", à l'appel de la coordination des gilets jaunes et des organisations de jeunesse. Suivez la mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-14T18:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
-   "id": "95b98a29cdf6c385",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 14 novembre : 200.000 manifestants selon les syndicats, 106.000 selon le ministère",
-   "summary": "De nouvelles manifestations ont eu lieu pour le cinquième samedi consécutif de mobilisation contre la \"vie chère\", à l'appel de la coordination des gilets jaunes et des organisations de jeunesse. Suivez la mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-14T18:04",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
-   "id": "bfd6833f6f5a2717",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 14 novembre : entre 106 000 et 200 000 personnes ont défilé en France, selon les estimations du ministère de l'Intérieur et de l'intersyndica…",
-   "summary": "A Paris, la manifestation s'est déroulée \"sans incident\", selon la préfecture de police.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-14-novembre-suivez-la-journee-de-mobilisation-a-l-appel-de-gilets-jaunes-et-d-organisations-de-jeunesse_8281187.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T17:58",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
    "id": "fbf9994af6230d60",
    "zone": "fr_national",
    "affects": [],
@@ -10850,24 +11066,6 @@
    "soon": false,
    "first_seen": "2026-11-14T17:18",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "58f122884bc111c4",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La panne du site de fanfictions AO3, victime d’un « incident de sécurité », génère mobilisation et tensions",
-   "summary": "Le site aux 18 millions de « fanfictions », des déclinaisons littéraires d’œuvres existantes rédigées par des fans, est inaccessible depuis le 29 octobre. En cause, un « incident de sécurité » qui laisse ses utilisateurs désœuvrés et réveille des tensions au sein de cette communauté centrale de la…",
-   "link": "https://www.lemonde.fr/pixels/article/2026/11/14/la-panne-du-site-de-fanfictions-ao3-victime-d-un-incident-de-securite-genere-mobilisation-et-tensions_6810449_4408996.html",
-   "published": "2026-11-14T17:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-14T17:18"
   },
   {
    "id": "8452fabbee3d6255",
@@ -10960,60 +11158,6 @@
    "last_seen": "2026-11-15T08:02"
   },
   {
-   "id": "938cc206a2fcd891",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : suivez l'\"acte V\" des manifestations contre la \"vie chère et pour la jeunesse\"",
-   "summary": "L'\"acte V\" de la mobilisation contre la \"vie chère et pour la jeunesse\" a lieu ce samedi 14 novembre, après quatre week-ends de mobilisation. La coordination des gilets jaunes, les organisations de jeunesse et certains syndicats appellent à de nouvelles actions. Suivez la mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-14T12:18",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
-   "id": "f3021f5d0cd79f65",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : suivez l'\"acte V\" des manifestations contre la \"vie chère et pour la jeunesse\"",
-   "summary": "L'\"acte V\" de la mobilisation contre la \"vie chère et pour la jeunesse\" a lieu ce samedi 14 novembre, après quatre week-ends de mobilisation. La coordination des gilets jaunes, les organisations de jeunesse et certains syndicats appellent à de nouvelles actions. Suivez la mobilisation avec ICI.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-14T12:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
-   "id": "10a8e92803fd6cbc",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 14 novembre : entre 70 000 et 120 000 manifestants attendus partout en France, hors Paris, à l'appel de gilets jaunes et d'organisations de j…",
-   "summary": "Le ministre de l'Intérieur prévoit \"entre 50 ou 60 défilés\" sur le territoire. Entre 30 000 et 60 000 manifestants sont attendus à Paris, selon les autorités. Quelque 70 000 policiers et gendarmes sont mobilisés.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-manifestations-du-14-novembre-suivez-la-journee-de-mobilisation-a-l-appel-de-gilets-jaunes-et-d-organisations-de-jeunesse_8281187.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T12:06",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
    "id": "f4fceeeb6a7677b7",
    "zone": "milano",
    "affects": [],
@@ -11104,42 +11248,6 @@
    "last_seen": "2026-11-15T15:37"
   },
   {
-   "id": "0cda8ec4afef11ab",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Cattolica, nuovo sistema per anestesia al Cervesi grazie alla Fondazione Marco Simoncelli",
-   "summary": "Donato un Atlan A350 al blocco operatorio: tecnologie avanzate per la gestione dell'anestesia e la sicurezza dei pazienti",
-   "link": "https://www.sanmarinortv.sm/news/italia-c7/cattolica-nuovo-sistema-per-anestesia-al-cervesi-grazie-alla-fondazione-marco-simoncelli-a298491",
-   "published": "2026-11-14T07:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
-   "id": "e5e194f839dae79a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La lettera-sfogo dei genitori: \"I ragazzi chiedevano dialogo\". Il dirigente: \"Mai negato\"",
-   "summary": "La protesta degli studenti non si è chiusa con le porte del liceo classico Cicognini. Dopo la mattinata di tensione arriva la presa di posizione delle famiglie. A intervenire sono i genitori della classe VC di via Baldanzi, che affidano a una lettera tutta la loro amarezza per quanto accaduto e dic…",
-   "link": "https://www.lanazione.it/prato/cronaca/la-lettera-sfogo-dei-genitori-i-8a997e8b",
-   "published": "2026-11-14T06:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
    "id": "5dd503bb833c164c",
    "zone": "rimini",
    "affects": [],
@@ -11156,24 +11264,6 @@
    "soon": false,
    "first_seen": "2026-11-15T15:37",
    "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "72d6cfd400a08b8d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La richiesta di Fratelli d’Italia: \"Quale destino per il ‘Barsanti’?\"",
-   "summary": "MASSA \"Quale destino per il ‘nuovo’ Barsanti?\". Lo dichiara Stefano Fontanelli (direttivo comunale di Fratelli d’Italia). \"Questa volta gli studenti hanno ragione a protestare. Il vecchio istituto di istruzione superiore “Barsanti” è stato da tempo abbattuto (da ex insegnante dell’istituto confesso…",
-   "link": "https://www.lanazione.it/massa-carrara/cronaca/la-richiesta-di-fratelli-ditalia-9e9ae0f6",
-   "published": "2026-11-14T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
   },
   {
    "id": "83c7b8d2d464f659",
@@ -11212,42 +11302,6 @@
    "last_seen": "2026-11-17T00:30"
   },
   {
-   "id": "2b287c6f7b6b1453",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation lycéenne : la communication opaque du gouvernement sur les chiffres des lycées perturbés et des interpellations",
-   "summary": "Depuis la rentrée du 2 novembre, l’éducation nationale ne partage plus que les chiffres des lycées entièrement bloqués. Un bilan qui minimise la mobilisation, de l’avis des chefs d’établissement. Le nombre d’interpellations, lui, est passé sous silence depuis plusieurs jours.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/14/mouvement-lyceen-la-communication-opaque-du-gouvernement-sur-les-chiffres-des-lycees-perturbes-et-des-interpellations_6809555_3224.html",
-   "published": "2026-11-14T05:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-14T11:39"
-  },
-  {
-   "id": "48aeea7612e103e2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : manifestations, revendications, dispositif de sécurité, à quoi s'attendre pour ce samedi ?",
-   "summary": "Un cinquième week-end de mobilisation réunira ce samedi 14 novembre des gilets jaunes, syndicats, organisations de jeunesse et associations dans la rue partout en France contre la vie chère. Voici à quoi il faut s'attendre.",
-   "link": "https://www.ici.fr/infos/societe/revendications-communes-acte-v-contre-la-vie-chere-a-quoi-s-attendre-pour-la-mobilisation-du-14-novembre-3411431?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T22:15",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-14T17:18"
-  },
-  {
    "id": "5caedbdb52d422f6",
    "zone": "milano",
    "affects": [],
@@ -11264,24 +11318,6 @@
    "soon": false,
    "first_seen": "2026-11-13T23:54",
    "last_seen": "2026-11-15T15:37"
-  },
-  {
-   "id": "a4cec68658be5f40",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La préfecture de police valide l'itinéraire commun République-Nation à Paris, déclaré par trois organisateurs distincts pour la mobilisation du 14 novembre",
-   "summary": "Selon une note de la Direction du renseignement de la préfecture de police de Paris consultée par franceinfo, entre 30 000 et 60 000 manifestants sont attendus dans la capitale samedi.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/la-prefecture-de-police-valide-l-itineraire-commun-republique-nation-a-paris-declare-par-trois-organisateurs-distincts-pour-la-mobilisation-du-14-novembre_8281439.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-13T18:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-14T11:39"
   },
   {
    "id": "1f09bb33ed5251db",
@@ -11318,24 +11354,6 @@
    "soon": false,
    "first_seen": "2026-11-13T18:44",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "4ac2568dd44b001e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lycées : le gouvernement veut systématiser les sanctions disciplinaires en cas de blocages",
-   "summary": "Le gouvernement veut renforcer et systématiser les sanctions disciplinaires à l'encontre des élèves et des personnels de l'Éducation nationale participant à des blocages de lycées, selon un télégramme envoyé ce vendredi aux recteurs et préfets et consulté par franceinfo et France Inter.",
-   "link": "https://www.ici.fr/infos/faits-divers-justice/lycees-le-gouvernement-veut-systematiser-les-sanctions-disciplinaires-en-cas-de-blocages-2264214?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-13T17:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-14T11:39"
   },
   {
    "id": "1c3d24431860bd06",
@@ -11462,24 +11480,6 @@
    "soon": false,
    "first_seen": "2026-11-12T02:21",
    "last_seen": "2026-11-21T13:56"
-  },
-  {
-   "id": "6d0fd2f674982157",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Si on ne dit rien, ils s'en fichent\" : à Montpellier, les manifestants veulent faire craquer le gouvernement",
-   "summary": "Entre 2.000 et 3.000 personnes ont manifesté mardi 10 novembre à Montpellier pour demander plus de moyens pour l'éducation. C'est moins que samedi 7 novembre, mais les manifestants présents sont déterminés à faire plier le gouvernement.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/si-on-ne-dit-rien-ils-s-en-fichent-a-montpellier-les-manifestants-veulent-faire-craquer-le-gouvernement-4656147?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-10T19:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-11T14:12",
-   "last_seen": "2026-11-14T11:39"
   },
   {
    "id": "366ff23e1992c701",
