@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:19",
+ "updated": "2026-12-05T01:58",
  "events": [
   {
    "id": "aa2c9af2c98d4079",
@@ -12,12 +12,12 @@
    "title": "Sciopero generale, a Milano chiudono le linee M1, M2 e M3",
    "summary": "Atm, restano aperte M4 ed M5",
    "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-a-milano-chiudono-le-linee-m1-m2-e-m3_4c55fefd-37eb-4afe-947c-225374e72df7.html",
-   "published": "2026-12-04T18:58",
+   "published": "2026-12-04T21:03",
    "dates": "",
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "196ca138cd931cb5",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "96a06699c91ccdbe",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "ed22caa9e2463c53",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "7c0b1f4047ec6f50",
@@ -89,7 +89,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "3cac8fc7a16831c1",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "d282666fcfcc14f9",
@@ -143,7 +143,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "b846736f8fad4441",
@@ -161,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "9b5e2dd3d927df00",
@@ -197,7 +197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "6ae0875c18072209",
@@ -233,7 +233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "33b6825caf9f2c63",
@@ -271,7 +271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "c38272aab5a0b5ef",
@@ -2280,22 +2280,40 @@
    "last_seen": "2026-11-15T01:18"
   },
   {
-   "id": "9b1017a0795789dd",
-   "zone": "firenze",
+   "id": "52f418739e3ad7e8",
+   "zone": "rimini",
    "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Difficoltà dei lavoratori e aspettative dei giovani. Summit con la Cgil",
-   "summary": "PASSIGNANO Si è svolta mercoledì a Passignano sul Trasimeno l’iniziativa pubblica promossa dal circolo di Sinistra Italiana, organizzata in vista dello sciopero generale indetto dalla Cgil per il prossimo 20 novembre. L’incontro – spiegano gli organizzatori – \"ha rappresentato l’occasione per mette…",
-   "link": "https://www.lanazione.it/umbria/cronaca/difficolta-dei-lavoratori-e-aspettative-18ed381f",
-   "published": "2026-11-13T10:05",
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Elisa e Claudio lasciano il Piemonte per Bellaria e fanno rinascere il bar che fu della Carrà: “Un sogno che si realizza”",
+   "summary": "Bellaria di Rimini, 5 dicembre 2026 – Sognavano Bellaria dal 1996. Per trent’anni Elisa Morlino e Claudio Tronnolone, originari di Torino, hanno scelto la città come tappa inamovibile delle loro vacanze estive . Ora non solo ci abitano – dallo scorso settembre – ma sono anche pronti a far rinascere…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/elisa-claudio-bellaria-bar-carra-ul99zt5h",
+   "published": "2026-12-05T01:13",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T23:54"
+   "first_seen": "2026-12-05T01:57",
+   "last_seen": "2026-12-05T01:57"
+  },
+  {
+   "id": "68cf8b650742b8eb",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Pro D2 : l'ASBH s'enfonce et signe une 8e défaite d'affilée, face à Brive",
+   "summary": "Huitième défaite consécutive pour l'ASBH contre Brive (8-17) au stade Raoul-Barrière de Béziers. Le groupe de supporters \"Rugbiterre\" a organisé au coup d'envoi une manifestation pour exiger plus de clarté et de communication de la part du club.",
+   "link": "https://www.ici.fr/occitanie/herault-34/beziers/pro-d2-l-asbh-s-enfonce-et-signe-une-8e-defaite-d-affilee-face-a-brive-9812880?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-05T00:50",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-05T01:57",
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "bf65ebb65c236399",
@@ -2308,12 +2326,12 @@
    "title": "Trenord, in circolazione poco meno del 40% dei treni durante lo sciopero",
    "summary": "Rilevamento effettuato alle 17, prima delle corse garantite serali",
    "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/trenord-in-circolazione-poco-meno-del-40-dei-treni-durante-lo-sciopero_c02b09af-d5cc-4be6-9a03-1271bdf95087.html",
-   "published": "2026-12-04T19:26",
+   "published": "2026-12-04T21:00",
    "dates": "",
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "13024d91bd4457f6",
@@ -2331,7 +2349,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "9a6ad94a477846d6",
@@ -2367,7 +2385,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "a96909fbd3c197b3",
@@ -2385,7 +2403,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "b8d3c655796af252",
@@ -2403,7 +2421,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "53f957bca5884f1a",
@@ -2421,7 +2439,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "1d5f87dc698a5f2e",
@@ -2475,7 +2493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "1bacd793b1054e2d",
@@ -2493,7 +2511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "eb82a2eb263a8f3a",
@@ -2511,7 +2529,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "704e133875ca65f2",
@@ -2529,7 +2547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "5b874c2e045e43a6",
@@ -2547,7 +2565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "6b89cb47e2b455ab",
@@ -2691,7 +2709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "d79b6f50b8e5a423",
@@ -2709,7 +2727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "1e2887251c2b25ab",
@@ -2727,7 +2745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "f727846024d38bbd",
@@ -2745,25 +2763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
-  },
-  {
-   "id": "ef21100195f94888",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sos ‘Le Civette’. Oggi fiaccolata per salvare la Rsa: \"Venite tutti\"",
-   "summary": "La vera novità è il \"silenzio\", il fatto che \"non ci sono vere novità\". È una corsa contro il tempo per salvare l’Rsa Le Civette, un punto importante per Firenze che resterà aperto fino al 30 giugno 2027 (dopo aver ottenuto la proroga). Ma sul futuro non c’è alcuna certezza. Per questo motivo il co…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sos-le-civette-oggi-c84c6382",
-   "published": "2026-12-04T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "86ecbbcb71dadd56",
@@ -2781,7 +2781,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
+  },
+  {
+   "id": "ef21100195f94888",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sos ‘Le Civette’. Oggi fiaccolata per salvare la Rsa: \"Venite tutti\"",
+   "summary": "La vera novità è il \"silenzio\", il fatto che \"non ci sono vere novità\". È una corsa contro il tempo per salvare l’Rsa Le Civette, un punto importante per Firenze che resterà aperto fino al 30 giugno 2027 (dopo aver ottenuto la proroga). Ma sul futuro non c’è alcuna certezza. Per questo motivo il co…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sos-le-civette-oggi-c84c6382",
+   "published": "2026-12-04T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "6bb7acef1ca27e96",
@@ -2799,7 +2817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "0f75480bb6292625",
@@ -2835,7 +2853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "ed9bb88157d7b455",
@@ -2853,7 +2871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "9add25befc2b7283",
@@ -2871,7 +2889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "1531ced350e99b65",
@@ -2889,7 +2907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "6a4e9542ceb12f3a",
@@ -2907,7 +2925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "a8cc8ebce92fe501",
@@ -2925,7 +2943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "be7048e8d015e852",
@@ -2943,7 +2961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "27435bdc4a119286",
@@ -2961,7 +2979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "0e4c6b4bc01694a7",
@@ -2979,7 +2997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "3cbe66b860832892",
@@ -2997,7 +3015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "a3a7d79628f1b2b4",
@@ -3015,7 +3033,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "675b004b560fdd4c",
@@ -3087,7 +3105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "a63b7042bc92b3ea",
@@ -3105,7 +3123,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "d9e7244e0766a7b9",
@@ -3123,7 +3141,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "0dc4a0a3c36921ad",
@@ -3141,7 +3159,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "2c7bdd9a4f55eebe",
@@ -3159,7 +3177,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "4b92df6c7b6a4fb1",
@@ -3177,7 +3195,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "73a15194a733990d",
@@ -3375,7 +3393,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "63e37fd8dad859bb",
@@ -3393,7 +3411,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "435aa25f47444749",
@@ -3429,7 +3447,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "533b2f4caed56841",
@@ -3447,7 +3465,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "14b3508ee5fb50e6",
@@ -3465,7 +3483,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "6126f4655774a0be",
@@ -3537,7 +3555,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "48f2839457114a50",
@@ -3555,7 +3573,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "3064ba7bc1361049",
@@ -3573,7 +3591,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "2c3f3566e78bb5b1",
@@ -3825,7 +3843,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "36add25a82687d90",
@@ -5769,7 +5787,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-04T19:18"
+   "last_seen": "2026-12-05T01:57"
   },
   {
    "id": "cbb02841a13afff6",
@@ -11444,42 +11462,6 @@
    "soon": false,
    "first_seen": "2026-11-13T11:32",
    "last_seen": "2026-11-16T06:56"
-  },
-  {
-   "id": "0cb05fba5c157eb1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Notte di tensione in città. Il Serchio esonda a Borgo. Frane e strade chiuse",
-   "summary": "Una notte e un giorno vissute con il fiato sospeso. E oggi si replica. Già perché le allerte meteo si susseguono, una via l’altra, contribuendo a fomentare la preoccupazione, ma anche i danni. Con quest’ultimi in continuo aggiornamento. Criticità crescenti non soltanto sulla viabilità generale e ne…",
-   "link": "https://www.lanazione.it/lucca/cronaca/notte-di-tensione-in-citta-fcb91db3",
-   "published": "2026-11-13T10:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T23:54"
-  },
-  {
-   "id": "5a8923a7a2a010ab",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "E illuminiamoci di Natale! La città si accende di festa con una raffica di eventi",
-   "summary": "Si accendono le luci di Natale sul corso e Pontedera si tuffa nello spirito e nell’atmosfera natalizia che accompagnerà la città, i quartieri e le frazioni durante le feste. Ieri pomeriggio si sono accese le prime luminarie sul corso ed è stato presentato il programma di eventi preparato dal Comune…",
-   "link": "https://www.lanazione.it/pontedera/cronaca/e-illuminiamoci-di-natale-la-c63ac817",
-   "published": "2026-11-13T10:06",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-13T23:54"
   },
   {
    "id": "89972b80124662fa",
