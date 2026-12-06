@@ -5,61 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 672,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 74,
-  "kept": 6,
-  "ms": 742,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 50,
-  "kept": 6,
-  "ms": 1029,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 42,
-  "kept": 0,
-  "ms": 1044,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 24,
-  "kept": 2,
-  "ms": 1046,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 6,
-  "ms": 404,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 2,
-  "ms": 43,
+  "ms": 714,
   "error": ""
  },
  {
@@ -68,7 +14,25 @@
   "ok": true,
   "items": 100,
   "kept": 1,
-  "ms": 1168,
+  "ms": 753,
+  "error": ""
+ },
+ {
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
+  "ok": true,
+  "items": 40,
+  "kept": 6,
+  "ms": 382,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 74,
+  "kept": 6,
+  "ms": 1533,
   "error": ""
  },
  {
@@ -76,8 +40,17 @@
   "name": "La Nazione · 佛罗伦萨",
   "ok": true,
   "items": 100,
-  "kept": 19,
-  "ms": 1254,
+  "kept": 18,
+  "ms": 1655,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 1,
+  "ms": 46,
   "error": ""
  },
  {
@@ -86,16 +59,43 @@
   "ok": true,
   "items": 30,
   "kept": 2,
-  "ms": 302,
+  "ms": 293,
   "error": ""
  },
  {
   "id": "ici_nat",
   "name": "ICI 全国",
   "ok": true,
-  "items": 43,
+  "items": 44,
   "kept": 0,
-  "ms": 266,
+  "ms": 203,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 42,
+  "kept": 0,
+  "ms": 1969,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 24,
+  "kept": 2,
+  "ms": 1971,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 49,
+  "kept": 6,
+  "ms": 1984,
   "error": ""
  },
  {
@@ -103,8 +103,17 @@
   "name": "Midi Libre",
   "ok": true,
   "items": 100,
-  "kept": 10,
-  "ms": 626,
+  "kept": 11,
+  "ms": 1423,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 523,
   "error": ""
  },
  {
@@ -113,25 +122,16 @@
   "ok": true,
   "items": 25,
   "kept": 2,
-  "ms": 244,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
-  "kept": 1,
-  "ms": 511,
+  "ms": 419,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 137,
+  "items": 135,
   "kept": 5,
-  "ms": 717,
+  "ms": 1004,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 1293,
+  "ms": 1868,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 83240,
+  "ms": 84669,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
