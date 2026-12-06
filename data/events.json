@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-06T00:43",
+ "updated": "2026-12-06T08:14",
  "events": [
+  {
+   "id": "dc628a8c10263ec0",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma",
+   "summary": "La presidente ad interim: 'Chiedo la fine delle violenze politiche'",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_f8b0350d-5164-430d-9aad-bbe433cb4a87.html",
+   "published": "2026-12-06T05:46",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
+  },
   {
    "id": "9a0df1689d688e28",
    "zone": "fr_national",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ef404bfa9b0ace9f",
@@ -53,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "fe8774ef0c40013a",
@@ -71,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "15d139098f8a55a8",
@@ -143,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "aa2c9af2c98d4079",
@@ -161,7 +179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "196ca138cd931cb5",
@@ -179,7 +197,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "96a06699c91ccdbe",
@@ -215,7 +233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "7c0b1f4047ec6f50",
@@ -233,7 +251,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "3cac8fc7a16831c1",
@@ -269,7 +287,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "d282666fcfcc14f9",
@@ -305,7 +323,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "9b5e2dd3d927df00",
@@ -377,7 +395,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "33b6825caf9f2c63",
@@ -2132,26 +2150,6 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "93a13b6fc3fc217a",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scontri, controlli in tutta Italia. Tre perquisizioni in città",
-   "summary": "Continuano le indagini della polizia dopo i cortei violenti che nel mese di ottobre hanno investito tutta Italia: ieri sono state eseguite cinquanta perquisizioni, suddivise in undici città, che hanno raggiunto cittadini che sono ritenuti coinvolti nei disordini delle scorse settimane. A operare, g…",
-   "link": "https://www.ilrestodelcarlino.it/bologna/cronaca/scontri-controlli-in-tutta-italia-13024b4b",
-   "published": "2026-11-15T06:02",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T08:02",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "098d1c8c4631ea17",
    "zone": "rimini",
    "affects": [],
@@ -2204,24 +2202,6 @@
    "soon": false,
    "first_seen": "2026-11-14T11:39",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "ef4cda408a7bdbc1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale venerdì 20 novembre in Toscana. Si fermano bus, tram, scuole e sanità. Orari e servizi garantiti",
-   "summary": "Firenze, 14 novembre 2026 – Trasporti pubblici a rischio, possibili disagi nelle scuole e negli ospedali, servizi comunali che potrebbero subire rallentamenti. Venerdì 20 novembre 2026 sarà una giornata di sciopero generale in tutta la Toscana, con una mobilitazione nazionale di 24 ore proclamata d…",
-   "link": "https://www.lanazione.it/economia/sciopero-generale-venerdi-20-novembre-in-toscana-si-fermano-bus-tram-scuole-e-sanita-orari-e-servizi-garantiti-xmv45uxx",
-   "published": "2026-11-14T16:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-15T01:18"
   },
   {
    "id": "8d6ce0df723b34ef",
@@ -2280,22 +2260,94 @@
    "last_seen": "2026-11-16T06:56"
   },
   {
-   "id": "86628bc3eaaed42b",
-   "zone": "montpellier",
+   "id": "2218ddd5fdb445d6",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
    "kind": "protest",
-   "severity": "high",
-   "title": "\"On ne saccage pas une fête populaire\" : Cœur de ville en lumière maintenu samedi malgré le risque de manifestation à Montpellier",
-   "summary": "Depuis jeudi 12 novembre, \"Cœur de ville en lumière\" illumine le centre de Montpellier. Cet événement, qui attire 500 000 visiteurs en trois jours, se terminera samedi soir. Sous haute sécurité, puisque des...",
-   "link": "https://www.midilibre.fr/2026/11/13/on-ne-saccage-pas-une-fete-populaire-coeur-de-ville-en-lumiere-maintenu-samedi-malgre-le-risque-de-manifestation-a-montpellier-13650615.php",
-   "published": "2026-11-13T11:09",
+   "severity": "medium",
+   "title": "\"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
+   "summary": "Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre \"en état d'alerte électorale\" avant Noël.",
+   "link": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-06T08:09",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
+  },
+  {
+   "id": "ad935424ac98441e",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Il piano ‘pollice verde’. Quaranta giardinieri destinati ai 5 Quartieri. Via al decentramento",
+   "summary": "\"Il 2027 sarà l’anno della Pistoiese-Rosselli e della svolta sul Verde con il Global Service\", promette Sara Funaro. Accanto ai 928 milioni di spesa corrente, nel bilancio di previsione 2027-29 figura anche l’altra gamba, quella del programma di investimenti per il triennio: 340 milioni stanziati p…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-piano-pollice-verde-quaranta-caed9a02",
+   "published": "2026-12-06T06:00",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-15T01:18"
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
+  },
+  {
+   "id": "ac3a03dce9193848",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Molestata per un anno dai colleghi di lavoro: \"Ora è stata licenziata\"",
+   "summary": "Cartelli e megafoni, ieri mattina, per un presidio organizzato da Sudd Cobas all’esterno dell’aeroporto di Firenze, tra viaggiatori in arrivo e in partenza dallo scalo con bagagli al seguito. L’iniziativa era stata promossa dalla forza sindacale per denunciare un caso particolare che riguarda una e…",
+   "link": "https://www.lanazione.it/firenze/cronaca/molestata-per-un-anno-dai-ad1015a0",
+   "published": "2026-12-06T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
+  },
+  {
+   "id": "34e49019d9eeacaa",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Quando San Donnino disse no. Una mostra per ricordare la battaglia all’inceneritore",
+   "summary": "campi bisenzio Quarant’anni dopo l’eco di quando San Donnino alzò la voce è ancora forte. Sono passati infatti esattamente 40 anni dal 1986 dal giorno in cui venne spento per sempre l’inceneritore di San Donnino. Il risultato di una battaglia quasi ventennale che alla fine vide prevalere la volontà…",
+   "link": "https://www.lanazione.it/firenze/cronaca/quando-san-donnino-disse-291975f7",
+   "published": "2026-12-06T05:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
+  },
+  {
+   "id": "e668983776c99768",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Reparto di ortopedia a rischio indebolimento: \"Da tempo non si fanno più le prime visite e il personale chirurgico è ridotto all’osso\"",
+   "summary": "borgo san lorenzo Rischio di ridimensionamento per il servizio di ortopedia e traumatologia dell’ospedale di Borgo San Lorenzo ? A dare l’allarme è il Comitato Difesa Sanità Pubblica Mugello. La preoccupazione si appunta su una constatazione: nella struttura sanitaria mugellana – ospedale e poliamb…",
+   "link": "https://www.lanazione.it/firenze/cronaca/reparto-di-ortopedia-a-rischio-f9fb4548",
+   "published": "2026-12-06T04:36",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-06T08:12",
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "65a20ff5a308cf66",
@@ -2313,7 +2365,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T00:42",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "e9c1e7d731cf893b",
@@ -2331,7 +2383,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "50d5034430862b16",
@@ -2349,7 +2401,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "52e6bd09bfb72e69",
@@ -2367,7 +2419,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "62677c49bdb9309a",
@@ -2385,7 +2437,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "5cb09132c0e95ef0",
@@ -2421,7 +2473,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "40ca509d314c3ee4",
@@ -2439,7 +2491,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ad64c54f0759ae12",
@@ -2457,7 +2509,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-06T00:42",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "8fea45534e9da8d6",
@@ -2493,7 +2545,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "4e18554ca1134b26",
@@ -2529,7 +2581,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "4a19fb3d58dc5b41",
@@ -2547,7 +2599,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "2399da7e9c34fd75",
@@ -2565,7 +2617,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "13024d91bd4457f6",
@@ -2583,7 +2635,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "b5462b1c33ba65a0",
@@ -2601,7 +2653,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ecf47c022985673c",
@@ -2619,7 +2671,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "1588b8fd57b1148c",
@@ -2637,7 +2689,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "f2ffaae4f97a3faf",
@@ -2655,7 +2707,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "1a9926251442c8cc",
@@ -2691,7 +2743,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "52f418739e3ad7e8",
@@ -2709,7 +2761,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "68cf8b650742b8eb",
@@ -2727,7 +2779,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "bf65ebb65c236399",
@@ -2745,7 +2797,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "9a6ad94a477846d6",
@@ -2781,7 +2833,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "a96909fbd3c197b3",
@@ -2799,7 +2851,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "b8d3c655796af252",
@@ -2889,7 +2941,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "1bacd793b1054e2d",
@@ -2925,7 +2977,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "704e133875ca65f2",
@@ -2943,7 +2995,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "5b874c2e045e43a6",
@@ -2961,7 +3013,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "6b89cb47e2b455ab",
@@ -3123,7 +3175,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "1e2887251c2b25ab",
@@ -3141,7 +3193,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "f727846024d38bbd",
@@ -3159,25 +3211,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
-   "id": "86ecbbcb71dadd56",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
-   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
-   "published": "2026-12-04T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ef21100195f94888",
@@ -3195,7 +3229,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
+  },
+  {
+   "id": "86ecbbcb71dadd56",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
+   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
+   "published": "2026-12-04T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-04T10:16",
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "6bb7acef1ca27e96",
@@ -3213,7 +3265,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "0f75480bb6292625",
@@ -3267,7 +3319,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "9add25befc2b7283",
@@ -3339,7 +3391,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "be7048e8d015e852",
@@ -3789,7 +3841,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "63e37fd8dad859bb",
@@ -3807,7 +3859,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "435aa25f47444749",
@@ -4239,7 +4291,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "36add25a82687d90",
@@ -6183,7 +6235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-06T00:42"
+   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "cbb02841a13afff6",
@@ -10744,42 +10796,6 @@
    "last_seen": "2026-11-16T06:56"
   },
   {
-   "id": "abb6adfb04cb0bd0",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : 200.000 manifestants selon les syndicats, 106.000 selon le ministère",
-   "summary": "De nouvelles manifestations, avec un peu moins d'affluence que les précédentes, ont eu lieu pour le cinquième samedi consécutif de mobilisation contre la \"vie chère\", à l'appel de la coordination des gilets jaunes et des organisations de jeunesse.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-15T08:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
-   "id": "7ba5789fa1541d8f",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 14 novembre : 200.000 manifestants selon les syndicats, 106.000 selon le ministère",
-   "summary": "De nouvelles manifestations, avec un peu moins d'affluence que les précédentes, ont eu lieu pour le cinquième samedi consécutif de mobilisation contre la \"vie chère\", à l'appel de la coordination des gilets jaunes et des organisations de jeunesse.",
-   "link": "https://www.ici.fr/infos/societe/mobilisation-du-14-novembre-suivez-l-acte-v-des-manifestations-contre-la-vie-chere-et-pour-la-jeunesse-5378889?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-15T08:36",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "282d7c5ac11b26f1",
    "zone": "rimini",
    "affects": [],
@@ -10796,24 +10812,6 @@
    "soon": false,
    "first_seen": "2026-11-15T08:02",
    "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "9ef2929f2b255d4a",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il corteo dei collettivi studenteschi. In 50 vanno sotto al Provveditorato",
-   "summary": "Cori contro il dirigente scolastico Roberto Gallingani, \"che si deve dimettere\", sotto la sede dell’Ufficio scolastico regionale. Studenti e studentesse hanno attraversato il centro storico, partendo dalla ‘dis-occupazione’ del liceo Minghetti in via Nazario Sauro fino ad arrivare in zona universit…",
-   "link": "https://www.ilrestodelcarlino.it/bologna/cronaca/il-corteo-dei-collettivi-studenteschi-6575185d",
-   "published": "2026-11-15T06:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T08:02",
-   "last_seen": "2026-11-15T08:02"
   },
   {
    "id": "ca08d878ac5ea37f",
@@ -10924,114 +10922,6 @@
    "last_seen": "2026-11-15T15:37"
   },
   {
-   "id": "9eea892a6fe2a464",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 14 novembre : à Paris comme à Lyon, des cortèges hétéroclites mais déterminés",
-   "summary": "Les cortèges qui ont défilé, samedi, à l’appel de nombreuses organisations ont surtout été dominés par le rejet du projet de loi qualifié de « permis de tuer », qui prévoit d’instaurer la présomption de légitime défense pour les policiers et gendarmes.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/15/manifestations-du-14-novembre-a-paris-comme-a-lyon-des-corteges-heteroclites-mais-determines_6810709_3224.html",
-   "published": "2026-11-15T00:39",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-15T01:18",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
-   "id": "48d163e3be3abde8",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Au Portugal, des milliers de manifestants défilent pour dénoncer la crise du logement",
-   "summary": "Le Portugal est le pays de l’Union européenne où les prix du logement ont le plus augmenté par rapport aux revenus des ménages entre 2015 et 2025. L’indicateur mesurant cette évolution a bondi de 60,8 % sur cette période.",
-   "link": "https://www.lemonde.fr/international/article/2026/11/14/au-portugal-des-milliers-de-manifestants-defilent-pour-denoncer-la-crise-du-logement_6810643_3210.html",
-   "published": "2026-11-14T22:17",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T01:18"
-  },
-  {
-   "id": "acfc0255fb146644",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Quand j'ai tout payé, il ne me reste plus grand chose\" : pour le cinquième samedi de mobilisation contre la vie chère, des manifestants toujours déterminés",
-   "summary": "Des milliers de personnes ont manifesté en France contre la vie chère et pour défendre le pouvoir d'achat.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/cinquieme-samedi-de-mobilisation-contre-la-vie-chere-des-manifestants-toujours-determines_8282834.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T21:10",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
-   "id": "b954c1ab0c436d38",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 14 novembre : 106 000 personnes ont défilé en France selon l'Intérieur, 200 000 d'après les organisateurs",
-   "summary": "\"La situation sur le territoire national est demeurée globalement maîtrisée\", a noté le ministère de l'Intérieur.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-14-novembre-106-000-personnes-ont-defile-en-france-selon-l-interieur-200-000-d-apres-les-organisateurs_8282837.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T20:56",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-15T01:18",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
-   "id": "7e191b6dfe7b3ca3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 14 novembre : une équipe de BFMTV agressée en marge de la mobilisation à Lyon",
-   "summary": "Le préfet a condamné \"avec la plus grande fermeté les agressions commises aujourd'hui à l'encontre de journalistes\", rappelant que \"la liberté de la presse et le droit d'informer sont des piliers fondamentaux de notre démocratie\".",
-   "link": "https://www.franceinfo.fr/societe/manifestations/manifestations-du-14-novembre-une-equipe-de-bfmtv-agressee-en-marge-de-la-mobilisation-a-lyon_8282714.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T20:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
-   "id": "4ec27bb0756a1f6e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Antalya, en marge de la COP, des milliers de manifestants en colère contre les atteintes à l’environnement : « Nous ne croyons plus en ceux qui nous dirigent…",
-   "summary": "Près de 10 000 personnes ont défilé, samedi, sous une pluie fine, dans le calme et une ambiance bon enfant, derrière une large banderole écrite en turc : « Contre la COP31, nous défendons la vie ! ».",
-   "link": "https://www.lemonde.fr/planete/article/2026/11/14/a-antalya-en-marge-de-la-cop-des-milliers-de-manifestants-en-colere-contre-les-atteintes-a-l-environnement-nous-ne-croyons-plus-en-ceux-qui-nous-dirigent_6810478_3244.html",
-   "published": "2026-11-14T20:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "320eb37b46717b1e",
    "zone": "montpellier",
    "affects": [],
@@ -11104,24 +10994,6 @@
    "last_seen": "2026-11-16T06:56"
   },
   {
-   "id": "f6a8a0cb5c69c58a",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"La voix des citoyens ne doit pas être ignorée\" : à Antalya, des milliers de manifestants dénoncent une COP sourde aux populations",
-   "summary": "Plus de 7 000 personnes venues de toute la Turquie et de différents pays ont marché sous la pluie dans le centre ville d'Antalya, selon une estimation de la police.",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/cop-climat/la-voix-des-citoyens-ne-doit-pas-etre-ignoree-a-antalya-des-milliers-de-manifestants-denoncent-une-cop-sourde-aux-populations_8282576.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T16:43",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "826b52bb3d55f8f8",
    "zone": "milano",
    "affects": [],
@@ -11158,24 +11030,6 @@
    "last_seen": "2026-11-17T00:30"
   },
   {
-   "id": "987f6456ea855130",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Interdictions de manifestations, couvre-feux, parcours hors des centres-villes… Comment les préfets multiplient les mesures administratives en amont des mobili…",
-   "summary": "Depuis le 1er octobre, 219 arrêtés concernant le mouvement lycéen ou les manifestations contre la vie chère ont été pris par la préfecture de police de Paris, d'après le décompte de franceinfo.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/interdictions-de-manifestations-couvre-feux-parcours-hors-des-centres-villes-comment-les-prefets-multiplient-les-mesures-administratives-en-amont-des-mobilisations_8274263.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-14T13:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "f4fceeeb6a7677b7",
    "zone": "milano",
    "affects": [],
@@ -11192,42 +11046,6 @@
    "soon": false,
    "first_seen": "2026-11-14T11:39",
    "last_seen": "2026-11-16T06:56"
-  },
-  {
-   "id": "4f864913821cc8d9",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Nous sommes animés par une profonde tristesse\" : le temple protestant de Hagondange vandalisé",
-   "summary": "Le temple protestant de Hangondange a été victime d'un acte de vandalisme. Les dégâts ont été découverts ce vendredi matin, et la paroisse a décidé de porter plainte.",
-   "link": "https://www.ici.fr/grand-est/moselle-57/hagondange/nous-sommes-animes-par-une-profonde-tristesse-le-temple-protestant-de-hagondange-vandalise-3356315?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-14T10:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-15T01:18"
-  },
-  {
-   "id": "7c510ce54c2bdcac",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un adolescent de 15 ans tué lors d'un rassemblement de voitures sauvage dans le Puy-de-Dôme",
-   "summary": "Un adolescent de 15 ans a été mortellement fauché, vendredi 13 novembre, lors d'un \"run\" (un rassemblement de voitures sauvage) à Gerzat, dans le Puy-de-Dôme. Un automobiliste est recherché, un autre a été interpellé.",
-   "link": "https://www.ici.fr/auvergne-rhone-alpes/puy-de-dome-63/gerzat/un-adolescent-de-15-ans-tue-lors-d-un-rassemblement-de-voitures-sauvage-dans-le-puy-de-dome-9089830?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-14T10:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-15T01:18"
   },
   {
    "id": "b6ed15dc5c6c4a79",
@@ -11338,24 +11156,6 @@
    "last_seen": "2026-11-15T15:37"
   },
   {
-   "id": "1f09bb33ed5251db",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La préfète de l’Hérault interdit les \"manifestations revendicatives\" dans le centre de Montpellier ce samedi",
-   "summary": "La préfète de l’Hérault, Chantal Mauchet renouvelle le dispositif de sécurité autour du centre-ville de Montpellier pour ce samedi 14 novembre. Les \"manifestations revendicatives\" y sont interdites, notamment afin...",
-   "link": "https://www.midilibre.fr/2026/11/13/la-prefete-de-lherault-interdit-les-manifestations-revendicatives-dans-le-centre-de-montpellier-ce-samedi-13651306.php",
-   "published": "2026-11-13T17:55",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "3a29fe9bf7978de5",
    "zone": "montpellier",
    "affects": [],
@@ -11392,24 +11192,6 @@
    "last_seen": "2026-11-16T06:56"
   },
   {
-   "id": "89972b80124662fa",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Sciopero trasporti, a Milano le linee della metropolitana sono in funzione",
-   "summary": "Lo rende noto l'Atm, in servizio anche bus, tram e filobus",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/13/sciopero-trasporti-a-milano-le-linee-della-metropolitana-sono-in-funzione_32a06ef0-71e8-4e5c-b526-d0bf2da4d5b7.html",
-   "published": "2026-11-13T09:28",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-15T08:02"
-  },
-  {
    "id": "a79018b54afaf43f",
    "zone": "montpellier",
    "affects": [],
@@ -11444,24 +11226,6 @@
    "soon": false,
    "first_seen": "2026-11-12T18:14",
    "last_seen": "2026-11-16T06:56"
-  },
-  {
-   "id": "9d6d80199aa06453",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo per pregiudicato: fratello Rubino, 'Emanuele non era un boss mafioso'",
-   "summary": "\"Non abbiamo imposto a nessuno di abbassare le saracinesche, è consuetudine a Ballarò\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/12/corteo-per-pregiudicato-fratello-rubino-emanuele-non-era-un-boss-mafioso_47b1f7ab-2b56-435f-a6fb-ad27af053e5d.html",
-   "published": "2026-11-12T13:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-12T18:14",
-   "last_seen": "2026-11-15T08:02"
   },
   {
    "id": "423c2446b51fe710",

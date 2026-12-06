@@ -5,16 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 714,
-  "error": ""
- },
- {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 753,
+  "ms": 479,
   "error": ""
  },
  {
@@ -23,16 +14,7 @@
   "ok": true,
   "items": 40,
   "kept": 6,
-  "ms": 382,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 74,
-  "kept": 6,
-  "ms": 1533,
+  "ms": 252,
   "error": ""
  },
  {
@@ -41,43 +23,7 @@
   "ok": true,
   "items": 100,
   "kept": 18,
-  "ms": 1655,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 1,
-  "ms": 46,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 30,
-  "kept": 2,
-  "ms": 293,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 44,
-  "kept": 0,
-  "ms": 203,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 42,
-  "kept": 0,
-  "ms": 1969,
+  "ms": 869,
   "error": ""
  },
  {
@@ -86,7 +32,7 @@
   "ok": true,
   "items": 24,
   "kept": 2,
-  "ms": 1971,
+  "ms": 872,
   "error": ""
  },
  {
@@ -95,25 +41,52 @@
   "ok": true,
   "items": 49,
   "kept": 6,
-  "ms": 1984,
+  "ms": 875,
   "error": ""
  },
  {
-  "id": "midilibre",
-  "name": "Midi Libre",
+  "id": "libertas",
+  "name": "Libertas.sm",
   "ok": true,
   "items": 100,
-  "kept": 11,
-  "ms": 1423,
+  "kept": 1,
+  "ms": 885,
   "error": ""
  },
  {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 10,
+  "items": 42,
   "kept": 0,
-  "ms": 523,
+  "ms": 891,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 86,
+  "kept": 4,
+  "ms": 932,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 102,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 43,
+  "kept": 0,
+  "ms": 134,
   "error": ""
  },
  {
@@ -122,16 +95,43 @@
   "ok": true,
   "items": 25,
   "kept": 2,
-  "ms": 419,
+  "ms": 218,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 29,
+  "kept": 2,
+  "ms": 344,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 1,
+  "ms": 535,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 135,
+  "items": 133,
   "kept": 5,
-  "ms": 1004,
+  "ms": 604,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 10,
+  "ms": 977,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 1868,
+  "ms": 1083,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 84669,
+  "ms": 83475,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
