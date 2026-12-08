@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:45",
+ "updated": "2026-12-08T15:59",
  "events": [
   {
    "id": "7190dba678848d84",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "04cf5f6033c287fb",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "67db34912406628c",
@@ -53,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "525c08aa13a235ad",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "d3f37dc8a4ef1ca6",
@@ -2114,24 +2114,6 @@
    "last_seen": "2026-11-19T03:51"
   },
   {
-   "id": "cbc6f8affd9f0e9b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Manifestation du 17 novembre : cheminots, enseignants, Gilets jaunes… À quoi faut-il s’attendre partout en France ?",
-   "summary": "Une journée de mobilisation nationale est prévue ce mardi 17 novembre en France, impliquant la fonction publique, les cheminots, les lycéens et les étudiants. Les syndicats, insatisfaits de la revalorisation du Smic à...",
-   "link": "https://www.midilibre.fr/2026/11/16/manifestation-du-17-novembre-cheminots-enseignants-gilets-jaunes-a-quoi-faut-il-sattendre-partout-en-france-13654791.php",
-   "published": "2026-11-16T12:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
    "id": "ba746fa108d1d781",
    "zone": "firenze",
    "affects": [],
@@ -2186,22 +2168,76 @@
    "last_seen": "2026-11-17T23:58"
   },
   {
-   "id": "fa9bf8fefe0a1440",
-   "zone": "it_national",
+   "id": "9d98445341964c45",
+   "zone": "firenze",
    "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
    "kind": "protest",
-   "severity": "high",
-   "title": "Perquisizioni in 13 città per le violenze durante i cortei, anche a minorenni",
-   "summary": "Controlli della Digos nei confronti di 50 giovani",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/14/perquisizioni-in-13-citta-per-violenze-in-cortei-anche-a-minorenni_5916b95b-3017-4a53-8a4b-ea4d7c985d8e.html",
-   "published": "2026-11-14T19:30",
+   "severity": "medium",
+   "title": "La Piana accende l’atmosfera. Maxi luminarie per le vie e il Natale si fa più grande",
+   "summary": "Firenze, 8 dicembre 2026 – Se il Natale è la festa della luce, i Comuni della Piana fiorentina sembrano aver preso molto seriamente la definizione. Le luminarie , spesso anche maxi, rappresentano infatti un tratto costante nell’area fiorentina. Sesto Fiorentino, Campi Bisenzio e Calenzano A Sesto F…",
+   "link": "https://www.lanazione.it/firenze/cosa-fare/natale-piana-fiorentina-972a6abb",
+   "published": "2026-12-08T08:42",
    "dates": "",
-   "national": true,
+   "national": false,
    "soon": false,
-   "first_seen": "2026-11-14T11:39",
-   "last_seen": "2026-11-17T08:20"
+   "first_seen": "2026-12-08T15:58",
+   "last_seen": "2026-12-08T15:58"
+  },
+  {
+   "id": "8c4dfaeee17a07c8",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Des soldats retirés d’Europe, l’aide à l’Ukraine suspendue… Donald Trump menace l’Occident en cas de blocage budgétaire de l’administration américaine",
+   "summary": "Donald Trump a menacé lundi 7 décembre de retirer des troupes américaines d’Asie et d’Europe et de réduire encore l’aide à l’Ukraine si le Congrès n’évite pas une paralysie budgétaire à Noël. Les élus ont jusqu’à...",
+   "link": "https://www.midilibre.fr/2026/12/08/des-soldats-retires-deurope-laide-a-lukraine-suspendue-donald-trump-menace-loccident-en-cas-de-blocage-budgetaire-de-ladministration-americaine-13692015.php",
+   "published": "2026-12-08T07:57",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T15:58",
+   "last_seen": "2026-12-08T15:58"
+  },
+  {
+   "id": "fa5739a848859a96",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Decolla il primo ponte dell’inverno: \"Presenze salite del 15 per cento\"",
+   "summary": "Per il ponte dell’Immacolata Riccione ha fatto il pieno di turisti registrando il 15 % in più di occupazione rispetto al 2025. Complice anche lo sport, molti hotel hanno registrato il sold out. Ora si guarda al Capodanno, che sta viaggiando bene. \"In questo ponte si è visto un bel movimento, abbiam…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/decolla-il-primo-ponte-dellinverno-bc0f4534",
+   "published": "2026-12-08T05:41",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T15:58",
+   "last_seen": "2026-12-08T15:58"
+  },
+  {
+   "id": "8f5a8713291f7619",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "In piazza si accende la magia del Natale",
+   "summary": "Un calendario ricco di appuntamenti per vivere la magia delle feste, con anche obiettivi solidali, quello in programma quest’anno a Novafeltria e frazioni. Il programma natalizio che propone il Comune, in accordo con diverse associazioni locali, entra nel vivo oggi in piazza Vittorio Emanuele II ne…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/in-piazza-si-accende-la-2aed01f8",
+   "published": "2026-12-08T05:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T15:58",
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "e6e619bd163e4f9f",
@@ -2219,7 +2255,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "abc32d85ddb1e16d",
@@ -2255,7 +2291,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "edc1af52a863061b",
@@ -2273,7 +2309,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "4f0fe64317e77073",
@@ -2291,7 +2327,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "6879de07fafcb62e",
@@ -2309,7 +2345,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "9ae026329766080c",
@@ -2327,7 +2363,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "08305120a3bb85ca",
@@ -2453,7 +2489,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "90331440c67cd952",
@@ -2471,7 +2507,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "538734a8e0f61ceb",
@@ -2543,7 +2579,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "67260ca7a729180f",
@@ -2561,7 +2597,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "f12d28310ac0f999",
@@ -2597,7 +2633,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T04:23",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "9e71c1d12ba80096",
@@ -2633,7 +2669,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "9931ed4f4d41eb9a",
@@ -2705,7 +2741,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "2218ddd5fdb445d6",
@@ -2867,7 +2903,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "62677c49bdb9309a",
@@ -4739,7 +4775,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-08T04:44"
+   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "36add25a82687d90",
@@ -10344,24 +10380,6 @@
    "last_seen": "2026-11-20T09:42"
   },
   {
-   "id": "97a6dc1429b95408",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT Manifestations du 17 novembre : premiers cortèges dès 10 h 30 en région, parcours interdit dans le centre de Montpellier… Les dernières infos",
-   "summary": "Une nouvelle journée de mobilisation se tient, ce mardi 17 novembre, à l’appel des syndicats de la fonction publique, qui réclament toujours des hausses de salaires. De Montpellier à Nîmes, plusieurs mobilisations...",
-   "link": "https://www.midilibre.fr/2026/11/17/en-direct-manifestations-du-17-novembre-premiers-corteges-des-10-h-30-en-region-parcours-interdit-dans-le-centre-de-montpellier-les-dernieres-infos-13655895.php",
-   "published": "2026-11-17T08:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
    "id": "69bb5d6c914c73c1",
    "zone": "montpellier",
    "affects": [],
@@ -10378,60 +10396,6 @@
    "soon": false,
    "first_seen": "2026-11-17T00:30",
    "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "f4652f68f025d7fc",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 17 novembre : suivez la nouvelle journée de grève et de manifestations",
-   "summary": "Les organisations syndicales appellent à une nouvelle journée de grève et de manifestations ce mardi pour demander des revalorisations salariales pour les agents publics malgré les annonces du gouvernement vendredi en faveur des bas salaires. Suivez la journée avec ICI.",
-   "link": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-17-novembre-suivez-la-nouvelle-journee-de-greve-et-de-manifestations-3379678?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T07:37",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "52271913f6116296",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "L’emergenza idrica in Sicilia non conosce stagioni: acqua contaminata da Trapani al Nisseno. E scatta la protesta dei lenzuoli",
-   "summary": "In Sicilia l’ acqua non c’è e quando c’è è inquinata . Dopo una estate in cui non sono mancati i problemi idrici in diverse province, partendo da Agrigento fino a Caltanissetta , oggi le stesse zone lamentano la presenza di acque contaminate e l’impossibilità di poterle uasre per gli alimenti. Acca…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/17/emergenza-idrica-sicilia-acqua-contaminata-notizie/8573939/",
-   "published": "2026-11-17T07:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "12a4f662ecaa7812",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève et manifestations du 17 novembre : suivez la journée de mobilisation",
-   "summary": "L'intersyndicale appelle les agents de la fonction publique à une nouvelle journée d'action pour réclamer une hausse des salaires face à l'inflation",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-greve-et-manifestations-du-17-novembre-suivez-la-journee-de-mobilisation_8285927.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T06:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-17T08:20"
   },
   {
    "id": "5f6d3ed8bfb04e96",
@@ -10614,60 +10578,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "cbad20c65213d021",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "L'Assemblée adopte un texte soutenu par le gouvernement pour faciliter le déblocage de l'épargne salariale",
-   "summary": "La proposition de loi doit désormais faire l'objet d'un compromis entre députés et sénateurs lors d'une prochaine commission mixte paritaire.",
-   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/l-assemblee-adopte-un-texte-soutenu-par-le-gouvernement-pour-faciliter-le-deblocage-de-l-epargne-salariale_8285510.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T22:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "bd7b333b0b8f49b2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les agents des services publics \"ont vraiment besoin d'être reconnus et revalorisés\", souligne la CFDT Education avant la mobilisation du 17 novembre",
-   "summary": "Face à la hausse du coût de la vie, Laetitia Aresu, secrétaire générale de la CFDT Education, demande \"une revalorisation du point d'indice\" et \"une revalorisation de leur rémunération\".",
-   "link": "https://www.franceinfo.fr/economie/transports/mobilisation-du-17-novembre/les-agents-des-services-publics-ont-vraiment-besoin-d-etre-reconnus-et-revalorises-souligne-la-cfdt-education-avant-la-mobilisation-du-17-novembre_8285489.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T22:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "ff3f86e10e78d0b6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève dans la fonction publique, perturbations dans les transports, manifestations… A quoi s'attendre pour la mobilisation du 17 novembre ?",
-   "summary": "Les syndicats appellent les agents de la fonction publique, de l'Education nationale ou encore des transports à faire grève mardi. Des dizaines de manifestations sont annoncées, auxquelles doivent se joindre lycéens, étudiants et gilets jaunes.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/greves-dans-la-fonction-publique-mouvement-lyceen-manifestations-a-quoi-s-attendre-pour-la-mobilisation-du-17-novembre_8284415.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T20:54",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
    "id": "850dbdc8749afa4b",
    "zone": "montpellier",
    "affects": [],
@@ -10812,24 +10722,6 @@
    "last_seen": "2026-11-17T23:58"
   },
   {
-   "id": "fab58bd29f655d49",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Prima udienza a carico di Giorgio Cellarosi, un partecipato sit-in per chiedere giustizia per i cani vittime degli avvelenamenti",
-   "summary": "",
-   "link": "https://www.sanmarinortv.sm/news/comunicati-c9/prima-udienza-a-carico-di-giorgio-cellarosi-un-partecipato-sit-in-per-chiedere-giustizia-per-i-cani-vittime-degli-avvelenamenti-a298599",
-   "published": "2026-11-16T07:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
    "id": "6349d2f7c2045a2b",
    "zone": "montpellier",
    "affects": [],
@@ -10846,24 +10738,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "6ea5c82d7e6dc6cb",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Processo \"killer dei cani\" al via: ammesse le parti civili, sit-in Apas fuori dal Tribunale",
-   "summary": "Giorgio Cellarosi, 85enne sammarinese, è accusato di aver avvelenato 13 animali in due episodi nel 2022 e 2025. Tramite il suo legale, si professa estraneo ai fatti. La sentenza prima di fine anno",
-   "link": "https://www.sanmarinortv.sm/news/cronaca-c3/processo-killer-dei-cani-al-via-ammesse-le-parti-civili-sit-in-apas-fuori-dal-tribunale-a298597",
-   "published": "2026-11-16T07:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T08:20"
   },
   {
    "id": "282d7c5ac11b26f1",
@@ -10884,24 +10758,6 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "ca08d878ac5ea37f",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gli 800 in marcia: \"Qui per difendere alberi e parcheggi\". E Giorgio: \"Avremo una città migliore\"",
-   "summary": "Il Quartiere 2 attraversa l’Arno e va ad abbracciare Gavinana. Sul ponte da Verrazzano le due anime della protesta si incontrano: da una parte chi arriva da Campo di Marte, dall’altra gli abitanti di un rione che da due anni convive con i cantieri della tramvia . È il momento simbolico di una manif…",
-   "link": "https://www.lanazione.it/firenze/cronaca/gli-800-in-marcia-qui-af41a74b",
-   "published": "2026-11-15T06:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T08:02",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
    "id": "e715e88533e48c7b",
    "zone": "rimini",
    "affects": [],
@@ -10918,24 +10774,6 @@
    "soon": false,
    "first_seen": "2026-11-15T15:37",
    "last_seen": "2026-11-17T23:58"
-  },
-  {
-   "id": "44bf7d2e95997b55",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tendopoli abusiva nel viale Aldo Moro: \"Va sgomberata\"",
-   "summary": "Tornano gli accampamenti dei senza fissa dimora in viale Aldo Moro. E con loro le preoccupazioni dei residenti, che segnalano la ricomparsa di un insediamento di fortuna nell’area dove, negli anni scorsi, si era già sviluppata una situazione di forte degrado. A riportare l’attenzione sulla vicenda…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tendopoli-abusiva-nel-viale-aldo-6e8d3f8d",
-   "published": "2026-11-15T05:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T08:20"
   },
   {
    "id": "320eb37b46717b1e",
@@ -10972,60 +10810,6 @@
    "soon": false,
    "first_seen": "2026-11-14T17:18",
    "last_seen": "2026-11-21T05:47"
-  },
-  {
-   "id": "25cc06b7afe94ae6",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Torino parte il corteo contro carovita e aumento delle bollette",
-   "summary": "In piazza ci sono alcune centinaia di persone",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/14/a-torino-parte-il-corteo-contro-carovita-e-aumento-delle-bollette_15174605-90a8-47db-ae18-89936a390fe4.html",
-   "published": "2026-11-14T17:10",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "826b52bb3d55f8f8",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Milano poche centinaia per il nuovo corteo di 'Italia in piazza'",
-   "summary": "La manifestazione lontana da centro cittadino",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/14/a-milano-poche-centinaia-per-il-nuovo-corteo-di-italia-in-piazza_d5fb3f5e-e66c-4220-97e4-8471ee1304c2.html",
-   "published": "2026-11-14T16:15",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "3a29fe9bf7978de5",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un \"dispositif de sécurité renforcé\" ce samedi pour les festivités Cœur de ville en lumière à Montpellier",
-   "summary": "Alors que Montpellier s'apprête à accueillir un nouveau rassemblement citoyen et les festivités \"Cœur de Ville en Lumière\", la préfecture de l'Hérault annonce un dispositif de sécurité renforcé. Michaël Delafosse a appelé le ministre de l'Intérieur pour réclamer des moyens supplémentaires.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/un-dispositif-de-securite-renforce-ce-samedi-pour-les-festivites-coeur-de-ville-en-lumiere-a-montpellier-4375255?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-13T17:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T18:44",
-   "last_seen": "2026-11-17T08:20"
   },
   {
    "id": "f902a544b3aaec3e",
