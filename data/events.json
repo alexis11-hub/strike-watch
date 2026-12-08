@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-07T15:56",
+ "updated": "2026-12-08T04:45",
  "events": [
+  {
+   "id": "7190dba678848d84",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Scontri al corteo degli studenti. Il ventenne resta ai domiciliari: \"Gravi indizi contro di lui\"",
+   "summary": "È stato convalidato l’arresto e prosegue la misura degli arresti domiciliari con divieto di comunicazione con terzi (esclusi i familiari conviventi) per lo studente di 20 anni fermato venerdì scorso durante il corteo dei “Saf” (Studenti autorganizzati Firenze) nel centro del capoluogo toscano. È la…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scontri-al-corteo-degli-studenti-60a32757",
+   "published": "2026-12-08T04:38",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
   {
    "id": "04cf5f6033c287fb",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "67db34912406628c",
@@ -35,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "525c08aa13a235ad",
@@ -53,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "d3f37dc8a4ef1ca6",
@@ -2096,60 +2114,6 @@
    "last_seen": "2026-11-19T03:51"
   },
   {
-   "id": "95d212a60043f6d6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Mobilisation de la jeunesse : 20 % des établissements du supérieur et 25 lycées franciliens perturbés lundi",
-   "summary": "A la veille d’une nouvelle journée de mobilisation nationale, le gouvernement durcit le ton face à la contestation, en interdisant notamment la vente de mortiers d’artifice et les rassemblements autour de certains établissements parisiens.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/16/mobilisation-de-la-jeunesse-20-des-etablissements-du-superieur-et-25-lycees-franciliens-perturbes-lundi_6812298_3224.html",
-   "published": "2026-11-16T20:06",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "9f34916af9a99c71",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Tirs de mortiers au lycée Fauriel de Saint-Étienne : deux élèves et la proviseure blessés, deux manifestants arrêtés",
-   "summary": "À Saint-Étienne, deux élèves et la proviseure du lycée Claude-Fauriel ont été légèrement blessés ce lundi, en marge de violences qui ont éclaté au sein de l'établissement qui reste ouvert.",
-   "link": "https://www.ici.fr/auvergne-rhone-alpes/loire-42/saint-etienne/tirs-de-mortiers-au-lycee-fauriel-de-saint-etienne-deux-eleves-et-la-proviseure-blesses-deux-manifestants-arretes-9803030?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-16T16:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "b0bc0ce3c290a30e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "\"Il souffre et il est choqué\" : la mère d'un jeune homme blessé à l'œil à Poitiers lors de la mobilisation du 24 octobre lance un appel pour \"que la violence c…",
-   "summary": "Ce jeune majeur de 19 ans, qui risque de perdre définitivement la vue avec son œil gauche, a été touché il y a près d'un mois lors d'une manifestation contre la vie chère.",
-   "link": "https://www.franceinfo.fr/societe/il-souffre-et-il-est-choque-la-mere-d-un-jeune-homme-blesse-a-l-il-a-poitiers-lors-de-la-mobilisation-du-24-octobre-lance-un-appel-pour-que-la-violence-cesse_8284607.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T12:42",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-16T16:43"
-  },
-  {
    "id": "cbc6f8affd9f0e9b",
    "zone": "montpellier",
    "affects": [],
@@ -2240,24 +2204,148 @@
    "last_seen": "2026-11-17T08:20"
   },
   {
-   "id": "d0e13342aa0a297e",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
+   "id": "e6e619bd163e4f9f",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
    "kind": "protest",
-   "severity": "high",
-   "title": "Perquisizioni in tredici città per le manifestazioni di ottobre. C’è anche un giovane di Firenze",
-   "summary": "Firenze, 14 novembre 2026 – Cortei contro il carovita, contro il caro affitti e a sostegno degli autotrasportatori che sono diventati pretesti per manifestazioni violente. E’ accaduto tra la metà e la fine di ottobre, in quelle date che hanno fatto molto parlare di sé. I tafferugli a Torino e a Mil…",
-   "link": "https://www.lanazione.it/firenze/cronaca/perquisizioni-tredici-citta-manifestazioni-giovane-firenze-yqbr2pee",
-   "published": "2026-11-14T12:09",
+   "severity": "medium",
+   "title": "Sit in senza preavviso, sanzionata una consigliera del Friuli Venezia Giulia",
+   "summary": "Primo caso in Italia. Prevista una multa da mille a 10 mila euro",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/sit-in-senza-preavviso-sanzionata-una-consigliera-del-friuli-venezia-giulia_969292da-6ba2-49fb-955f-cdcd1b627390.html",
+   "published": "2026-12-08T00:18",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "abc32d85ddb1e16d",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
+   "summary": "Le gouvernement a détaillé plusieurs nouvelles mesures pour répondre à la mobilisation dans les lycées et les universités, sans que cela ne satisfasse l'ensemble des organisations étudiantes.",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-07T23:53",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "d35b741394e9418f",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L'ultima Prima di Sala, in piazza Scala contestano Liliana Segre",
+   "summary": "Pochi politici a vedere l'Otello. Attilio Fontana: \"Ne facciamo anche a meno\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/lultima-prima-di-sala-in-piazza-scala-contestano-liliana-segre_ce994fa7-173d-4389-8cb0-9940fc4b9a2f.html",
+   "published": "2026-12-07T22:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "edc1af52a863061b",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "REPLAY Mobilisation de la jeunesse : le gouvernement a dévoilé de nouvelles mesures en réponse à la colère des lycéens et des étudiants",
+   "summary": "Réforme des bourses, 30 000 places supplémentaires dans le supérieur à la rentrée, allégement des emplois du temps et du contrôle continu en 1re au lycée… Le gouvernement a dévoilé lundi 7 décembre de nouvelles...",
+   "link": "https://www.midilibre.fr/2026/12/07/en-direct-mobilisation-de-la-jeunesse-sebastien-lecornu-va-repondre-aux-lyceens-et-aux-etudiants-suivez-les-annonces-du-premier-ministre-13690824.php",
+   "published": "2026-12-07T20:03",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-17T00:30"
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "4f0fe64317e77073",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "40 ans du MHR, épisode 2/7. 1986-1998 : de la montée du club au plus haut niveau jusqu’à une grève historique, récit de douze années fondatrices pour le MRC",
+   "summary": "40 ans de Montpellier Hérault Rugby (2/7). 1986-1998, Montpellier s’inscrit sur la carte du rugby français. Après sa création, le club arrive à atteindre le plus haut niveau possible sur le territoire. Des victoires...",
+   "link": "https://www.midilibre.fr/2026/12/07/40-ans-du-mhr-episode-27-1986-1998-de-la-montee-du-club-au-plus-haut-niveau-jusqua-une-greve-historique-recit-de-douze-annees-fondatrices-pour-le-mrc-13686363.php",
+   "published": "2026-12-07T19:46",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "6879de07fafcb62e",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève des cliniques privées : \"Moins de 2 000 euros par mois avec 38 ans d’ancienneté… On est à la fin d’un système\"",
+   "summary": "Quatre syndicats appellent à la mobilisation dans les cliniques et Ehpad privés, ce lundi 7 décembre, pour réclamer des hausses de salaires. Plus d’une centaine de salariés de la clinique Saint-Jean, à Saint-Jean-de...",
+   "link": "https://www.midilibre.fr/2026/12/07/greve-des-cliniques-privees-moins-de-2000-euros-par-mois-avec-38-ans-danciennete-on-est-a-la-fin-dun-systeme-13690447.php",
+   "published": "2026-12-07T17:26",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "9ae026329766080c",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Al presidio davanti alla Scala cartonati di Meloni, ministri e Sala con fucili",
+   "summary": "I manifestanti: \"Date il benvenuto ai signori della guerra\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/al-presidio-davanti-alla-scala-cartonati-di-meloni-ministri-e-sala-con-fucili_52e24832-0ada-4c46-b3fa-6e7abbc19b03.html",
+   "published": "2026-12-07T17:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "08305120a3bb85ca",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mouvement lycéen : la Fage appelle à mettre fin à la mobilisation, l'Unef et l'Union étudiante appellent à la poursuivre",
+   "summary": "La Fage, première organisation étudiante, a appelé ce lundi à mettre fin à la mobilisation de la jeunesse après les annonces du gouvernement, qu'elle qualifie de \"réelle victoire\", tandis que l'Unef et l'Union étudiante les jugent insuffisantes et appellent à poursuivre le mouvement.",
+   "link": "https://www.ici.fr/infos/education/mouvement-lyceen-la-fage-appelle-a-mettre-fin-a-la-mobilisation-l-unef-et-l-union-etudiante-appellent-a-la-poursuivre-5053980?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-07T17:03",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "a46cd479aa70071b",
@@ -2276,6 +2364,24 @@
    "soon": false,
    "first_seen": "2026-12-07T15:54",
    "last_seen": "2026-12-07T15:54"
+  },
+  {
+   "id": "f1dea56b64972fe8",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Aucune consolation possible\" : après la mort du tueur Francis Heaulme, la famille d'une victime vauclusienne en colère",
+   "summary": "En mai dernier, la justice avait décidé du renvoi aux assises de Francis Heaulme, pour le meurtre de Jean-Joseph Clément, ouvrier agricole assassiné en 1989 à Bédarrides. Sa famille se battait depuis longtemps pour l'obtention d'un procès, espoir réduit à néant après la mort du tueur en série.",
+   "link": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/bedarrides/aucune-consolation-possible-apres-la-mort-du-tueur-francis-heaulme-la-famille-d-une-victime-vauclusienne-en-colere-4330253?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-07T16:47",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "02b13c858fa2b6ea",
@@ -2347,7 +2453,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "90331440c67cd952",
@@ -2365,7 +2471,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "538734a8e0f61ceb",
@@ -2383,7 +2489,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
+  },
+  {
+   "id": "5eacaa73bb4f962e",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Israele, governo Eisenkot verso voto di fiducia: trattative con ultraortodossi",
+   "summary": "Ma il leader del Blocco del Cambiamento deve anche tenere a bada i dissidenti all'interno del suo partito",
+   "link": "https://www.sanmarinortv.sm/news/mondo-c8/israele-governo-eisenkot-verso-voto-di-fiducia-trattative-con-ultraortodossi-a299562",
+   "published": "2026-12-07T07:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-08T04:44",
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "085ac744c5405621",
@@ -2419,7 +2543,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "67260ca7a729180f",
@@ -2437,7 +2561,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "f12d28310ac0f999",
@@ -2455,7 +2579,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "1bcf4186ff45f972",
@@ -2473,7 +2597,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T04:23",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "9e71c1d12ba80096",
@@ -2509,7 +2633,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "9931ed4f4d41eb9a",
@@ -2581,7 +2705,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "2218ddd5fdb445d6",
@@ -2617,7 +2741,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "ac3a03dce9193848",
@@ -2635,7 +2759,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "34e49019d9eeacaa",
@@ -2653,7 +2777,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "e668983776c99768",
@@ -2671,7 +2795,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "65a20ff5a308cf66",
@@ -2743,7 +2867,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "62677c49bdb9309a",
@@ -2833,7 +2957,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-06T00:42",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "8fea45534e9da8d6",
@@ -3175,7 +3299,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "b8d3c655796af252",
@@ -4615,7 +4739,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-07T15:54"
+   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "36add25a82687d90",
@@ -10526,24 +10650,6 @@
    "last_seen": "2026-11-17T08:20"
   },
   {
-   "id": "6ea790084edda5fb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation du 17 novembre : des trains et des ports seront perturbés en raison d’un appel à la grève",
-   "summary": "Certaines lignes des réseaux TER en Auvergne-Rhône-Alpes, Bourgogne-Franche-Comté, Bretagne, Centre-Val de Loire, Hauts-de-France, Nouvelle-Aquitaine, Occitanie et Pays de la Loire seront concernées par les perturbations, mardi, selon la SNCF.",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/16/mobilisation-du-17-novembre-des-trains-et-des-ports-seront-perturbes-en-raison-d-un-appel-a-la-greve_6812393_3234.html",
-   "published": "2026-11-16T21:08",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
    "id": "ff3f86e10e78d0b6",
    "zone": "fr_national",
    "affects": [],
@@ -10560,24 +10666,6 @@
    "soon": false,
    "first_seen": "2026-11-17T00:30",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "145ca9750abf66df",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Éducation nationale, transports, manifestations : à quoi s'attendre lors de la journée de grève du 17 novembre ?",
-   "summary": "Une nouvelle grande journée de grève et de manifestations se tient ce mardi 17 novembre, à l'appel des organisations syndicales, pour demander des revalorisations salariales pour les agents publics. À quoi faut-il s'attendre ?",
-   "link": "https://www.ici.fr/infos/societe/education-nationale-transports-manifestations-a-quoi-s-attendre-lors-de-la-journee-de-greve-de-17-novembre-1346810?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-16T20:24",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T00:30"
   },
   {
    "id": "850dbdc8749afa4b",
@@ -10598,24 +10686,6 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "a2460afd23fbc30d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "« J’ai piqué ma fourchette dans la nappe, j’ai senti mon visage se déformer et je lui ai déblatéré toute ma haine » : le jour où la colère les a submergés",
-   "summary": "« Nos émotions : la colère ». Qui n’a jamais hurlé d’exaspération sur ses enfants ou jeté un objet au milieu d’une dispute ? Si la société est dans un état de « colère endémique », chaque individu a aussi en lui une part de fureur qui s’exprime parfois de manière incontrôlable. Des moments qui marq…",
-   "link": "https://www.lemonde.fr/intimites/article/2026/11/16/j-ai-pique-ma-fourchette-dans-la-nappe-j-ai-senti-mon-visage-se-deformer-et-je-lui-ai-deblatere-toute-ma-haine-le-jour-ou-la-colere-les-a-submerges_6812233_6190330.html",
-   "published": "2026-11-16T19:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
    "id": "bc227d9c15ba630f",
    "zone": "milano",
    "affects": [],
@@ -10634,24 +10704,6 @@
    "last_seen": "2026-11-18T15:34"
   },
   {
-   "id": "e1b551f872f3ca05",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "À Saint-Etienne, deux élèves et la proviseure d'un lycée légèrement blessés en marge de la mobilisation lycéenne, les suspects arrêtés",
-   "summary": "Les trois victimes ont été blessées par des tirs de mortiers d'artifice, les suspects \"ont été formellement identifiés par les personnels de l'établissement\", annonce la préfecture de la Loire.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/a-saint-etienne-deux-eleves-et-la-proviseure-d-un-lycee-legerement-blesses-en-marge-de-la-mobilisation-lyceenne-les-suspects-arretes_8285009.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T17:13",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
    "id": "e90305d090dbbd84",
    "zone": "montpellier",
    "affects": [],
@@ -10668,42 +10720,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "9685889efd560574",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Crise sociale : un recours de l'Unef examiné après l'interdiction de rassemblements et cortèges près de lycées et d'universités en région parisienne",
-   "summary": "Des rassemblements et cortèges non déclarés sont interdits \"dans un rayon de 100 mètres autour de certains lycées et établissements d'enseignement supérieur\" de la région, a annoncé la préfecture de police de Paris dimanche.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mouvement-lyceen-le-lycee-nelson-mandela-rouvre-ses-portes-a-nantes-six-semaines-apres-l-incendie-dont-il-a-ete-victime_8284130.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T15:32",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-16T16:43"
-  },
-  {
-   "id": "175a0bd65a45f552",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grèves dans la fonction publique, mouvement lycéen, manifestations… A quoi s'attendre pour la mobilisation du 17 novembre ?",
-   "summary": "Les syndicats appellent les agents de la fonction publique, de l'Education nationale ou encore des transports à faire grève mardi. Des dizaines de manifestations sont annoncées, auxquelles doivent se joindre lycéens, étudiants et gilets jaunes.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/greves-dans-la-fonction-publique-mouvement-lyceen-manifestations-a-quoi-s-attendre-pour-la-mobilisation-du-17-novembre_8284415.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T14:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-16T16:43"
   },
   {
    "id": "d9d3a21f0f091a21",
@@ -10740,24 +10756,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-17T23:58"
-  },
-  {
-   "id": "4ab92d09896e67c8",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "30ª Giornata Nazionale della Colletta Alimentare. A San Marino donate oltre 15 tonnellate di alimenti con una mobilitazione di oltre 300 volontari",
-   "summary": "Confermata la generosità dei sammarinesi e la voglia dei giovani di essere protagonisti di un gesto di pace e condivisione.",
-   "link": "https://www.sanmarinortv.sm/news/comunicati-c9/30a-giornata-nazionale-della-colletta-alimentare-a-san-marino-donate-oltre-15-tonnellate-di-alimenti-con-una-mobilitazione-di-oltre-300-volontari-a298568",
-   "published": "2026-11-16T11:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-16T16:43"
   },
   {
    "id": "b130d9a6920361a5",
@@ -10868,24 +10866,6 @@
    "last_seen": "2026-11-17T08:20"
   },
   {
-   "id": "0f62b79afd19ec17",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "« Ces putains d’Ukrainiens » : la Bélarusse Aryna Sabalenka présente ses excuses après avoir dérapé lors de sa défaite au Masters WTA",
-   "summary": "La Bélarusse Aryna Sabalenka a présenté ses excuses samedi 14 novembre, après un coup de colère vendredi lors de sa défaite contre l’Ukrainienne Elina Svitolina au Masters WTA d’Indian Wells (Californie). La quadruple...",
-   "link": "https://www.midilibre.fr/2026/11/15/ces-putains-dukrainiens-la-belarusse-aryna-sabalenka-presente-ses-excuses-apres-avoir-derape-lors-de-sa-defaite-au-masters-wta-13653814.php",
-   "published": "2026-11-15T14:33",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-16T16:43"
-  },
-  {
    "id": "282d7c5ac11b26f1",
    "zone": "rimini",
    "affects": [],
@@ -10956,24 +10936,6 @@
    "soon": false,
    "first_seen": "2026-11-15T15:37",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "e8327e0df688deed",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Borgo San Lorenzo senza medici di famiglia: \"Sistema in cortocircuito\"",
-   "summary": "dall’inviata BORGO SAN LORENZO Come piove. Alzando lo sguardo il cielo non promette altro. Non è proprio un buongiorno. Come non è un benvenuto la sfilata di sacchi dell’immondizia che ci accoglie all’ingresso della casa di comunità , a Borgo San Lorenzo. Il grande edificio che dovrebbe essere il f…",
-   "link": "https://www.lanazione.it/firenze/cronaca/a-borgo-san-lorenzo-senza-1b0b99bf",
-   "published": "2026-11-15T04:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T00:30"
   },
   {
    "id": "320eb37b46717b1e",
@@ -11048,78 +11010,6 @@
    "last_seen": "2026-11-17T08:20"
   },
   {
-   "id": "febf21a39f6017d7",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tramvia a Firenze, manifestazione contro cantieri e taglio degli alberi: circa 700 persone in corteo da piazza Alberti",
-   "summary": "Firenze, 14 novembre 2026 – Nuova mobilitazione a Firenze contro i lavori della tramvia. Nel pomeriggio di oggi, sabato 14 novembre , circa 700 persone tra comitati, cittadini ed esponenti del mondo politico fiorentino si sono dati appuntamento in piazza Alberti per manifestare contro il progetto d…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tramvia-firenze-manifestazione-cantieri-gxxzqoet",
-   "published": "2026-11-14T15:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T17:18",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "5dd503bb833c164c",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il turismo traina le assunzioni. Quasi 8mila posti in tre mesi",
-   "summary": "Il motore economico della riviera riminese resta il turismo , anche se l’estate è ormai lontana e il vento freddo soffia sulla costa. L’ultimo focus occupazionale della Camera di Commercio è stato elaborato dalle analisi di Excelsior Informa, il Bollettino mensile con orizzonte trimestrale sui fabb…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-turismo-traina-le-assunzioni-38cef20b",
-   "published": "2026-11-14T05:56",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "83c7b8d2d464f659",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mercatino di Natale in Santa Croce, su il sipario. Il 18 taglio del nastro. Poi un mese di sorprese",
-   "summary": "Si alza stamani alle 10 il sipario in piazza Santa Croce sullo spettacolare palcoscenico offerto dal Weihnachtsmarkt , il tradizionale mercatino di Natale. La presentazione ufficiale è in programma mercoledì 18 novembre alle 16 alla presenza della sindaca Sara Funaro e dell’assessore Jacopo Vicini.…",
-   "link": "https://www.lanazione.it/firenze/cronaca/mercatino-di-natale-in-santa-a3f6bb0e",
-   "published": "2026-11-14T05:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
-   "id": "1ed13c477a7891f3",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Farmacisti in piazza sotto la pioggia: \"Ora rinnovateci il contratto\"",
-   "summary": "Sotto la pioggia a manifestare in piazza. Ieri era il giorno dei dipendenti delle farmacie private , scesi in piazza Tre Martiri per denunciare la condizione in cui continuano a lavorare. Un messaggio diretto a Federfarma, per dire basta alla condizione attuale, spingendo per il rinnovo del contrat…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/farmacisti-in-piazza-sotto-la-c10ab797",
-   "published": "2026-11-14T05:43",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T00:30"
-  },
-  {
    "id": "3a29fe9bf7978de5",
    "zone": "montpellier",
    "affects": [],
@@ -11136,24 +11026,6 @@
    "soon": false,
    "first_seen": "2026-11-13T18:44",
    "last_seen": "2026-11-17T08:20"
-  },
-  {
-   "id": "a79018b54afaf43f",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation lycéenne : les proviseurs de l'Hérault vont se rassembler pour dire \"leur ras-le-bol\" et \"leur peur\"",
-   "summary": "Le Syndicat national des personnels de direction de l’Éducation nationale (SNPDEN-Unsa) appelle les proviseurs à se rassembler ce vendredi 13 novembre à 15h, dans toute la France, dans un contexte de fortes tensions devant et dans les lycées. Ce sera le cas devant le lycée Jean Monnet à Montpellier.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/mobilisation-lyceenne-les-proviseurs-de-l-herault-vont-se-rassembler-pour-dire-leur-ras-le-bol-et-leur-peur-8820919?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-13T07:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-13T11:32",
-   "last_seen": "2026-11-17T00:30"
   },
   {
    "id": "f902a544b3aaec3e",
