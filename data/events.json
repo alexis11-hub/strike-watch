@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-08T15:59",
+ "updated": "2026-12-09T01:43",
  "events": [
+  {
+   "id": "eeb665c85ed380e8",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Si accende il Natale in Toscana: città prese d’assalto per l’Immacolata, muro umano a Firenze per l’albero",
+   "summary": "Firenze, 8 dicembre 2026 – Città e centri storici presi d’assalto per l’Immacolata. Un 8 dicembre dedicato allo shopping natalizio e alla visita di monumenti e città d’arte quello che si è vissuto in Toscana. Tantissimi i visitatori arrivati da un po’ tutta Italia. Molti, usufruendo del ponte, hann…",
+   "link": "https://www.lanazione.it/firenze/cronaca/natale-2026-toscana-aj1hz7ug",
+   "published": "2026-12-08T18:23",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
+  },
   {
    "id": "7190dba678848d84",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "04cf5f6033c287fb",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "67db34912406628c",
@@ -53,7 +71,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "525c08aa13a235ad",
@@ -71,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "d3f37dc8a4ef1ca6",
@@ -2114,24 +2132,6 @@
    "last_seen": "2026-11-19T03:51"
   },
   {
-   "id": "ba746fa108d1d781",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Incendi lungo i binari nel cantiere della tramvia: Firenze, le fiamme causano un black out",
-   "summary": "Firenze, 15 novembre 2026 – Principio di incendio lungo le rotaie della tramvia in piazza a Gavinana che ha causato un black out elettrico. A segnalare la situazione sono stati diversi residenti che si sono riversati in piazza per capire cosa stesse succedendo. Gli incendi, dovuti forse a un corto…",
-   "link": "https://www.lanazione.it/firenze/cronaca/incendio-binari-tramvia-lwmskxk2",
-   "published": "2026-11-15T21:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T00:21",
-   "last_seen": "2026-11-17T17:43"
-  },
-  {
    "id": "939771e721dd2045",
    "zone": "rimini",
    "affects": [],
@@ -2150,22 +2150,94 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "098d1c8c4631ea17",
-   "zone": "rimini",
+   "id": "a56fdca2ef826d67",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
    "kind": "protest",
-   "severity": "high",
-   "title": "Centro socio-culturale. Associazione e Comune: è scontro per il bando",
-   "summary": "Lo slogan: \"Salviamo Mentre Vivevo\". È questo lo striscione esposto ieri mattina davanti alla Provincia di Rimini, in via Dario Campana, dove il collettivo Mentre Vivevo si è ritrovato per difendere la rassegna teatrale di Poggio Torriana . Da dodici anni Quotidianacom anima la sala teatro del Cent…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/centro-socio-culturale-associazione-e-comune-164ad1f7",
-   "published": "2026-11-15T04:56",
+   "severity": "medium",
+   "title": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
+   "summary": "Le ministre de l'Éducation réclamait, depuis la mi-novembre, de systématiser les sanctions disciplinaires contre les élèves participant à des blocages. Alors qu'un millier d'élèves, partout en France, a été exclu, un rassemblement à Marseille proteste contre certaines sanctions trop sévères lors de…",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-08T20:31",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
+  },
+  {
+   "id": "e6f5b5d05fd0d628",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Acceso albero di Natale in piazza del Popolo a Roma, luci in via del Corso",
+   "summary": "Luminarie per 2 km fino a piazza Venezia. Messaggio di auguri su facciata Galleria Sordi",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/acceso-albero-di-natale-in-piazza-del-popolo-a-roma-luci-in-via-del_fd832add-957e-40f3-b6f6-29127c594813.html",
+   "published": "2026-12-08T19:40",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
+  },
+  {
+   "id": "f340419eb377d1af",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Germania, proteste in quasi 250 città per l’elezione in Sassonia-Anhalt del governatore Afd – Video",
+   "summary": "La vittoria del candidato di estrema destra Ulrich Siegmund in Sassonia – Anhalt ha scatenato diverse proteste . Già questa mattina, prima dell’annuncio, centinaia di manifestanti si erano radunati davanti alla stazione centrale di Magdeburgo per marciare verso il parlamento regionale. Una volta ar…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/08/proteste-afd-siegmund-sassonia-anhalt-video/8596502/",
+   "published": "2026-12-08T18:52",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
+  },
+  {
+   "id": "c4ad797974b3cad6",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation contre Vincent Bolloré et le \"monopole\" des magasins Relay à la gare Saint-Roch à Montpellier",
+   "summary": "Alors que Vincent Bolloré est jugé pour corruption depuis lundi, des associations citoyennes réclament la fin du quasi monopole des magasins Relay dans les gares. Une quinzaine de militants ont donné un spectacle devant le Relay de la gare Saint-Roch à Montpellier ce mardi pour alerter les voyageurs",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-contre-vincent-bollore-et-le-monopole-des-magasins-relay-devant-la-gare-saint-roch-a-montpellier-1941564?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-08T18:07",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T23:58"
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
+  },
+  {
+   "id": "3792582d54f90947",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il coro della Compagnia di Babbo Natale canta con la sindaca Funaro: al via le feste in città",
+   "summary": "Firenze, 8 dicembre 2026 – Tanti cappelli rossi, le più tradizionali canzoni natalizie e un’ Arengario di Palazzo Vecchio vestito a festa. È cominciato così, nel pomeriggio dell’Immacolata, il conto alla rovescia verso il Natale fiorentino . Protagonisti i componenti del coro della Compagnia di Bab…",
+   "link": "https://www.lanazione.it/firenze/cronaca/via-al-natale-fiorentino-funaro-compagnia-babbo-natale-gy8mkjtj",
+   "published": "2026-12-08T16:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T01:42",
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "9d98445341964c45",
@@ -2183,7 +2255,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "8c4dfaeee17a07c8",
@@ -2201,7 +2273,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "fa5739a848859a96",
@@ -2219,7 +2291,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "8f5a8713291f7619",
@@ -2237,7 +2309,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "e6e619bd163e4f9f",
@@ -2255,7 +2327,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "abc32d85ddb1e16d",
@@ -2291,7 +2363,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "edc1af52a863061b",
@@ -2309,7 +2381,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "4f0fe64317e77073",
@@ -2327,7 +2399,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "6879de07fafcb62e",
@@ -2345,7 +2417,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "9ae026329766080c",
@@ -2363,7 +2435,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "08305120a3bb85ca",
@@ -2489,7 +2561,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "90331440c67cd952",
@@ -2507,7 +2579,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "538734a8e0f61ceb",
@@ -2579,7 +2651,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "67260ca7a729180f",
@@ -2597,7 +2669,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "f12d28310ac0f999",
@@ -4775,7 +4847,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-08T15:58"
+   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "36add25a82687d90",
@@ -9984,24 +10056,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "6f7b921a88f95f53",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 17 novembre : la CGT a recensé plus de 500 000 manifestants en France et le ministère de l'Intérieur 146 000",
-   "summary": "Selon la CGT, la manifestation à Paris, mardi, a mobilisé 175 000 personnes. Le rassemblement a réuni 28 000 participants, d'après la préfecture de police de Paris.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-greve-et-manifestations-du-17-novembre-suivez-la-journee-de-mobilisation_8285927.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T23:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
    "id": "6d4187299dc7c8f0",
    "zone": "fr_national",
    "affects": [],
@@ -10092,24 +10146,6 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "06c4b06c8d16c0d1",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La justice suspend l'interdiction de rassemblements autour de certains lycées et universités en région parisienne",
-   "summary": "\"C'est une victoire pour la jeunesse et un camouflet pour le gouvernement\", a réagi l'Unef, qui a contesté la mesure devant la justice.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-justice-suspend-l-interdiction-de-rassemblements-autour-de-certains-lycees-et-universites-en-region-parisienne_8286860.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T18:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
    "id": "63a42bfe8a57fc11",
    "zone": "montpellier",
    "affects": [],
@@ -10128,24 +10164,6 @@
    "last_seen": "2026-11-18T15:34"
   },
   {
-   "id": "ba8da1a3d426807e",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT Manifestations du 17 novembre : 2,59 % de grévistes dans la fonction publique de l’État… les dernières informations",
-   "summary": "Une nouvelle journée de mobilisation se tient, ce mardi 17 novembre, à l’appel des syndicats de la fonction publique, qui réclament toujours des hausses de salaires. De Montpellier à Nîmes, plusieurs mobilisations...",
-   "link": "https://www.midilibre.fr/2026/11/17/en-direct-manifestations-du-17-novembre-premiers-corteges-des-10-h-30-en-region-parcours-interdit-dans-le-centre-de-montpellier-les-dernieres-infos-13655895.php",
-   "published": "2026-11-17T18:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T17:43"
-  },
-  {
    "id": "4e80c85c93e72bdf",
    "zone": "it_national",
    "affects": [],
@@ -10162,24 +10180,6 @@
    "soon": false,
    "first_seen": "2026-11-17T23:58",
    "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "81ab212f8045f850",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "DIRECT - Mobilisation du 17 novembre : plus de 500.000 manifestants selon la CGT, 146.000 selon le gouvernement",
-   "summary": "À l'appel des organisations syndicales, une nouvelle journée de grève et de manifestations est en cours ce mardi pour demander des revalorisations salariales pour les agents publics, malgré les annonces du gouvernement vendredi en faveur des bas salaires. Suivez la journée avec ICI.",
-   "link": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-17-novembre-suivez-la-nouvelle-journee-de-greve-et-de-manifestations-3379678?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T17:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T17:43"
   },
   {
    "id": "1f4083445259f3a5",
@@ -10218,24 +10218,6 @@
    "last_seen": "2026-11-18T06:06"
   },
   {
-   "id": "3661ecf139a8336e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT, manifestations du 17 novembre : entre 146 000, selon le gouvernement, et 500 000 personnes, selon la CGT, ont défilé en France contre la vie chère",
-   "summary": "A Paris, le cortège qui a relié la place de la Nation à la place d’Italie a réuni 28 000 personnes, mardi, selon la Préfecture de police, et 175 000, selon la CGT.",
-   "link": "https://www.lemonde.fr/politique/live/2026/11/17/en-direct-manifestations-du-17-novembre-a-paris-une-manifestation-calme-a-17-heures-ayant-rassemble-28-000-personnes-selon-la-prefecture-de-police_6812905_823448.html",
-   "published": "2026-11-17T17:28",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T17:43"
-  },
-  {
    "id": "5e3a310056a2e0b2",
    "zone": "fr_national",
    "affects": [],
@@ -10270,60 +10252,6 @@
    "soon": false,
    "first_seen": "2026-11-17T17:43",
    "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "c66828db32e540ba",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Programmes perturbés en raison d'un mouvement de grève le 17 novembre 2026",
-   "summary": "Nous ne sommes pas en mesure de diffuser tous les programmes de ICI.",
-   "link": "https://www.ici.fr/emissions/les-infos-d-ici/programmes-perturbes-en-raison-d-un-mouvement-de-greve-le-17-novembre-2026-7815781?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T15:34",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-17T17:43"
-  },
-  {
-   "id": "f309c7eadc9e6d6c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Épuisés par les manifestations, des CRS se ruent chez le médecin pour contourner l'interdiction de faire grève ce mardi",
-   "summary": "Assommés par des semaines de manifestations, des centaines de membres des CRS se sont rendus ce mardi chez le médecin pour contourner l'interdiction de faire grève. Ils dénoncent épuisement et manque de considération. \"C'est un appel au secours\", souligne le syndicat Un1té CRS.",
-   "link": "https://www.ici.fr/infos/economie-social/epuises-par-les-manifestations-des-crs-se-ruent-chez-le-medecin-pour-contourner-l-interdiction-de-faire-greve-9478265?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T15:26",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T17:43"
-  },
-  {
-   "id": "0ea38f3498715a8e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"J'ai le choix entre payer les études de mes enfants et m'habiller\" : dans les manifestations, des fonctionnaires racontent la baisse de leur pouvoir d'achat",
-   "summary": "En tête de cortège mardi 17 novembre, des fonctionnaires, dont le pouvoir d'achat a baissé depuis 2017, demandent le dégel et la revalorisation de l'indice des salaires de la fonction publique.",
-   "link": "https://www.franceinfo.fr/economie/transports/mobilisation-du-17-novembre/il-y-a-des-choses-qu-on-ne-peut-pas-faire-les-fonctionnaires-manifestent-pour-leur-pouvoir-d-achat_8286554.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T14:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-17T17:43"
   },
   {
    "id": "15b2b6f430d764c6",
@@ -10632,42 +10560,6 @@
    "last_seen": "2026-11-19T03:51"
   },
   {
-   "id": "d9d3a21f0f091a21",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Le rassemblement commence par la primaire\" de la droite et du centre pour la présidentielle, plaident un millier d'élus locaux dans une tribune",
-   "summary": "Les signataires du texte paru lundi dans \"Le Figaro\" souhaitent \"éviter une prolifération de candidatures sur laquelle prospéreraient les extrêmes\".",
-   "link": "https://www.franceinfo.fr/elections/le-rassemblement-commence-par-la-primaire-de-la-droite-et-du-centre-plaident-un-millier-d-elus-locaux-dans-une-tribune_8284796.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-16T13:41",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
-   "id": "dc9bffaff0ac6664",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tramvia, da oggi, 16 novembre, le asfaltature definitive in viale Giannotti",
-   "summary": "Firenze, 16 novembre 2026 – Vanno avanti i lavori per la realizzazione della linea tramviaria per Bagno a Ripoli (Firenze). Questa settimana in viale Giannotti sono in programma le asfaltature definitive nel tratto tra via Caponsacchi e via Traversari. I lavori saranno eseguiti in orario notturno (…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tramvia-asfaltature-viale-giannotti-ac3bdfdc",
-   "published": "2026-11-16T12:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
    "id": "b130d9a6920361a5",
    "zone": "sanmarino",
    "affects": [],
@@ -10684,42 +10576,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-25T10:01"
-  },
-  {
-   "id": "a587dbd34d4e643a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sos umanoidi in fabbrica: \"Artigianato parola d’ordine per salvare la nostra moda\"",
-   "summary": "Gli umanoidi che tagliano il pellame, prelevano i pezzi dalle macchine e li trasportano alle postazioni di assemblaggio. Sembra uno scenario da fantascienza, una scena alla Blade Runner. Eppure, in Cina sono già una realtà e stanno per essere immessi sul mercato. Per la pelletteria toscana, alle pr…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sos-umanoidi-in-fabbrica-artigianato-4c5122d1",
-   "published": "2026-11-16T08:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
-   "id": "1514d74afab13e7a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Se a Gavinana e Campo di Marte la tramvia corre su binari diversi",
-   "summary": "Erano in settecento i manifestanti sabato, così a colpo d’occhio. Forse pure anche ottocento. No, non due/trecento come insistevano a pungolare i detrattori della protesta, neanche mille e più come rimarcavano gli organizzatori. Questione di prospettive. Non ideologiche ma di inquadrature delle fot…",
-   "link": "https://www.lanazione.it/firenze/cronaca/se-a-gavinana-e-campo-07bfc39d",
-   "published": "2026-11-16T08:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-17T23:58"
   },
   {
    "id": "6349d2f7c2045a2b",
@@ -10756,42 +10612,6 @@
    "soon": false,
    "first_seen": "2026-11-15T08:02",
    "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "e715e88533e48c7b",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "In bicicletta contro il cemento: \"Basta sacrificare le aree verdi\"",
-   "summary": "Per decine di cittadini riminesi, grandi e piccoli, quello di ieri pomeriggio è stato un momento all’insegna dell’aria aperta e della bicicletta , con lo scopo di \"osservare e raccontare i luoghi del delirio edilizio e delle vertenze ambientali che attraversano il nostro territorio\". Quattro tappe…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/in-bicicletta-contro-il-cemento-2d21004c",
-   "published": "2026-11-15T05:51",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T15:37",
-   "last_seen": "2026-11-17T23:58"
-  },
-  {
-   "id": "320eb37b46717b1e",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Entre musique et affrontements avec les forces de l'ordre : retour sur l'acte V des manifestations à Montpellier",
-   "summary": "La manifestation du 14 novembre a démarré en musique sous les Arceaux à Montpellier et s'est terminée avec des affrontements dans le centre-ville malgré l'arrêté préfectoral interdisant les manifestations revendicatives dans l'Écusson.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/entre-musique-et-affrontements-avec-les-forces-de-l-ordre-retour-sur-l-acte-v-des-manifestations-a-montpellier-4254121?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-14T20:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-14T21:37",
-   "last_seen": "2026-11-17T23:58"
   },
   {
    "id": "fbf9994af6230d60",
