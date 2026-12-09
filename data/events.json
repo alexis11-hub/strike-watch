@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T01:43",
+ "updated": "2026-12-09T13:41",
  "events": [
+  {
+   "id": "d3c8f5b8a26337b6",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Tredicesime. In regione 3,6 miliardi",
+   "summary": "↪In Toscana sono in arrivo 3,6 miliardi di tredicesime. I dati Inps sono stati elaborati dalla Cgia di Mestre. La Toscana è la settima regione d’Italia per importo complessivo. A beneficiare delle mensilità aggiuntive saranno circa 19 milioni di lavoratori dipendenti e 16,5 milioni di pensionati in…",
+   "link": "https://www.lanazione.it/firenze/cronaca/tredicesime-in-regione-36-miliardi-46d5874e",
+   "published": "2026-12-09T04:38",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
   {
    "id": "eeb665c85ed380e8",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "7190dba678848d84",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "04cf5f6033c287fb",
@@ -71,7 +89,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "525c08aa13a235ad",
@@ -2132,22 +2150,238 @@
    "last_seen": "2026-11-19T03:51"
   },
   {
-   "id": "939771e721dd2045",
-   "zone": "rimini",
+   "id": "094e3be24ff51af9",
+   "zone": "montpellier",
    "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "strike",
-   "severity": "high",
-   "title": "L’autunno caldo dei lavoratori tra vertenze e licenziamenti",
-   "summary": "L’autunno caldo dei lavoratori. Il giorno dello sciopero nazionale si sta avvicinando per un mondo del lavoro sotto pressione anche in provincia. Sono tante le vertenze aperte sul territorio e coinvolgono vari settori. Della crisi della moda si è detto a lungo. Aeffe nell’ultimo anno ne è diventato…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/lautunno-caldo-dei-lavoratori-tra-b0ed2a03",
-   "published": "2026-11-15T06:12",
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Philippe Joutard, l’emblématique historien des camisards et du protestantisme cévenol, s’est éteint",
+   "summary": "L’ancien président du Club cévenol pendant plus de vingt-cinq ans avait 91 ans. Il a marqué toute une génération de lecteurs et de chercheurs. Il a défendu l’idée que les Cévennes étaient un patrimoine culturel tout...",
+   "link": "https://www.midilibre.fr/2026/12/09/philippe-joutard-lemblematique-historien-des-camisards-et-du-protestantisme-cevenol-sest-eteint-13693865.php",
+   "published": "2026-12-09T14:07",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-15T08:02",
-   "last_seen": "2026-11-18T06:06"
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-09T13:40",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "68a969ebcb950ef2",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
+   "summary": "Les syndicats des aéroports de Paris protestent pour l'emploi et les rémunérations, et ceux d'Air France pour leurs indemnités de départ à la retraite.",
+   "link": "https://www.franceinfo.fr/economie/greve/des-appels-a-la-greve-lances-dans-les-aeroports-de-paris-et-chez-air-france-avant-noel_8321538.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-09T12:30",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "619257153fc323a0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Ils avaient pourtant réalisé toutes les démarches : ces retraités attendent depuis des mois les 40 000 euros de MaPrimeRévov'",
+   "summary": "À Vorey-sur-Arzon, en Haute-Loire, une famille attend depuis plus d’un an près de 40 000 euros de MaPrimeRénov’. Alain a menacé d’entamer une grève de la faim. Après avoir reçu le couple le 7 décembre, les services de...",
+   "link": "https://www.midilibre.fr/2026/12/09/ils-avaient-pourtant-realise-toutes-les-demarches-ces-retraites-attendent-depuis-des-mois-les-40-000-euros-de-maprimerevov-13693761.php",
+   "published": "2026-12-09T12:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "e7eb1cae2308e4e3",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Stellantis, protesta a Mirafiori dopo la cacciata dei 330 interinali. Intanto Urso continua a credere alle promesse",
+   "summary": "Un presidio davanti ai cancelli dopo l’ennesimo passo verso la dismissione della storica fabbrica di Mirafiori . È stata questa la protesta inscenata dalla Fiom-Cgil di Torino dopo la decisione di Stellantis di non rinnovare i 330 operai interinali , in scadenza a fine dicembre , assunti un anno fa…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/09/stellantis-protesta-a-mirafiori-dopo-la-cacciata-dei-330-interinali-intanto-urso-continua-a-credere-alle-promesse/8597013/",
+   "published": "2026-12-09T11:30",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "4a6585cb4285ed81",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Je n’ai qu’une envie c’est de m’en aller\" : le ras-le-bol des commerçants montpelliérains face aux blocus à répétition de l’Université Paul-Valéry",
+   "summary": "Les commerces situés dans le quartier des universités, au nord de Montpellier, subissent de plein fouet la désaffection des campus. Après deux mois de blocages à répétition, ils déplorent une baisse de moitié de leur...",
+   "link": "https://www.midilibre.fr/2026/12/09/je-nai-quune-envie-cest-de-men-aller-le-ras-le-bol-des-commercants-montpellierains-face-aux-blocus-a-repetition-de-luniversite-paul-valery-13692273.php",
+   "published": "2026-12-09T11:26",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "969a8d403408775d",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il récupère sa maison après un squat et veut faire des travaux : la mairie s’y oppose et veut transformer son bien en commerce",
+   "summary": "À Barcelone, la mairie refuse à un propriétaire allemand l’autorisation de réparer sa maison après une occupation illégale, à Vila de Gràcia. Elle exige un usage commercial au premier étage ; le tribunal administratif...",
+   "link": "https://www.midilibre.fr/2026/12/09/il-recupere-sa-maison-apres-un-squat-et-veut-faire-des-travaux-la-mairie-sy-oppose-et-veut-transformer-son-bien-en-commerce-13692675.php",
+   "published": "2026-12-09T07:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "5da943038a2e6f55",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il blocco record in autostrada . Oltre 24 ore per liberarla",
+   "summary": "E’ stato un blocco da record . Dopo oltre ventiquattro ore di lavoro finalmente, ieri mattina intorno alle 6,15, è stato riaperto in entrambe le direzioni, il tratto dell’autostrada A1 Milano-Napoli compreso tra i caselli di Incisa e Valdarno. E’ stato un impegno davvero importante, quello che ha c…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-blocco-record-in-autostrada-c2438966",
+   "published": "2026-12-09T06:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "fa3c112893ba2a4b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’albero di Natale ora illumina il centro . In migliaia stipati in piazza del Duomo. Ma durante la festa c’è chi fischia",
+   "summary": "Durante la tradizionale cerimonia di accensione del grande abete in piazza Duomo, ieri in occasione della Festa dell’Immacolata, dalla piazza gremita si sono levati alcuni fischi e contestazioni. La protesta del pubblico è scattata inizialmente per un gioco di luci che ha ritardato l’illuminazione…",
+   "link": "https://www.lanazione.it/firenze/cronaca/lalbero-di-natale-ora-illumina-bed35661",
+   "published": "2026-12-09T05:23",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "9727144cb4910d1f",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Sciopero nei bagni pubblici: \"Pagati sette euro l’ora\"",
+   "summary": "FIRENZE Ieri, giorno festivo, è scattata la mobilitazione dei lavoratori dei bagni pubblici del Comune di Firenze, scesi in sciopero con il sindacato Sudd Cobas . Dopo il presidio al bagno di via Filippina, in zona Santa Croce, il corteo si è diretto fin sotto Palazzo Vecchio per chiedere tutele re…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sciopero-nei-bagni-pubblici-pagati-4f81cc3e",
+   "published": "2026-12-09T05:21",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "57aed29e90012dac",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La riqualificazione dell’ex Socet. Concluso l’intervento al Vingone: \"Punto di riferimento per il quartiere\"",
+   "summary": "Si sono finalmente conclusi i lavori di riqualificazione dell’immobile polifunzionale dell’ex Socet di Vingone, in piazza Alcide De Gasperi. L’intervento, interamente finanziato dal Comune con un importo di 250.000 euro, ha ripristinato la funzionalità della struttura e ne ha migliorato anche l’eff…",
+   "link": "https://www.lanazione.it/firenze/cronaca/la-riqualificazione-dellex-socet-concluso-bb18ee72",
+   "published": "2026-12-09T05:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "32210144ec89c51d",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lavoro e maternità, l’allarme dell’Usl: \"Giovani donne vengono scartate ai colloqui\"",
+   "summary": "Un muro invisibile, ma ancora troppo solido continua a sbarrare la strada dell’occupazione alle giovani donne sul Titano. A lanciare l’allarme è l’Unione sammarinese lavoratori, che raccoglie le testimonianze di tante ragazze, spesso laureate, alle prese con una ricerca d’impiego che si trasforma i…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/lavoro-e-maternita-lallarme-dellusl-3aecec19",
+   "published": "2026-12-09T04:18",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
+  },
+  {
+   "id": "86c5285660016dae",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "\"Mes collègues ne dorment plus\" : toute la police municipale de Mende en arrêt de travail",
+   "summary": "Dénonçant des pressions et des moqueries de la part de deux élus de la majorité, les agents envisagent de déposer une plainte collective. Le maire, Patrice Saint-Léger, appelle à la réflexion.",
+   "link": "https://www.midilibre.fr/2026/12/08/mes-collegues-ne-dorment-plus-toute-la-police-municipale-de-mende-en-arret-de-travail-13692993.php",
+   "published": "2026-12-08T20:52",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "a56fdca2ef826d67",
@@ -2183,7 +2417,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "f340419eb377d1af",
@@ -2219,7 +2453,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "3792582d54f90947",
@@ -2237,7 +2471,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "9d98445341964c45",
@@ -2255,7 +2489,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "8c4dfaeee17a07c8",
@@ -2291,7 +2525,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "8f5a8713291f7619",
@@ -2309,7 +2543,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "e6e619bd163e4f9f",
@@ -2327,7 +2561,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "abc32d85ddb1e16d",
@@ -2363,7 +2597,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "edc1af52a863061b",
@@ -2435,7 +2669,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "08305120a3bb85ca",
@@ -2561,7 +2795,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "90331440c67cd952",
@@ -2579,7 +2813,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "538734a8e0f61ceb",
@@ -2669,7 +2903,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "f12d28310ac0f999",
@@ -4847,7 +5081,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-09T01:42"
+   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "36add25a82687d90",
@@ -10056,96 +10290,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "6d4187299dc7c8f0",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation du 17 novembre : plus de 500.000 manifestants selon la CGT, 146.000 selon le gouvernement",
-   "summary": "À l'appel des organisations syndicales, une nouvelle journée de grève et de manifestations a eu lieu ce mardi pour demander des revalorisations salariales pour les agents publics, malgré les annonces du gouvernement vendredi en faveur des bas salaires.",
-   "link": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-17-novembre-suivez-la-nouvelle-journee-de-greve-et-de-manifestations-3379678?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T22:38",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "8289fd50c1ea3bb0",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 17 novembre : de Paris à Lyon, un mouvement qui regarde vers la présidentielle, « on envoie un message au prochain locataire de l’Elysée »",
-   "summary": "Mardi, les cortèges ont rassemblé 146 000 personnes dans différentes villes de France, selon le ministère de l’intérieur, plus de 500 000 selon la CGT. Alors que la mobilisation semble s’essouffler, les regards se tournent peu à peu vers le scrutin présidentiel d’avril 2027.",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/17/manifestations-du-17-novembre-de-paris-a-lyon-un-mouvement-qui-regarde-vers-la-presidentielle-on-envoie-un-message-au-prochain-locataire-de-l-elysee_6813043_823448.html",
-   "published": "2026-11-17T21:29",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "5b5d73164b73abd5",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "REPLAY Manifestations du 17 novembre : près de 4 000 personnes à Montpellier, une mobilisation en baisse… retour sur cette journée de grève",
-   "summary": "Une nouvelle journée de mobilisation se tient, ce mardi 17 novembre, à l’appel des syndicats de la fonction publique, qui réclament toujours des hausses de salaires. De Montpellier à Nîmes, plusieurs mobilisations...",
-   "link": "https://www.midilibre.fr/2026/11/17/en-direct-manifestations-du-17-novembre-premiers-corteges-des-10-h-30-en-region-parcours-interdit-dans-le-centre-de-montpellier-les-dernieres-infos-13655895.php",
-   "published": "2026-11-17T21:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "9a75268c3d0848c3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"C'est grâce à ce jour que ça continue aujourd'hui\" : un mois après le 17 octobre, le cortège parisien se souvient d'une journée de mobilisation imparfaite mai…",
-   "summary": "Les Français étaient de nouveau appelés à manifester mardi, notamment à l'appel de l'intersyndicale de la fonction publique. L'occasion de s'interroger, alors que les cortèges ne font plus le plein depuis le 7 novembre, sur l'héritage du 17 octobre.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/reportage-c-est-grace-a-ce-jour-que-ca-continue-aujourd-hui-un-mois-apres-le-17-octobre-le-cortege-parisien-se-souvient-d-une-journee-de-mobilisation-imparfaite-mais-determinante_8286404.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T20:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "521fbbb5dc60c838",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un mannequin en papier mâché du ministre de l'Intérieur confisqué avant la manifestation du 17 novembre",
-   "summary": "Un nouveau mannequin des étudiants en arts, à l'effigie du ministre de l'Intérieur, a été confisqué par des policiers avant la manifestation de ce mardi 17 novembre à Strasbourg, où plusieurs milliers de personnes se sont réunies pour défendre les salaires, notamment dans la fonction publique.",
-   "link": "https://www.ici.fr/grand-est/alsace-cea/strasbourg/un-mannequin-en-papier-mache-du-ministre-de-l-interieur-confisque-avant-la-manifestation-du-17-novembre-2233261?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T19:58",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
    "id": "63a42bfe8a57fc11",
    "zone": "montpellier",
    "affects": [],
@@ -10162,24 +10306,6 @@
    "soon": false,
    "first_seen": "2026-11-17T17:43",
    "last_seen": "2026-11-18T15:34"
-  },
-  {
-   "id": "4e80c85c93e72bdf",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Continuano le proteste in Francia, a Parigi sfilano migliaia di persone per i salari: “I soldi dell’evasione fiscale agli ospedali”",
-   "summary": "Sono 146.000, di cui 28mila a Parigi , le persone che hanno manifestato oggi in Francia nel quadro della giornata di mobilitazione per i salari nel pubblico impiego , secondo i dati del ministero dell’Interno. Il sindacato CGT annuncia invece mezzo milione di manifestanti in tutto il Paese, di cui…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/17/francia-proteste-parigi-salari-video/8575250/",
-   "published": "2026-11-17T17:56",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T23:58",
-   "last_seen": "2026-11-18T06:06"
   },
   {
    "id": "1f4083445259f3a5",
@@ -10200,42 +10326,6 @@
    "last_seen": "2026-11-19T12:21"
   },
   {
-   "id": "632aa5630d32ce1c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Paris : l'interdiction de rassemblements autour de certains lycées et universités est suspendue par la justice",
-   "summary": "La justice administrative a suspendu ce mardi l'arrêté de la préfecture de police de Paris qui interdisait les rassemblements non déclarés aux abords de plusieurs lycées et universités de la capitale.",
-   "link": "https://www.ici.fr/infos/education/paris-l-interdiction-de-rassemblements-autour-de-certains-lycees-et-universites-suspendue-par-la-justice-6683422?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T17:35",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "5e3a310056a2e0b2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation étudiante : après plus d'un mois de blocages, l'angoisse et les incertitudes à l'approches des examens",
-   "summary": "Si le mouvement social est soutenu par nombre d'étudiants, il commence à peser sur leur moral, entre sentiment d'isolement et angoisse pour la poursuite des études. Un mal-être mis au jour par la tentative de suicide lundi d'une étudiante sur le campus de Mont-Saint-Aignan, près de Rouen.",
-   "link": "https://www.ici.fr/normandie/seine-maritime-76/mont-saint-aignan/mobilisation-etudiante-apres-plus-d-un-mois-de-blocages-l-angoisse-et-les-incertitudes-a-l-approches-des-examens-9434551?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-17T17:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
    "id": "eb7dce65040a31e9",
    "zone": "montpellier",
    "affects": [],
@@ -10252,24 +10342,6 @@
    "soon": false,
    "first_seen": "2026-11-17T17:43",
    "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "15b2b6f430d764c6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Age de départ, part de capitalisation, possible référendum… Que propose le Rassemblement national pour réformer les retraites ?",
-   "summary": "Si elle est élue présidente, Marine Le Pen promet d'abolir au \"1er janvier 2028\" la réforme actuelle des retraites, suspendue en 2025 mais qui prévoit de reculer l'âge de départ à 64 ans.",
-   "link": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-17T14:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-18T06:06"
   },
   {
    "id": "afd804bd022ce4dd",
@@ -10308,24 +10380,6 @@
    "last_seen": "2026-11-20T09:42"
   },
   {
-   "id": "69bb5d6c914c73c1",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du mardi 17 novembre à Montpellier : la préfète interdit un périmètre autour de l’Écusson",
-   "summary": "Un itinéraire évitant l’Écusson a été arrêté d’un commun accord, informe la préfecture de l’Hérault ce lundi 16 novembre. Le dispositif de sécurité a été renforcé et plusieurs mesures de police administrative ont été...",
-   "link": "https://www.midilibre.fr/2026/11/16/manifestation-du-mardi-17-novembre-a-montpellier-la-prefete-interdit-un-perimetre-autour-de-lecusson-13655697.php",
-   "published": "2026-11-17T08:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
    "id": "5f6d3ed8bfb04e96",
    "zone": "montpellier",
    "affects": [],
@@ -10360,42 +10414,6 @@
    "soon": false,
    "first_seen": "2026-11-17T08:20",
    "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "c1a9aca71835c7bf",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "\"Avec 30 ans d’ancienneté, je ne dépasse pas les 2 100 et 2 200 € par mois\" : à Béziers, pour un meilleur salaire, les salariés de la clinique La Pergola seron…",
-   "summary": "À Béziers, les salariés de la clinique psychiatrique privée La Pergola se mobilisent ce mercredi 17 novembre pour réclamer une revalorisation de leurs rémunérations. À l’appel de la CGT, ils prévoient une heure de...",
-   "link": "https://www.midilibre.fr/2026/11/17/avec-30-ans-danciennete-je-ne-depasse-pas-les-2-100-et-2-200-eur-par-mois-a-beziers-pour-un-meilleur-salaire-les-salaries-de-la-clinique-la-pergola-13655402.php",
-   "published": "2026-11-17T06:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
-   "id": "fa253d35813d5098",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 17 novembre : Montpellier, Béziers, Nîmes… À quoi s’attendre dans la région ce mardi ?",
-   "summary": "Nouvelle journée de mobilisation, ce mardi 17 novembre. À Montpellier, la préfète a interdit les rassemblements au centre-ville, redirigeant le parcours. D’autres manifestations sont prévues dans l’Hérault et le Gard,...",
-   "link": "https://www.midilibre.fr/2026/11/17/manifestations-du-17-novembre-montpellier-beziers-nimes-a-quoi-sattendre-dans-la-region-ce-mardi-13655339.php",
-   "published": "2026-11-17T06:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-18T06:06"
   },
   {
    "id": "57ac28f2f69c119b",
@@ -10506,24 +10524,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "850dbdc8749afa4b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Près de 400 légionnaires du 1er Reg attendus dans le centre-ville de Bagnols-sur-Cèze pour honorer la Sainte-Barbe",
-   "summary": "Le 1er régiment étranger de génie va honorer la Sainte-Barbe vendredi 20 novembre au centre-ville de Bagnols-sur-Cèze. Outre la cérémonie présidée par le général Passerat de la Chapelle, un défilé est prévu dans les...",
-   "link": "https://www.midilibre.fr/2026/11/16/pres-de-400-legionnaires-du-1er-reg-attendus-dans-le-centre-ville-de-bagnols-sur-ceze-pour-honorer-la-sainte-barbe-13655639.php",
-   "published": "2026-11-16T19:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T00:30",
-   "last_seen": "2026-11-18T06:06"
-  },
-  {
    "id": "bc227d9c15ba630f",
    "zone": "milano",
    "affects": [],
@@ -10594,24 +10594,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "282d7c5ac11b26f1",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La Cgil: \"Supportiamo le imprese che investono. Le crisi vanno prevenute\"",
-   "summary": "\"Per Rimini è importante che le crisi non vadano affrontate solo quando esplodono\". Francesca Lilla Parco, segretaria della Cgil provinciale, guarda a monte. \"Le crisi bisogna prevenirle. Allo stesso tempo vanno sostenute le imprese che investono. Va tutelata l’occupazione, vanno accompagnate le tr…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/la-cgil-supportiamo-le-imprese-37f1f886",
-   "published": "2026-11-15T06:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-15T08:02",
-   "last_seen": "2026-11-18T06:06"
   },
   {
    "id": "fbf9994af6230d60",

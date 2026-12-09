@@ -5,16 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 862,
-  "error": ""
- },
- {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 898,
+  "ms": 537,
   "error": ""
  },
  {
@@ -23,34 +14,34 @@
   "ok": true,
   "items": 40,
   "kept": 1,
-  "ms": 235,
+  "ms": 273,
   "error": ""
  },
  {
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 63,
-  "kept": 4,
-  "ms": 1310,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 37,
-  "kept": 0,
-  "ms": 1323,
+  "items": 48,
+  "kept": 5,
+  "ms": 1020,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 32,
+  "items": 26,
   "kept": 0,
-  "ms": 1324,
+  "ms": 1255,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 41,
+  "kept": 0,
+  "ms": 1259,
   "error": ""
  },
  {
@@ -58,35 +49,8 @@
   "name": "ANSA 托斯卡纳",
   "ok": true,
   "items": 15,
-  "kept": 1,
-  "ms": 1326,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 6,
-  "ms": 1443,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
   "kept": 0,
-  "ms": 315,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 31,
-  "kept": 1,
-  "ms": 552,
+  "ms": 1259,
   "error": ""
  },
  {
@@ -95,7 +59,34 @@
   "ok": true,
   "items": 43,
   "kept": 0,
-  "ms": 621,
+  "ms": 38,
+  "error": ""
+ },
+ {
+  "id": "libertas",
+  "name": "Libertas.sm",
+  "ok": true,
+  "items": 100,
+  "kept": 1,
+  "ms": 1384,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 31,
+  "kept": 1,
+  "ms": 167,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 190,
   "error": ""
  },
  {
@@ -104,25 +95,7 @@
   "ok": true,
   "items": 25,
   "kept": 1,
-  "ms": 325,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 4,
-  "ms": 1208,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 95,
-  "kept": 6,
-  "ms": 670,
+  "ms": 204,
   "error": ""
  },
  {
@@ -131,7 +104,25 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 828,
+  "ms": 474,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 107,
+  "kept": 6,
+  "ms": 387,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 5,
+  "ms": 1013,
   "error": ""
  },
  {
@@ -139,8 +130,17 @@
   "name": "CGT 全国工会",
   "ok": true,
   "items": 10,
-  "kept": 0,
-  "ms": 1510,
+  "kept": 1,
+  "ms": 1083,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 9,
+  "ms": 2416,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 85371,
+  "ms": 83111,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
