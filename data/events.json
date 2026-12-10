@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-09T13:41",
+ "updated": "2026-12-10T04:36",
  "events": [
+  {
+   "id": "e6e4aab4e8b80e2f",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation de la jeunesse : \"violence\", \"destruction\"… Plus de 1 000 élèves définitivement exclus de leur établissement depuis le début du mouvement",
+   "summary": "Depuis le début de la mobilisation lycéenne, plus de 1 000 élèves ont été exclus définitivement pour actes de violence, a annoncé mercredi le ministre de l’Éducation nationale, Édouard Geffray. En parallèle, plus de 1...",
+   "link": "https://www.midilibre.fr/2026/12/09/mobilisation-de-la-jeunesse-violence-destruction-plus-de-1-000-eleves-definitivement-exclus-de-leur-etablissement-depuis-le-debut-du-mouvement-13694852.php",
+   "published": "2026-12-09T20:37",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
   {
    "id": "d3c8f5b8a26337b6",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "eeb665c85ed380e8",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "7190dba678848d84",
@@ -89,7 +107,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "525c08aa13a235ad",
@@ -2042,24 +2060,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "5b2e6577e2ecf2aa",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Quelque 3 000 élèves sont passés en conseil de discipline entre septembre et début novembre du fait de violences lors de la mobilisation lycéenne",
-   "summary": "A Paris, une \"quinzaine d'élèves\" ont été exclus définitivement de leur établissement, a annoncé le ministre Edouard Geffray.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/quelque-3-000-eleves-sont-passes-en-conseil-de-discipline-entre-septembre-et-debut-novembre-du-fait-de-violences-lors-de-la-mobilisation-lyceenne_8288273.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-18T14:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-18T15:34"
-  },
-  {
    "id": "6fb8484933f1c122",
    "zone": "it_national",
    "affects": [],
@@ -2114,40 +2114,184 @@
    "last_seen": "2026-11-19T12:21"
   },
   {
-   "id": "ccd94c84cff81569",
-   "zone": "sanmarino",
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
    "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero Generale CGIL del 20 novembre, piena solidarietà della CSdL",
-   "summary": "",
-   "link": "https://www.sanmarinortv.sm/news/comunicati-c9/sciopero-generale-cgil-del-20-novembre-piena-solidarieta-della-csdl-a298661",
-   "published": "2026-11-18T01:21",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-10T04:35",
    "dates": "",
-   "national": false,
+   "national": true,
    "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-18T15:34"
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "687f132db27c629e",
+   "id": "67523ef56f3d4c99",
    "zone": "firenze",
    "affects": [],
    "source_id": "nazione_fi",
    "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Venerdì sciopero generale. Cgil: \"Salari, pace e diritti. Basta soldi per il riarmo\"",
-   "summary": "Conto alla rovescia a Firenze, e in tutta la Toscana, per lo sciopero generale proclamato dalla Cgil per venerdì. Quella che si preannuncia è una mobilitazione ampia e trasversale, capace di unire il mondo del lavoro, gli studenti, le associazioni della società civile e l’intero arco delle forze po…",
-   "link": "https://www.lanazione.it/firenze/cronaca/venerdi-sciopero-generale-cgil-salari-8ec29fe5",
-   "published": "2026-11-17T05:52",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Intesa Sanpaolo, piano per i territori: \"A Siena tre direzioni regionali. Qui il presidio per il Centro Italia\"",
+   "summary": "FIRENZE Siena e Firenze acquistano peso nella geografia del primo gruppo bancario italiano. Mentre rilancia l’offerta pubblica di acquisto e scambio su Monte dei Paschi di Siena, Intesa Sanpaolo ridisegna la propria organizzazione commerciale, rafforzando il presidio in Toscana. Dall’inizio del 202…",
+   "link": "https://www.lanazione.it/firenze/cronaca/intesa-sanpaolo-piano-per-32ceaf10",
+   "published": "2026-12-10T04:27",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-19T03:51"
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "3e6e10ada7e9007a",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Addio a sei attività in zona piazza Dalmazia. L’idea per aiutare il commercio, una busta speciale ‘griffata’ Rifredi",
+   "summary": "Firenze, 10 dicembre 2026 – Sei attività hanno chiuso nell’ultimo anno nella sola zona di piazza Dalmazia . C’è chi è andato in pensione, chi non è più riuscito a sostenere i costi di gestione e chi ha deciso di trasferirsi altrove, alla ricerca di un affitto più sostenibile. E poi ci sono quelli c…",
+   "link": "https://www.lanazione.it/firenze/cronaca/addio-a-sei-attivita-in-zona-piazza-dalmazia-lidea-per-aiutare-il-commercio-una-busta-speciale-griffata-rifredi-gxf1sq30",
+   "published": "2026-12-10T02:50",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "ba482206ed96183a",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Dalla Calabria fino ai viali, un maxi tir porterà il tram a batteria. Sarà esposto in piazza prima di entrare in attività",
+   "summary": "Firenze, 10 dicembre 2026 – Un trasporto eccezionale dalla Calabria a Firenze , quattro vagoni e una motrice da portare nel cuore della città, con tanto di chiusura temporanea dei lungarni e dei viali per consentire al mezzo pesante di raggiungere la destinazione. Palazzo Vecchio prepara l’arrivo d…",
+   "link": "https://www.lanazione.it/firenze/cronaca/nuovo-tram-batteria-n5yje0jf",
+   "published": "2026-12-10T02:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "e6254208dc7dd3a3",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Colère après les arrêts maladie des policiers municipaux, 14 ans requis contre la tante accusée d’abus sur ses nièces, le tribunal pour enfants validé : l’esse…",
+   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité régionale sur midilibre.fr.",
+   "link": "https://www.midilibre.fr/2026/12/09/colere-apres-les-arrets-maladie-des-policiers-municipaux-14-ans-requis-contre-la-tante-accusee-dabus-sur-ses-nieces-le-tribunal-pour-enfants-valide-13694741.php",
+   "published": "2026-12-09T23:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "547f5a294aa78e84",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Vainqueur à Stuttgart, Lille enchaîne un deuxième succès en Ligue des champions et entretient l'espoir d'une qualification en barrages",
+   "summary": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
+   "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-09T22:53",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "4328f7d3115e8cd0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Budget de la Sécurité sociale 2027 : après plus de 24 heures de suspense, le RN écarte la censure et sauve le gouvernement Lecornu",
+   "summary": "Le Rassemblement national a décidé, mercredi 9 décembre, de ne pas déposer de motion de censure contre le gouvernement de Sébastien Lecornu et de ne pas soutenir celles de la gauche. Cette décision, influencée par le...",
+   "link": "https://www.midilibre.fr/2026/12/09/budget-de-la-securite-sociale-2027-apres-plus-de-24-heures-de-suspense-le-rn-ecarte-la-censure-et-sauve-le-gouvernement-lecornu-13694785.php",
+   "published": "2026-12-09T19:38",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "aac946070216ef3c",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il Natale a quattro zampe: Golden Retriever (e non solo) in corteo per le vie del centro",
+   "summary": "Firenze, 9 dicembre 2026 – Bandane rosse, cappellini natalizi e tanti amici a quattro zampe. Domenica 13 dicembre le strade del centro storico di Firenze si preparano ad accogliere la tradizionale passeggiata di Natale dei Golden Retriever, un appuntamento che unisce la passione per gli animali all…",
+   "link": "https://www.lanazione.it/firenze/il-natale-a-quattro-zampe-golden-retriever-e-non-solo-in-corteo-per-le-vie-del-centro-677969e1",
+   "published": "2026-12-09T19:21",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "b6fe2542b5cc0b05",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Une \"prise de position politique\" ? Décathlon accusé d’avoir retiré cagoules et lunettes de ses rayons avant les manifestations",
+   "summary": "Plusieurs magasins Décathlon auraient retiré de la vente cagoules, lunettes de piscine et masques de ski avant les manifestations du 24 octobre 2026, selon Mediapart. Plusieurs préfectures confirment l’absence...",
+   "link": "https://www.midilibre.fr/2026/12/09/une-prise-de-position-politique-decathlon-accuse-davoir-retire-cagoules-et-lunettes-de-ses-rayons-avant-les-manifestations-13694532.php",
+   "published": "2026-12-09T18:07",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "47439c65de0bff53",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fuggi fuggi in piazza Santa Maria Novella. Tenta il furto poi scappa, i cittadini provano a bloccare il ladro: “Ho sentito le urla e mi sono precipitato”",
+   "summary": "Firenze, 9 dicembre 2026 – “Fermatelo, fermatelo” . Sono circa le 10.30 di mercoledì mattina quando , in piazza Santa Maria Novella , una donna grida aiuto e un giovane corre tra i passanti. Un uomo di 70 anni lo vede arrivare e prova a sbarrargli il passo. “Io ho provato a fermarlo ma non ci sono…",
+   "link": "https://www.lanazione.it/firenze/fuggi-fuggi-in-piazza-santa-maria-novella-tenta-il-furto-poi-scappa-i-cittadini-provano-a-bloccare-il-ladro-ho-sentito-le-urla-e-mi-sono-precipitato-e3a01f4a",
+   "published": "2026-12-09T17:42",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "094e3be24ff51af9",
@@ -2160,30 +2304,48 @@
    "title": "Philippe Joutard, l’emblématique historien des camisards et du protestantisme cévenol, s’est éteint",
    "summary": "L’ancien président du Club cévenol pendant plus de vingt-cinq ans avait 91 ans. Il a marqué toute une génération de lecteurs et de chercheurs. Il a défendu l’idée que les Cévennes étaient un patrimoine culturel tout...",
    "link": "https://www.midilibre.fr/2026/12/09/philippe-joutard-lemblematique-historien-des-camisards-et-du-protestantisme-cevenol-sest-eteint-13693865.php",
-   "published": "2026-12-09T14:07",
+   "published": "2026-12-09T17:23",
    "dates": "",
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
+   "id": "b01cd7b8b2ebe005",
+   "zone": "sanmarino",
    "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
+   "source_id": "libertas",
+   "source": "Libertas.sm",
+   "kind": "protest",
    "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-09T13:40",
+   "title": "APAS denuncia una battuta di caccia vicino al canile: “A rischio animali e sicurezza delle persone”",
+   "summary": "SAN MARINO – Protesta dell’APAS per una girata di caccia al cinghiale in corso nell’area sovrastante il Rifugio dell’associazione. Secondo L'articolo APAS denuncia una battuta di caccia vicino al canile: “A rischio animali e sicurezza delle persone” proviene da libertas .",
+   "link": "https://www.libertas.sm/apas-denuncia-una-battuta-di-caccia-vicino-al-canile-a-rischio-animali-e-sicurezza-delle-persone/",
+   "published": "2026-12-09T15:29",
    "dates": "",
-   "national": true,
+   "national": false,
    "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
+  },
+  {
+   "id": "07fb5dd47b54bdaf",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : un Président élu pour un mandat unique de 7 ans ? Marine Le Pen envisage un référendum pour laisser les Français trancher si elle est élue",
+   "summary": "Marine Le Pen défend le retour au septennat dans un entretien au \"Grand Continent\". La candidate du Rassemblement national envisage un référendum sur le nombre de mandats présidentiels, alors que son parti n’a pas...",
+   "link": "https://www.midilibre.fr/2026/12/09/presidentielle-2027-un-president-elu-pour-un-mandat-unique-de-7-ans-marine-le-pen-envisage-un-referendum-pour-laisser-les-francais-trancher-si-elle-13694165.php",
+   "published": "2026-12-09T15:27",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "68a969ebcb950ef2",
@@ -2219,7 +2381,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "e7eb1cae2308e4e3",
@@ -2255,7 +2417,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "969a8d403408775d",
@@ -2273,7 +2435,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "5da943038a2e6f55",
@@ -2291,7 +2453,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "fa3c112893ba2a4b",
@@ -2309,7 +2471,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "9727144cb4910d1f",
@@ -2327,7 +2489,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "57aed29e90012dac",
@@ -2345,7 +2507,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "32210144ec89c51d",
@@ -2363,7 +2525,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "86c5285660016dae",
@@ -2381,7 +2543,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "a56fdca2ef826d67",
@@ -2417,7 +2579,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "f340419eb377d1af",
@@ -2453,7 +2615,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "3792582d54f90947",
@@ -2471,7 +2633,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "9d98445341964c45",
@@ -2489,7 +2651,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "8c4dfaeee17a07c8",
@@ -2525,7 +2687,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "8f5a8713291f7619",
@@ -2543,7 +2705,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "e6e619bd163e4f9f",
@@ -2561,7 +2723,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "abc32d85ddb1e16d",
@@ -2597,7 +2759,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "edc1af52a863061b",
@@ -2669,7 +2831,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "08305120a3bb85ca",
@@ -2795,7 +2957,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "90331440c67cd952",
@@ -2813,7 +2975,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "538734a8e0f61ceb",
@@ -5081,7 +5243,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-09T13:40"
+   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "36add25a82687d90",
@@ -10016,24 +10178,6 @@
    "last_seen": "2026-11-22T00:32"
   },
   {
-   "id": "8c2e8065254f4157",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Le 17 novembre : partout la grève, dans le public et dans le privé, pour transformer l’essai et gagner de vraies avancées !",
-   "summary": "La mobilisation, ça fonctionne ! Grâce à la mobilisation , plus personne ne remet en cause que les salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation , avec 1,6 million de manifestant·es le 5 novembre, alors que le gouvernement ne souhaitait rien lâcher…",
-   "link": "https://www.cgt.fr/17-novembre",
-   "published": "2026-11-19T03:51",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-10T19:06",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
    "id": "5b90245f3b7d8336",
    "zone": "montpellier",
    "affects": [],
@@ -10052,42 +10196,6 @@
    "last_seen": "2026-11-19T12:21"
   },
   {
-   "id": "daa806d35592bd02",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les maires de petites villes placent la sécurité en tête de leurs préoccupations, selon une étude",
-   "summary": "Quelque 600 élus de communes de 2 500 à 25 000 habitants ont répondu à une enquête réalisée pour l'Association des petites villes de France.",
-   "link": "https://www.franceinfo.fr/societe/armee-securite-defense/la-securite-en-tete-des-preoccupations-des-maires-de-petites-villes_8288330.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-18T16:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-18T15:34"
-  },
-  {
-   "id": "186fd2d245fd3811",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Aux Philippines, Donald Trump et son projet de « Pax Silica » accueillis par des manifestations de rejet",
-   "summary": "Alors que le président américain a participé au sommet de l’Association des nations de l’Asie du Sud-Est, plusieurs mobilisations anti-impérialistes se sont tenues ces derniers jours dans l’archipel, notamment à Manille, contre l’initiative américaine visant à sécuriser les chaînes d’approvisionnem…",
-   "link": "https://www.lemonde.fr/international/article/2026/11/18/aux-philippines-donald-trump-et-sa-pax-silica-accueillis-par-des-manifestations-de-rejet_6813148_3210.html",
-   "published": "2026-11-18T15:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-18T15:34"
-  },
-  {
    "id": "0a33d282bac522fd",
    "zone": "it_national",
    "affects": [],
@@ -10104,24 +10212,6 @@
    "soon": false,
    "first_seen": "2026-11-18T15:34",
    "last_seen": "2026-11-21T05:47"
-  },
-  {
-   "id": "cf09a105292b5f2b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Si des failles sont constituées, on l'énoncera clairement\" : 106 saisines reçues par le Défenseur des droits depuis les mobilisations sociales en septembre",
-   "summary": "François-Noël Buffet affirme qu'un avis \"sans faiblesse\" sera rendu sur chacune de ces saisines. Le Défenseur des droits veut aussi \"faire évoluer les choses\" sur le maintien de l'ordre.",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/si-des-failles-sont-constituees-on-l-enoncera-clairement-106-saisines-recues-par-le-defenseur-des-droits-depuis-les-mobilisations-sociales-en-septembre_8288195.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-18T13:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-18T15:34"
   },
   {
    "id": "dac05a98696efe30",
@@ -10234,24 +10324,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "b88b9bb6689a988f",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lavoro a San Marino: i dipendenti privati superano quota 19.000",
-   "summary": "Lieve calo per l'occupazione interna. I frontalieri crescono di 300 unita passando da 8.680 a 8.938",
-   "link": "https://www.sanmarinortv.sm/news/attualita-c4/lavoro-a-san-marino-i-dipendenti-privati-superano-quota-19-000-a298675",
-   "published": "2026-11-18T04:51",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T22:42",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
    "id": "da3a5a4022b8087f",
    "zone": "sanmarino",
    "affects": [],
@@ -10290,24 +10362,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "63a42bfe8a57fc11",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : quelle réforme des retraites si Marine Le Pen est élue ? La candidate RN dévoile son projet",
-   "summary": "Marine Le Pen, candidate Rassemblement national à la prochaine élection présidentiel, entend réformer le système des retraites à son arrivée au pouvoir. Ambitions, modalités, échéance : voici ce qu’a annoncé la...",
-   "link": "https://www.midilibre.fr/2026/11/17/presidentielle-2027-quelle-reforme-des-retraites-si-marine-le-pen-est-elue-la-candidate-rn-devoile-son-projet-13656870.php",
-   "published": "2026-11-17T18:44",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-18T15:34"
-  },
-  {
    "id": "1f4083445259f3a5",
    "zone": "milano",
    "affects": [],
@@ -10342,24 +10396,6 @@
    "soon": false,
    "first_seen": "2026-11-17T17:43",
    "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "afd804bd022ce4dd",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Déblocage de l’épargne salariale : ce que pourrait changer la loi adoptée ce lundi par l’Assemblée nationale",
-   "summary": "L’Assemblée nationale a adopté lundi 16 novembre, par 95 voix contre 34, une proposition de loi facilitant le déblocage de l’épargne salariale, jusqu’à 10 000 euros à titre temporaire. Soutenu par le gouvernement, le...",
-   "link": "https://www.midilibre.fr/2026/11/17/deblocage-de-lepargne-salariale-ce-que-pourrait-changer-la-loi-adoptee-ce-lundi-par-lassemblee-nationale-13656980.php",
-   "published": "2026-11-17T13:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-18T15:34"
   },
   {
    "id": "1649e0e6b2a97506",
@@ -10416,78 +10452,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "57ac28f2f69c119b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Antifascismo. Taglio dei fondi alle associazioni: \"Così si bloccano i nostri progetti\"",
-   "summary": "FIRENZE C’è grande preoccupazione tra le associazioni combattentistiche – tra cui l’associazione ex deportati politici dei campi nazisti (Aned) – a proposito dell’ultimo decreto del ministero dell’Interno sul riparto dei fondi. L’allarme è legato al fatto che per il 2026 la decisione è di tagliare…",
-   "link": "https://www.lanazione.it/firenze/cronaca/antifascismo-taglio-dei-fondi-alle-7a910a59",
-   "published": "2026-11-17T05:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "5221f60b75c118ad",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Eli Lilly, i sindacati chiedono un confronto: \"Vogliamo chiarimenti sugli scenari futuri\"",
-   "summary": "SESTO Per governare il futuro servono regole condivise al tavolo sindacale e istituzionale. Parole e concetto di Filctem Cgil di Firenze che chiede a Eli Lilly un confronto sui prossimi scenari industriali e occupazionali dell’azienda. \"Gli investimenti di Eli Lilly sul territorio, a partire dalla…",
-   "link": "https://www.lanazione.it/firenze/cronaca/eli-lilly-i-sindacati-chiedono-bb4bceab",
-   "published": "2026-11-17T05:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "992d882d196e7446",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Rischio licenziamenti. I lavoratori della Sirti incrociano le braccia",
-   "summary": "di, CALENZANO Una doccia fredda, anzi un macigno che si abbatte anche sui lavoratori della sede di Calenzano. Lo scorso 6 novembre la Direzione di Sirti ha infatti annunciato al Coordinamento sindacale nazionale di voler attivare una procedura di licenziamento collettivo per circa 430 dipendenti e…",
-   "link": "https://www.lanazione.it/firenze/cronaca/rischio-licenziamenti-i-lavoratori-della-a2d82c1a",
-   "published": "2026-11-17T05:07",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
-   "id": "69e033a731699834",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La battaglia per il volontariato: \"Regione, serve un fondo speciale\"",
-   "summary": "Parte da Marradi un appello per trovare una soluzione al problema – sollevato di recente dal nostro giornale – delle crescenti difficoltà economiche di molte associazioni. L’iniziativa è di Rudi Frassineti, capogruppo di Anima Marradi che ha presentato in consiglio comunale un documento per chieder…",
-   "link": "https://www.lanazione.it/firenze/cronaca/la-battaglia-per-il-volontariato-6d90b255",
-   "published": "2026-11-17T04:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
    "id": "e724799f59ea3965",
    "zone": "sanmarino",
    "affects": [],
@@ -10524,42 +10488,6 @@
    "last_seen": "2026-11-20T01:57"
   },
   {
-   "id": "bc227d9c15ba630f",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Comune Milano e Confcommercio insieme contro la desertificazione dei quartieri",
-   "summary": "Accordo in cinque punti per mantenere presidio sociale ed economia in città",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/16/comune-milano-e-confcommercio-insieme-contro-la-desertificazione-dei-quartieri_88dc301a-32dd-4a60-9c52-afcebdb298ab.html",
-   "published": "2026-11-16T18:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-18T15:34"
-  },
-  {
-   "id": "e90305d090dbbd84",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Huit manifestations à l'appel de l'intersyndicale dans l'Hérault ce mardi",
-   "summary": "Nouvelle journée de rassemblements et de mobilisation ce mardi 17 novembre en faveur du pouvoir d'achat. Huit manifestations sont annoncées dans l'Hérault",
-   "link": "https://www.ici.fr/occitanie/herault-34/huit-manifestations-a-l-appel-de-l-intersyndicale-dans-l-herault-ce-mardi-3020170?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-16T17:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-19T03:51"
-  },
-  {
    "id": "b130d9a6920361a5",
    "zone": "sanmarino",
    "affects": [],
@@ -10576,24 +10504,6 @@
    "soon": false,
    "first_seen": "2026-11-16T16:43",
    "last_seen": "2026-11-25T10:01"
-  },
-  {
-   "id": "6349d2f7c2045a2b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"J'étais plus pour une amélioration de Parcoursup que sa suppression\", dit le président de l'Université de Montpellier",
-   "summary": "La semaine va encore être agitée sur le front social avec demain les agents de la fonction publique. Depuis mi-septembre, les organisations étudiantes sont aussi très mobilisées avec encore un blocage ce matin à l'IUT. Son président, Philippe Augé, était l'invité d'ICI Hérault.",
-   "link": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-herault/philippe-auge-psdt-de-l-universite-de-montpelier-3098795?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-16T07:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-19T03:51"
   },
   {
    "id": "fbf9994af6230d60",
@@ -10648,24 +10558,6 @@
    "soon": false,
    "first_seen": "2026-11-10T19:06",
    "last_seen": "2026-11-19T12:21"
-  },
-  {
-   "id": "b747791020de1822",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les pépites de l'école maternelle",
-   "summary": "Les enfants ont des choses à nous dire. Écoutons les ! Quand les enfants racontent leurs vies, leurs préoccupations, leurs visions du monde. C'est la chronique À hauteur d'enfants de Ici Hérault.",
-   "link": "https://www.ici.fr/emissions/a-hauteur-d-enfant/les-pepites-de-l-ecole-maternelle-6040727?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-08T06:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-08T08:37",
-   "last_seen": "2026-11-19T03:51"
   }
  ]
 }
