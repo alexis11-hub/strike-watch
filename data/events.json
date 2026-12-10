@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-10T04:36",
+ "updated": "2026-12-10T20:14",
  "events": [
+  {
+   "id": "89fe23128e66fcd4",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Il postino non suona più. La rivolta del Mugello : \"Anche bollette in ritardo\"",
+   "summary": "C’era una volta il postino che suonava sempre due volte. Adesso in qualche comune del Mugello, spesso non suona più neanche una. Come a Palazzuolo sul Senio . Un disservizio che dura da tempo, con gli abitanti che se ne lamentano col sindaco. Che non ha il compito di distribuire lettere, pacchi e r…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-postino-non-suona-piu-9397e73c",
+   "published": "2026-12-10T04:47",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
   {
    "id": "e6e4aab4e8b80e2f",
    "zone": "montpellier",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "d3c8f5b8a26337b6",
@@ -2024,24 +2042,6 @@
    "last_seen": "2026-11-22T00:32"
   },
   {
-   "id": "3bfe2e6ddf571323",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Des membres du personnel de l'Education nationale sont-ils complices des violences commises en marge des mobilisations lycéennes, comme l'affirme le gouverneme…",
-   "summary": "Cette accusation a été portée par le Premier ministre, Sébastien Lecornu, ainsi que par les ministres de l'Intérieur, Laurent Nuñez, et de l'Education, Edouard Geffray. Or, les quelques cas signalés par les autorités judiciaires n'ont aucun lien avec la fourniture de mortiers d'artifice à des élève…",
-   "link": "https://www.franceinfo.fr/vrai-ou-fake/vrai-ou-faux-des-membres-du-personnel-de-l-education-nationale-sont-ils-complices-des-violences-commises-en-marge-des-mobilisations-lyceennes-comme-l-affirme-le-gouvernement_8286719.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-19T07:56",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T12:21",
-   "last_seen": "2026-11-19T12:21"
-  },
-  {
    "id": "09711e003eff8452",
    "zone": "firenze",
    "affects": [],
@@ -2078,42 +2078,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "a458a1de5e38656a",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Les manifestants étaient pourtant loin : les gaz lacrymogènes s’infiltrent dans sa maison, un père de famille pris au piège avec son bébé",
-   "summary": "Lors d’une manifestation à Caen, le 14 novembre, un père de famille s’est retrouvé piégé chez lui avec son bébé d’un an, alors que des gaz lacrymogènes se propageaient dans sa maison. Il dénonce un usage...",
-   "link": "https://www.midilibre.fr/2026/11/18/les-manifestants-etaient-pourtant-loin-les-gaz-lacrymogenes-sinfiltrent-dans-sa-maison-un-pere-de-famille-pris-au-piege-avec-son-bebe-13658431.php",
-   "published": "2026-11-18T11:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-19T12:21"
-  },
-  {
-   "id": "27c3d28c106182dd",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Vers la fin des gaz lacrymogènes en manifestation ? Saignements anormaux, crampes utérines… Face à des milliers de témoignages, LFI veut interdire ces armes",
-   "summary": "Face aux inquiétudes grandissantes sur les effets des gaz lacrymogènes sur la santé, notamment gynécologique, les députés de La France insoumise ont annoncé, mardi 17 novembre, vouloir déposer une proposition de loi...",
-   "link": "https://www.midilibre.fr/2026/11/18/vers-la-fin-des-gaz-lacrymogenes-en-manifestation-saignements-anormaux-crampes-uterines-face-a-des-milliers-de-temoignages-lfi-veut-interdire-ces-13658593.php",
-   "published": "2026-11-18T10:56",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-19T12:21"
-  },
-  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -2124,12 +2088,138 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-10T04:35",
+   "published": "2026-12-10T20:12",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "dbdb64e4f464d0fa",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En 1942, le jour de l’Assemblée du Désert à Mialet, des juifs cachés dans \"les autocars du salut\"",
+   "summary": "Série Le Refuge juif en Cévennes (1/4) – Des bus affrétés le 6 septembre 1942 étaient remplis pour partie de clandestins pourchassés. Le début officiel de la riposte protestante face à Vichy et aux nazis. Et...",
+   "link": "https://www.midilibre.fr/2026/12/10/en-1942-le-jour-de-lassemblee-du-desert-a-mialet-des-juifs-caches-dans-les-autocars-du-salut-13694718.php",
+   "published": "2026-12-10T18:34",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "4328f7d3115e8cd0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Budget de la Sécurité sociale 2027 : après plus de 24 heures de suspense, le RN écarte la censure et sauve le gouvernement Lecornu",
+   "summary": "Le Rassemblement national a décidé, mercredi 9 décembre, de ne pas déposer de motion de censure contre le gouvernement de Sébastien Lecornu et de ne pas soutenir celles de la gauche. Cette décision, influencée par le...",
+   "link": "https://www.midilibre.fr/2026/12/09/budget-de-la-securite-sociale-2027-apres-plus-de-24-heures-de-suspense-le-rn-ecarte-la-censure-et-sauve-le-gouvernement-lecornu-13694785.php",
+   "published": "2026-12-10T17:58",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T04:34",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "1e22b7943f4aaf53",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "I cassettai storici di Firenze sbarcano sul web. Dove trovare i 14 banchi del centro",
+   "summary": "Firenze, 10 dicembre 2026 – Una volta vendevano cartoline e guide turistiche con una cassetta di legno appesa al collo. Tra pochi giorni, per trovare i cassettai di Firenze , basterà cercarli sul telefono. Le quattordici postazioni storiche del centro avranno un sito, cassettaifiorentini.it , dove…",
+   "link": "https://www.lanazione.it/firenze/cronaca/i-cassettai-storici-di-firenze-sbarcano-sul-web-dove-trovare-i-14-banchi-del-centro-b5b886ad",
+   "published": "2026-12-10T15:51",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "79e4ece8ff3ccbdb",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fuggi fuggi, urla, caos . Tenta il furto e poi scappa. Ladro fermato dai passanti",
+   "summary": "\"Fermatelo, fermatelo\". Sono circa le 10.30 di ieri mattina quando, in piazza Santa Maria Novella , una donna grida aiuto e un giovane corre tra i passanti. Un uomo di 70 anni lo vede arrivare e prova a sbarrargli il passo. \"Io ho provato a fermarlo ma non ci sono riuscito\". Sono stati attimi conci…",
+   "link": "https://www.lanazione.it/firenze/cronaca/fuggi-fuggi-urla-caos-6ba5dcbb",
+   "published": "2026-12-10T05:41",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "bf8a20f845540db6",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Doppio passo avanti nei soccorsi. Ambulanza e un mezzo nuovo",
+   "summary": "fiesole Un doppio passo avanti per il soccorso, l’inclusione e la vicinanza concreta alla comunità. Sabato, in piazza dei Mezzadri, la Fratellanza Popolare Valle del Mugnone inaugurerà una nuova ambulanza e un nuovo mezzo attrezzato per i servizi sociali e il trasporto disabili . L’iniziativa si in…",
+   "link": "https://www.lanazione.it/firenze/cronaca/doppio-passo-avanti-nei-soccorsi-2fce0ed6",
+   "published": "2026-12-10T05:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "3a718bf367f6f20e",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Danneggia il monumento ai Caduti. Vandalo fermato grazie ai volontari",
+   "summary": "Ubriaco, ha tentato di danneggiare il monumento ai Caduti . E nel farlo si è anche ferito a una mano. Ma quel gesto sconsiderato in piazza Ganganelli non è passato inosservato. Il vandalo, un 55enne italiano residente in un comune vicino, è stato visto dai volontari dell’associazione dei carabinier…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/danneggia-il-monumento-ai-caduti-23f2759f",
+   "published": "2026-12-10T04:47",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
+  },
+  {
+   "id": "ee51824798fc492e",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Caccia al cinghiale vicino al rifugio: \"Inaccettabile\"",
+   "summary": "Il silenzio che dovrebbe proteggere un luogo di cura degli animali spezzato all’improvviso dal rimbombo degli spari e dalle urla dei battitori. È scattato l’allarme al Rifugio dell’Apas , dove una girata di caccia al cinghiale proprio nell’area sovrastante il canile ha scatenato ore di forte agitaz…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/caccia-al-cinghiale-vicino-al-6dea616c",
+   "published": "2026-12-10T04:38",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-10T20:12",
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "67523ef56f3d4c99",
@@ -2147,7 +2237,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "3e6e10ada7e9007a",
@@ -2165,7 +2255,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "ba482206ed96183a",
@@ -2183,7 +2273,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "e6254208dc7dd3a3",
@@ -2201,7 +2291,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "547f5a294aa78e84",
@@ -2222,24 +2312,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "4328f7d3115e8cd0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Budget de la Sécurité sociale 2027 : après plus de 24 heures de suspense, le RN écarte la censure et sauve le gouvernement Lecornu",
-   "summary": "Le Rassemblement national a décidé, mercredi 9 décembre, de ne pas déposer de motion de censure contre le gouvernement de Sébastien Lecornu et de ne pas soutenir celles de la gauche. Cette décision, influencée par le...",
-   "link": "https://www.midilibre.fr/2026/12/09/budget-de-la-securite-sociale-2027-apres-plus-de-24-heures-de-suspense-le-rn-ecarte-la-censure-et-sauve-le-gouvernement-lecornu-13694785.php",
-   "published": "2026-12-09T19:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
    "id": "aac946070216ef3c",
    "zone": "firenze",
    "affects": [],
@@ -2255,7 +2327,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "b6fe2542b5cc0b05",
@@ -2273,7 +2345,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "47439c65de0bff53",
@@ -2291,7 +2363,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "094e3be24ff51af9",
@@ -2327,7 +2399,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -2345,7 +2417,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "68a969ebcb950ef2",
@@ -2453,7 +2525,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "fa3c112893ba2a4b",
@@ -2471,7 +2543,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "9727144cb4910d1f",
@@ -2489,7 +2561,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "57aed29e90012dac",
@@ -2507,7 +2579,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "32210144ec89c51d",
@@ -2525,7 +2597,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "86c5285660016dae",
@@ -2579,7 +2651,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "f340419eb377d1af",
@@ -2615,7 +2687,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "3792582d54f90947",
@@ -2687,7 +2759,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "8f5a8713291f7619",
@@ -2705,7 +2777,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "e6e619bd163e4f9f",
@@ -2723,7 +2795,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "abc32d85ddb1e16d",
@@ -2759,7 +2831,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-10T04:34"
+   "last_seen": "2026-12-10T20:12"
   },
   {
    "id": "edc1af52a863061b",
@@ -9962,24 +10034,6 @@
    "last_seen": "2026-11-22T07:26"
   },
   {
-   "id": "7074f0f00138fa37",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Deux enseignants et onze élèves blessés ou choqués dans des lycées d'Île-de-France en marge des mobilisations lycéennes",
-   "summary": "À Argenteuil, les blessés ont été accompagnés dans la salle des lycéens et pris en charge par un médecin. La région recense des tirs de mortiers dans certains établissements avec des évacuations.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/deux-enseignants-et-onze-eleves-blesses-ou-choques-dans-des-lycees-d-ile-de-france-en-marge-des-mobilisations-lyceennes_8289917.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-19T12:37",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T12:21",
-   "last_seen": "2026-11-19T12:21"
-  },
-  {
    "id": "807b1f885907b6bf",
    "zone": "montpellier",
    "affects": [],
@@ -10178,24 +10232,6 @@
    "last_seen": "2026-11-22T00:32"
   },
   {
-   "id": "5b90245f3b7d8336",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Un sujet de grave préoccupation\" : la Corée du Nord aurait agrandit en secret l’usine d’enrichissement d’uranium au cœur de son arsenal nucléaire",
-   "summary": "La Corée du Nord a étendu son usine d’enrichissement d’uranium à Yongbyon, a annoncé Rafael Grossi, directeur de l’AIEA, le 18 novembre. Cette extension, achevée fin octobre, témoigne de l’augmentation de la...",
-   "link": "https://www.midilibre.fr/2026/11/18/un-sujet-de-grave-preoccupation-la-coree-du-nord-aurait-agrandit-en-secret-lusine-denrichissement-duranium-au-coeur-de-son-arsenal-nucleaire-13659607.php",
-   "published": "2026-11-18T21:07",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T22:42",
-   "last_seen": "2026-11-19T12:21"
-  },
-  {
    "id": "0a33d282bac522fd",
    "zone": "it_national",
    "affects": [],
@@ -10230,24 +10266,6 @@
    "soon": false,
    "first_seen": "2026-11-18T15:34",
    "last_seen": "2026-11-20T23:58"
-  },
-  {
-   "id": "a10934288e7ab041",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "104 blessés graves lors des manifestations, 11 éborgnés, 7 amputés… un médecin alerte et fait état d’une \"hécatombe\" le 17 octobre",
-   "summary": "Le Pr Laurent Thines, chef de service neurochirurgie du CHU de Besançon, a recensé les blessés des mouvements sociaux pour Le Quotidien du médecin.",
-   "link": "https://www.midilibre.fr/2026/11/18/104-blesses-graves-lors-des-manifestations-11-eborgnes-7-amputes-un-medecin-alerte-et-fait-etat-dune-hecatombe-le-17-octobre-13658589.php",
-   "published": "2026-11-18T11:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-19T12:21"
   },
   {
    "id": "5f00ec7bb39002da",
@@ -10360,24 +10378,6 @@
    "soon": false,
    "first_seen": "2026-11-18T06:06",
    "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "1f4083445259f3a5",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "In piazza Scala a Milano le 'homes' di Yuval Avital e Fondazione Progetto Arca",
-   "summary": "L'installazione composta da sei architetture oniriche e surreali",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/17/in-piazza-scala-a-milano-le-homes-di-yuval-avital-e-fondazione-progetto-arca_81221d7b-4c9d-4429-8a76-caa0a8df6a07.html",
-   "published": "2026-11-17T17:36",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-19T12:21"
   },
   {
    "id": "eb7dce65040a31e9",
@@ -10540,24 +10540,6 @@
    "soon": false,
    "first_seen": "2026-11-12T02:21",
    "last_seen": "2026-11-21T13:56"
-  },
-  {
-   "id": "366ff23e1992c701",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "libertas",
-   "source": "Libertas.sm",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lavoro, indagine sui fabbisogni delle imprese: questionario aperto fino al 30 novembre",
-   "summary": "SAN MARINO – C’è tempo fino al 30 novembre per partecipare alla seconda indagine strategica sui fabbisogni formativi e occupazionali L'articolo Lavoro, indagine sui fabbisogni delle imprese: questionario aperto fino al 30 novembre proviene da libertas .",
-   "link": "https://www.libertas.sm/lavoro-indagine-sui-fabbisogni-delle-imprese-questionario-aperto-fino-al-30-novembre/",
-   "published": "2026-11-10T15:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-10T19:06",
-   "last_seen": "2026-11-19T12:21"
   }
  ]
 }
