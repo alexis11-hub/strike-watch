@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:14",
+ "updated": "2026-12-11T10:16",
  "events": [
   {
    "id": "89fe23128e66fcd4",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "e6e4aab4e8b80e2f",
@@ -1824,24 +1824,6 @@
    "last_seen": "2026-11-20T18:01"
   },
   {
-   "id": "8c861ea96b9948a5",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Oggi lo sciopero generale. In piazza lavoratori e studenti. Landini: 'Ascoltare le piazze, non ci fermeremo'",
-   "summary": "Disagi per scuola, sanità e trasporto pubblico. Esclusi dall'astensione trasporto aereo e ferroviario",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/oggi-lo-sciopero-generale.-in-piazza-lavoratori-e-studenti.-landini-ascoltare-le-piazze-non_599c502c-b0d3-44aa-8e7b-cdf04b274aeb.html",
-   "published": "2026-11-20T10:29",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
    "id": "176f3db209666d53",
    "zone": "it_national",
    "affects": [],
@@ -1876,60 +1858,6 @@
    "soon": false,
    "first_seen": "2026-11-20T18:01",
    "last_seen": "2026-11-23T01:52"
-  },
-  {
-   "id": "9c2c17277be299cc",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Le otto piazze dello sciopero generale Cgil in Toscana e i cortei in Umbria. Giani in testa al corteo a Siena. La diretta",
-   "summary": "Firenze, 20 novembre 2026 – E’ il giorno dello sciopero generale , nello stesso giorno dello sciopero internazionale dei giovani contro il riarmo. In Toscana sono otto le piazze che ospitano manifestazioni organizzate dalla Cgil . Lo sciopero riguarda l'intera giornata di lavoro e interessa tutti i…",
-   "link": "https://www.lanazione.it/firenze/cronaca/corteo-sciopero-generale-firenze-o5670t6l",
-   "published": "2026-11-20T08:56",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "2b68e99feafba40b",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Al via lo sciopero generale, disagi per scuola, sanità e trasporto pubblico",
-   "summary": "Esclusi dall'astensione trasporto aereo e ferroviario. Anche gli studenti in piazza",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/20/al-via-lo-sciopero-generale-disagi-per-scuola-sanita-e-trasporto-pubblico_21abf3b9-786c-4e98-a6fd-c87a243f1a81.html",
-   "published": "2026-11-20T08:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "2ab5faa7bb533ba5",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, la diretta | Migliaia in piazza in tutta Italia. Gli studenti a Milano: “Il governo investe in armi anziché nella scuola”",
-   "summary": "L'articolo Sciopero generale, la diretta | Migliaia in piazza in tutta Italia. Gli studenti a Milano: “Il governo investe in armi anziché nella scuola” proviene da Il Fatto Quotidiano .",
-   "link": "https://www.ilfattoquotidiano.it/cronaca/live-post/2026/11/20/sciopero-generale-cortei-italia-oggi-diretta/8578220/",
-   "published": "2026-11-20T07:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
   },
   {
    "id": "c3ad4171d4ce168c",
@@ -1986,24 +1914,6 @@
    "soon": false,
    "first_seen": "2026-11-19T20:51",
    "last_seen": "2026-11-21T13:56"
-  },
-  {
-   "id": "13d355f8bfa1e613",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale Cgil del 20 novembre: cosa si ferma e perché il sindacato ha organizzato manifestazioni in 100 piazze",
-   "summary": "Venerdì 20 novembre sarà una giornata di mobilitazione in tutta Italia. Al centro dello sciopero generale della Cgil ci sono le politiche economiche del governo, la legge di bilancio, il carovita e la perdita di potere d’acquisto di salari e pensioni. La protesta, proclamata dal sindacato confedera…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/19/sciopero-generale-cgil-studenti-venerdi-20-novembre-cosa-si-ferma-perche-protesta-notizie/8577223/",
-   "published": "2026-11-19T16:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T01:57"
   },
   {
    "id": "90c7caa6d8783060",
@@ -2078,6 +1988,24 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
+   "id": "1cc3cdd52ec92fdc",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : ni l’Élysée ni Matignon ? Pourquoi Jordan Bardella pourrait perdre le poste de Premier ministre en cas de victoire de Marine Le Pen",
+   "summary": "Les tensions au sein du Rassemblement national s’intensifient depuis que Marine Le Pen a annoncé sa candidature à la présidentielle. Les divergences idéologiques, mais surtout la nécessité de passer des alliances à...",
+   "link": "https://www.midilibre.fr/2026/12/11/presidentielle-2027-ni-lelysee-ni-matignon-pourquoi-jordan-bardella-pourrait-perdre-le-poste-de-premier-ministre-en-cas-de-victoire-de-marine-le-pen-13696557.php",
+   "published": "2026-12-11T10:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -2088,12 +2016,120 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-10T20:12",
+   "published": "2026-12-11T10:14",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "c00d1c8cbd3aff9e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Budget : les deux motions de censure examinées à l'Assemblée nationale, Mathilde Panot estime que le gouvernement doit sa \"survie à la complicité du Rassemblem…",
+   "summary": "Le RN a annoncé qu'il ne les voterait pas, après avoir obtenu satisfaction sur l'indexation de l'ensemble des pensions de retraite sur l'inflation.",
+   "link": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-11T09:46",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "9d4f43e55f350cc2",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Ce n'est que du blabla, on est toujours en colère\" : des lycéens parisiens toujours mobilisés malgré les annonces du Premier ministre",
+   "summary": "La mobilisation lycéenne s'est poursuivie cette semaine devant certains établissements. Le ministre de l'Education nationale parle d'une \"infime minorité d'élèves\".",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ce-n-est-que-du-blabla-on-est-toujours-en-colere-des-lyceens-parisiens-toujours-mobilises-malgre-les-annonces-du-premier-ministre_8220241.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-11T09:44",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "7699408138fef63a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation des lycéens : plusieurs collectifs saisissent la justice contre les \"placements massifs en garde à vue\"",
+   "summary": "Plusieurs collectifs de parents et syndicats ont saisi le Conseil d'Etat ce jeudi, pour dénoncer les interventions policières disproportionnées et les placements en garde à vue massifs des lycéens, depuis le début de la mobilisation. Ils espèrent une audience dans les prochains jours.",
+   "link": "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-des-lyceens-plusieurs-collectifs-saisissent-la-justice-contre-les-placements-massifs-en-garde-a-vue-7323446?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-11T08:18",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "684ec2aa3966daf7",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Movida, casa e sicurezza. La protesta di venti comitati arriva in Consiglio comunale",
+   "summary": "FIRENZE Una ventina di comitati fiorentini si ritroveranno lunedì 14 dicembre sotto Palazzo Vecchio, in via della Ninna, per chiedere all’amministrazione comunale di aprire una nuova stagione di confronto con chi vive quotidianamente la città. L’appuntamento è alle 13.30, quando una delegazione di…",
+   "link": "https://www.lanazione.it/firenze/cronaca/movida-casa-e-sicurezza-la-f14940ad",
+   "published": "2026-12-11T05:55",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "1089555dbe1f77e9",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il Natale nella Vecchia Pescheria tra mercatini e degustazioni",
+   "summary": "Il sapore del territorio torna sotto le storiche arcate della Vecchia Pescheria e arriva nella cornice del P-Art Caffè, in piazza Cavour, per le feste natalizie. Quattro giornate alla scoperta dei sapori autentici della Romagna, tra mercatini, degustazioni e masterclass. Quando? Domani, domenica, s…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-natale-nella-vecchia-pescheria-47a4ee0e",
+   "published": "2026-12-11T05:23",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
+  },
+  {
+   "id": "4554a961e96cbe29",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rifiuti in strada. Abbandoni frequenti e proteste",
+   "summary": "scandicci Cartoni, imballaggi, sacchi chiusi e altri sventrati, una scatola rovesciata con avanzi e stoviglie sull’asfalto. È la scena che si ripete accanto ai cassonetti di via San Colombano, a Scandicci, dove le postazioni sono collocate lungo la strada e, secondo i residenti, gli abbandoni sono…",
+   "link": "https://www.lanazione.it/firenze/cronaca/rifiuti-in-strada-abbandoni-frequenti-8094e007",
+   "published": "2026-12-11T05:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-11T10:14",
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "dbdb64e4f464d0fa",
@@ -2111,7 +2147,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "4328f7d3115e8cd0",
@@ -2147,7 +2183,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "79e4ece8ff3ccbdb",
@@ -2165,7 +2201,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "bf8a20f845540db6",
@@ -2183,7 +2219,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "3a718bf367f6f20e",
@@ -2201,7 +2237,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "ee51824798fc492e",
@@ -2219,7 +2255,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "67523ef56f3d4c99",
@@ -2237,7 +2273,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "3e6e10ada7e9007a",
@@ -2255,7 +2291,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "ba482206ed96183a",
@@ -2273,7 +2309,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "e6254208dc7dd3a3",
@@ -2327,7 +2363,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "b6fe2542b5cc0b05",
@@ -2363,7 +2399,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "094e3be24ff51af9",
@@ -2399,7 +2435,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -2597,7 +2633,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "86c5285660016dae",
@@ -2651,7 +2687,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-10T20:12"
+   "last_seen": "2026-12-11T10:14"
   },
   {
    "id": "f340419eb377d1af",
@@ -9584,24 +9620,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "43c0ff01fc231209",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un rassemblement prévu devant le siège d'Airbnb à Paris pour contester l'entrée en vigueur de nouvelles règles sur le ménage",
-   "summary": "La nouvelle politique de la plateforme entre en vigueur vendredi et interdit certaines demandes faites par les hôtes aux voyageurs, comme faire la vaisselle, sortir les poubelles ou encore imposer des pénalités.",
-   "link": "https://www.franceinfo.fr/internet/airbnb/un-rassemblement-prevu-devant-le-siege-d-airbnb-a-paris-pour-contester-l-entree-en-vigueur-de-nouvelles-regles-sur-le-menage_8291921.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-20T10:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
    "id": "c4691f8497071195",
    "zone": "milano",
    "affects": [],
@@ -9728,24 +9746,6 @@
    "last_seen": "2026-11-23T01:52"
   },
   {
-   "id": "8f12c43f8c690d28",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les nouvelles règles d’Airbnb suscitent la colère des petits propriétaires : « Le fait de payer n’offre pas tous les droits »",
-   "summary": "Des dizaines de milliers d’hôtes dénoncent l’encadrement des consignes sur les tâches ménagères et la modification des commissions. Certains quittent la plateforme, accusée de se rapprocher du modèle hôtelier.",
-   "link": "https://www.lemonde.fr/economie/article/2026/11/20/vaisselle-poubelles-draps-les-nouvelles-regles-d-airbnb-suscitent-la-colere-des-petits-proprietaires_6813590_3234.html",
-   "published": "2026-11-20T06:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
    "id": "348101d1828fec17",
    "zone": "firenze",
    "affects": [],
@@ -9836,24 +9836,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "5a5fbe342a41bf3f",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un préfet soupçonné d'avoir renseigné le Rassemblement national sur des affaires en cours",
-   "summary": "Le parquet de Paris a ouvert une information judiciaire pour violation du secret professionnel et violation du secret de l'enquête. Les soupçons s'orientent vers Hugues Moutouh, préfet du Loiret et secrétaire général du ministère de l'Intérieur entre avril 2025 et mai 2026.",
-   "link": "https://www.franceinfo.fr/faits-divers/un-prefet-soupconne-d-avoir-renseigne-le-rassemblement-national-sur-des-affaires-en-cours_8290550.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-19T22:09",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
    "id": "f81fe75f1abba604",
    "zone": "it_national",
    "affects": [],
@@ -9888,78 +9870,6 @@
    "soon": false,
    "first_seen": "2026-11-19T20:51",
    "last_seen": "2026-11-22T00:32"
-  },
-  {
-   "id": "5be257a6899dd23b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Un sujet de grave préoccupation\" : la Corée du Nord aurait agrandi en secret l’usine d’enrichissement d’uranium au cœur de son arsenal nucléaire",
-   "summary": "La Corée du Nord a étendu son usine d’enrichissement d’uranium à Yongbyon, a annoncé Rafael Grossi, directeur de l’AIEA, le 18 novembre. Cette extension, achevée fin octobre, témoigne de l’augmentation de la...",
-   "link": "https://www.midilibre.fr/2026/11/18/un-sujet-de-grave-preoccupation-la-coree-du-nord-aurait-agrandit-en-secret-lusine-denrichissement-duranium-au-coeur-de-son-arsenal-nucleaire-13659607.php",
-   "published": "2026-11-19T16:50",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "4118e4ae75d3d83d",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "“Lottiamo per il nostro futuro, non per le vostre guerre”: studenti in sciopero in 25 Paesi, cortei anche in Italia",
-   "summary": "“Lottiamo per il nostro futuro, non per le vostre guerre”. È lo slogan che venerdì 20 novembre porterà in piazza gli studenti di oltre 25 Paesi, tra cui quelli italiani. Una mobilitazione internazionale preparata da mesi da una coalizione ( Youth Strike Coalition ) di oltre 50 organizzazioni giovan…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/19/sciopero-studenti-20-novembre-25-paesi-notizie/8577230/",
-   "published": "2026-11-19T16:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "3991e044be1061e5",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Sciopero sì, ma non per tutti | Le voci di precari e finte partite Iva: “In azienda è un tabù. Se aderiamo, ci guardano male”",
-   "summary": "Da settimane le strade e le piazze delle città si riempiono di persone che protestano: studenti , pensionati, lavoratori . Una mobilitazione che attraversa generazioni e categorie diverse, accomunate dalla richiesta di maggiori diritti e condizioni di vita e di lavoro più dignitose. Ma c’è una part…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/19/sciopero-generale-venerdi-precari-finte-partite-iva-storie/8576883/",
-   "published": "2026-11-19T16:26",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "4678025464c7a65e",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Tre cortei domani a Roma per lo sciopero, pronto il piano sicurezza",
-   "summary": "In piazza la Cgil e gli studenti, oggi tavolo tecnico in Questura",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/19/tre-cortei-domani-a-roma-per-lo-sciopero-pronto-il-piano-sicurezza_97e312f2-e87d-415e-9c60-e0adc23bfd3b.html",
-   "published": "2026-11-19T16:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T01:57"
   },
   {
    "id": "269ba168c2ef9a34",
@@ -9998,24 +9908,6 @@
    "last_seen": "2026-11-20T18:01"
   },
   {
-   "id": "dad2a53fbb1bac81",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Une actrice porno nommée ambassadrice par le sponsor de leur club : la colère des supporters pousse Leicester City à rompre le contrat",
-   "summary": "Leicester City rompt avec son sponsor principal BC Game après la fronde des supporters liée à l’actrice Eva Elfie. Le club de troisième division anglaise annonce ce mercredi 18 novembre un \"accord mutuel\" à effet...",
-   "link": "https://www.midilibre.fr/2026/11/19/une-actrice-porno-nommee-ambassadrice-par-le-sponsor-de-leur-club-la-colere-des-supporters-pousse-leicester-city-a-rompre-le-contrat-13661202.php",
-   "published": "2026-11-19T14:06",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
    "id": "f10b45113bd3ca0e",
    "zone": "it_national",
    "affects": [],
@@ -10032,42 +9924,6 @@
    "soon": false,
    "first_seen": "2026-11-19T12:21",
    "last_seen": "2026-11-22T07:26"
-  },
-  {
-   "id": "807b1f885907b6bf",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Blasphématoire\" : la série Netflix \"The Body\" qui fait un carton, scandalise les catholiques, une pétition lancée pour la faire annuler",
-   "summary": "Sortie le 11 novembre sur Netflix, la série horrifique \"The Body\" suscite la colère de milliers de spectateurs chrétiens. Une pétition réclamant son annulation a déjà recueilli plus de 117 000 signatures ce jeudi 19...",
-   "link": "https://www.midilibre.fr/2026/11/19/blasphematoire-la-serie-netflix-the-body-qui-fait-un-carton-scandalise-les-catholiques-une-petition-lancee-pour-la-faire-annuler-13660841.php",
-   "published": "2026-11-19T12:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T12:21",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "9bb026ca341e0f7d",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Intelligenza Artificiale, due anni dopo: il confronto CDLS sulle scelte strategiche per il Titano",
-   "summary": "Tra esigenze di formazione, trasparenza sull'innovazione e tutela dell'occupazione, istituzioni, imprese e parti sociali a confronto su come governare la trasformazione tecnologica.",
-   "link": "https://www.sanmarinortv.sm/news/attualita-c4/intelligenza-artificiale-due-anni-dopo-il-confronto-cdls-sulle-scelte-strategiche-per-il-titano-a298784",
-   "published": "2026-11-19T07:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T09:42"
   },
   {
    "id": "0fc84e22a9dacbc7",
@@ -10306,42 +10162,6 @@
    "last_seen": "2026-11-20T23:58"
   },
   {
-   "id": "52de501f1e9aefd4",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gavinana respira: 70 nuovi parcheggi: \"È una risposta concreta ai residenti\"",
-   "summary": "Sessantasette nuovi posti auto per i residenti di Gavinana, un investimento da un milione di euro e un’area cani di 3.700 metri quadrati. A tre giorni dalla manifestazione che ha portato in strada oltre 700 persone per protestare contro i disagi dei cantieri del tram, Palazzo Vecchio dà l’ok al nuo…",
-   "link": "https://www.lanazione.it/firenze/cronaca/gavinana-respira-70-nuovi-parcheggi-b96ff83f",
-   "published": "2026-11-18T05:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T06:06",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "b3d818b77f9ffef3",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Eseguito un intervento in diretta internazionale. Quindici paesi collegati per un caso di ernia: \"Così ci confrontiamo con le migliori scuole\"",
-   "summary": "BAGNO A RIPOLI Quindici Paesi collegati, tra cui Cina, Stati Uniti e Italia e un intervento chirurgico eseguito nelle sale operatorie dell’ospedale Santa Maria Annunziata seguito in diretta da chirurghi e specialisti internazionali. Per il nono anno consecutivo il presidio di Ponte a Niccheri è sta…",
-   "link": "https://www.lanazione.it/firenze/cronaca/eseguito-un-intervento-in-diretta-01f43a8f",
-   "published": "2026-11-18T04:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T06:06",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
    "id": "da3a5a4022b8087f",
    "zone": "sanmarino",
    "affects": [],
@@ -10358,134 +10178,6 @@
    "soon": false,
    "first_seen": "2026-11-18T06:06",
    "last_seen": "2026-11-20T23:58"
-  },
-  {
-   "id": "98313c234909299a",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tentano di rapinarlo in centro a Firenze. Poi le coltellate al petto, 41enne in ospedale",
-   "summary": "Firenze, 18 novembre 2026 – Gli ha chiesto una sigaretta e dei soldi . Quando l’uomo ha risposto di no, lo ha colpito al petto con una lama. È successo intorno alle 22 di lunedì sera alla fermata dell’autobus in piazza San Marco . Il ferito è scappato ed è riuscito a seminarlo prima che l’aggressio…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tentano-di-rapinarlo-in-centro-a-firenze-poi-le-coltellate-al-petto-41enne-in-ospedale-i4m22nlw",
-   "published": "2026-11-18T02:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T06:06",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "eb7dce65040a31e9",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 17 novembre : entre 3.000 et 7.000 personnes manifestent à Montpellier",
-   "summary": "Entre 3.000 et 7.000 personnes se sont élancées ce mardi de la place Zeus à Montpellier, à l'appel de l'intersyndicale, pour demander des revalorisations salariales dans le secteur privé et un pour les agents publics. Dans le cortège : les syndicats, les étudiants, et les lycéens.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-du-17-novembre-plusieurs-milliers-de-personnes-manifestent-a-montpellier-4181140?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-17T16:33",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "1649e0e6b2a97506",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Roma protestano docenti e studenti del liceo francese Chateaubriand",
-   "summary": "'Progressivo disimpegno Stato francese nei confronti della rete dell'insegnamento estero'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/17/a-roma-protestano-docenti-e-studenti-del-liceo-francese-chateaubriand_6c5d830f-2749-4c7a-8759-5721398a5e5b.html",
-   "published": "2026-11-17T13:02",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-17T17:43",
-   "last_seen": "2026-11-20T09:42"
-  },
-  {
-   "id": "5f6d3ed8bfb04e96",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation du 17 novembre : à quelle participation s'attendre à Montpellier ?",
-   "summary": "Une nouvelle journée de grève et de manifestations est prévue ce mardi dans les rues de Montpellier et dans l'Hérault. Journée d'action à l'appel des syndicats du privés et du public pour demander, entre autres, l'augmentation générale des salaires et des pensions de retraites.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/mobilisation-du-17-novembre-a-quelle-participation-s-attendre-a-montpellier-2174067?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-17T06:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "beb774e71ff32652",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Monta la protesta contro gli affitti brevi. Palacongressi blindato",
-   "summary": "Il Palacongressi di Rimini sorvegliato speciale, in vista della protesta contro Airbnb e gli affitti brevi annunciata per oggi da Casa Madiba. La manifestazione si terrà proprio davanti alla struttura che, nelle stesse ore, ospiterà la fiera Vivere di turismo e anche il primo meeting nazionale degl…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/monta-la-protesta-contro-gli-1a93f0d2",
-   "published": "2026-11-17T06:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "e724799f59ea3965",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Inizia il processo al killer dei cani . Proteste davanti al tribunale",
-   "summary": "San Marino, 17 novembre 2026 – Cani uccisi dai bocconi avvelenati, un intero Paese scosso e una comunità che ora chiede risposte nelle aule di giustizia. Si è aperto ieri pomeriggio a San Marino il processo a carico di Giorgio Cellarosi, l’85enne chiamato a rispondere di pesanti accuse legate agli…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/inizia-il-processo-al-killer-ad80dbe5",
-   "published": "2026-11-17T04:25",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-20T01:57"
-  },
-  {
-   "id": "3560a291c1672287",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"I parcheggi? Meglio puntare sui vecchi hotel\"",
-   "summary": "Agli oltre 15 milioni di euro per il parcheggio interrato si aggiungono i 12,2 milioni della nuova piazza. \"Con il Parco del Mare sono stati eliminati oltre 1.500 posti auto. Una spesa enorme per realizzare 330 stalli per auto, oltre a quelli per motocicli, concentrati in un unico punto della Rivie…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-parcheggi-meglio-puntare-6382854e",
-   "published": "2026-11-17T04:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-17T08:20",
-   "last_seen": "2026-11-20T01:57"
   },
   {
    "id": "b130d9a6920361a5",

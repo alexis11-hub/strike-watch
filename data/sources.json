@@ -5,43 +5,43 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 776,
-  "error": ""
- },
- {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 874,
+  "ms": 473,
   "error": ""
  },
  {
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 78,
-  "kept": 5,
-  "ms": 1214,
+  "items": 81,
+  "kept": 4,
+  "ms": 543,
+  "error": ""
+ },
+ {
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
+  "ok": true,
+  "items": 40,
+  "kept": 0,
+  "ms": 180,
   "error": ""
  },
  {
   "id": "ansa_tos",
   "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 23,
+  "items": 26,
   "kept": 0,
-  "ms": 1470,
+  "ms": 734,
   "error": ""
  },
  {
   "id": "ansa_lom",
   "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 59,
+  "items": 61,
   "kept": 0,
-  "ms": 1490,
+  "ms": 738,
   "error": ""
  },
  {
@@ -50,16 +50,7 @@
   "ok": true,
   "items": 42,
   "kept": 0,
-  "ms": 1492,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 13,
-  "ms": 1498,
+  "ms": 749,
   "error": ""
  },
  {
@@ -68,43 +59,34 @@
   "ok": true,
   "items": 16,
   "kept": 0,
-  "ms": 75,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 1,
-  "ms": 930,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 30,
-  "kept": 0,
-  "ms": 343,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 6,
-  "ms": 942,
+  "ms": 62,
   "error": ""
  },
  {
   "id": "ici_nat",
   "name": "ICI 全国",
   "ok": true,
-  "items": 43,
-  "kept": 0,
-  "ms": 341,
+  "items": 44,
+  "kept": 1,
+  "ms": 103,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 11,
+  "ms": 971,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 31,
+  "kept": 2,
+  "ms": 292,
   "error": ""
  },
  {
@@ -113,7 +95,7 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 449,
+  "ms": 200,
   "error": ""
  },
  {
@@ -122,7 +104,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 952,
+  "ms": 508,
   "error": ""
  },
  {
@@ -130,8 +112,17 @@
   "name": "ANSA 全国新闻",
   "ok": true,
   "items": 129,
-  "kept": 3,
-  "ms": 1034,
+  "kept": 1,
+  "ms": 575,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 2,
+  "ms": 1148,
   "error": ""
  },
  {
@@ -140,7 +131,16 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1598,
+  "ms": 1090,
+  "error": ""
+ },
+ {
+  "id": "libertas",
+  "name": "Libertas.sm",
+  "ok": true,
+  "items": 100,
+  "kept": 1,
+  "ms": 1825,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 84508,
+  "ms": 82941,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
