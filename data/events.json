@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:16",
+ "updated": "2026-12-12T03:26",
  "events": [
   {
    "id": "89fe23128e66fcd4",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "e6e4aab4e8b80e2f",
@@ -1788,42 +1788,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "649664e0608f6a5b",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, Landini: “Manovra? 2mila emendamenti dal centrodestra, sono i primi a pensare faccia schifo”",
-   "summary": "A margine del corteo a Roma , il segretario generale della Cgil, Maurizio Landini , ha affidato alla piazza un messaggio sul futuro del Paese. Bisogna, ha detto, rimettere al centro i bisogni delle persone e cambiare la situazione attuale, condizione per avere “un futuro degno di questo nome”. Poi…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/20/sciopero-generale-landini-manovra-emendamenti-notizie/8578882/",
-   "published": "2026-11-20T16:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
-   "id": "afab26d28395b44c",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, Conte attacca Meloni: “Basta con l’economia di guerra” – Video",
-   "summary": "“ Giorgia Meloni risponde a studenti e lavoratori con video patinati autoprodotti a Chigi, ma in realtà ha tagliato per nuove armi, missili, carri armati e F-35 . Dobbiamo voltare pagina e tirar fuori l’Italia da questa economia di guerra”. Lo ha dichiarato il presidente del Movimento 5 stelle Gius…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/20/sciopero-generale-conte-meloni-economia-guerra-notizie/8578718/",
-   "published": "2026-11-20T14:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
    "id": "176f3db209666d53",
    "zone": "it_national",
    "affects": [],
@@ -1916,24 +1880,6 @@
    "last_seen": "2026-11-21T13:56"
   },
   {
-   "id": "90c7caa6d8783060",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Manifestation du 17 et 18 octobre : jusqu’à 207 millions d’euros de dégâts… Les assureurs dévoilent une facture digne des émeutes de 2005",
-   "summary": "Les violences urbaines des 17 et 18 octobre en France pourraient coûter 207 millions d’euros, selon France Assureurs. La fédération recense 5 280 sinistres en marge des manifestations contre la vie chère. Les biens...",
-   "link": "https://www.midilibre.fr/2026/11/19/manifestation-du-17-et-18-octobre-jusqua-207-millions-deuros-de-degats-les-assureurs-devoilent-une-facture-digne-des-emeutes-de-2005-13661198.php",
-   "published": "2026-11-19T15:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
    "id": "e093d11f7213476b",
    "zone": "firenze",
    "affects": [],
@@ -1988,6 +1934,132 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-12T03:24",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "72f5fcd4952ac866",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Vers une nouvelle journée de manifestation le 19 décembre, l'ampleur de la mobilisation incertaine",
+   "summary": "Lancés sur les réseaux sociaux, les appels à manifester samedi 19 décembre partout en France se multiplient. Gilets jaunes, lycéens et Solidaires prévoient d'être dans la rue, mais l'ampleur de la mobilisation et la position de plusieurs syndicats restent incertaines.",
+   "link": "https://www.ici.fr/infos/societe/vers-une-nouvelle-journee-de-manifestation-le-19-decembre-l-ampleur-de-la-mobilisation-incertaine-9258130?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-11T21:29",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "b299a34e1ac4dfff",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Assassinat d'un couple d'octogénaires en Sarthe : la culpabilité et la colère de la famille des victimes",
+   "summary": "La cour d'assises de la Sarthe se concentre ce vendredi, sur la mort d'Alain Pacouret, au quatrième jour du procès du double assassinat d'un couple d'octogénaires à Chahaignes, en décembre 2023 et janvier 2024. La famille des victimes a aussi été entendue, ce vendredi après-midi.",
+   "link": "https://www.ici.fr/pays-de-la-loire/sarthe-72/chahaignes/double-assassinat-d-un-couple-d-octogenaires-en-sarthe-la-culpabilite-et-la-colere-de-la-famille-des-victimes-8921354?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-11T20:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "c3a6fe0ac3597ea8",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "VIDÉO - \"Des paillettes dans les yeux des enfants\": de nombreux défilés de tracteurs illuminés en Loire-Atlantique",
+   "summary": "D'un ou deux défilés il y a trois-quatre ans, on est passé à des dizaines de parades de tracteurs illuminés pour Noël en Loire-Atlantique et Vendée cette année ! La plupart sont organisés par les Jeunes Agriculteurs pour valoriser leur métier, et les premiers s'élancent ce vendredi 11 décembre.",
+   "link": "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/video-des-paillettes-dans-les-yeux-des-enfants-de-nombreux-defiles-de-tracteurs-illumines-en-loire-atlantique-2540441?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-11T18:06",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "8341d619a4f898d2",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le Refuge juif en Cévennes entre 1940 et 1945 : les parents de l’élu montpelliérain Max Lévita cachés pendant la guerre",
+   "summary": "Série Le Refuge juif en Cévennes (2/4) – Des bus affrétés le 6 septembre 1942 étaient remplis pour partie de clandestins pourchassés. Le début officiel de la riposte protestante face à Vichy et aux nazis. Et...",
+   "link": "https://www.midilibre.fr/2026/12/11/le-refuge-juif-en-cevennes-entre-1940-et-1945-les-parents-de-lelu-montpellierain-max-levita-caches-pendant-la-guerre-13694765.php",
+   "published": "2026-12-11T18:01",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "625f8fb708ce21bb",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Askatasuna, 'corteo a Torino a un anno dallo sgombero del centro sociale'",
+   "summary": "Gli autonomi: \"Il 18 dicembre sarà una giornata di lotta\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/11/askatasuna-corteo-a-torino-a-un-anno-dallo-sgombero-del-centro-sociale_f42e8e04-2658-419b-a6f5-dcf69aceac5b.html",
+   "published": "2026-12-11T17:27",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
+   "id": "0895e69b3eb4b572",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Giovani e politica: una generazione in piazza per il futuro, raccontata sul mensile MillenniuM",
+   "summary": "Sentiamo dire che ormai ai giovani la politica non interessa più. Ma è davvero così? Il nuovo numero di MillenniuM , il mensile diretto da Peter Gomez, vi porta nel cuore delle proteste giovanili che hanno infiammato l’Europa negli ultimi mesi, ma che hanno radici più profonde, basti pensare alla g…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/11/giovani-e-politica-una-generazione-in-piazza-per-il-futuro-raccontata-sul-mensile-millennium/8593407/",
+   "published": "2026-12-11T17:19",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-12T03:24",
+   "last_seen": "2026-12-12T03:24"
+  },
+  {
    "id": "1cc3cdd52ec92fdc",
    "zone": "montpellier",
    "affects": [],
@@ -2003,25 +2075,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-11T10:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "c00d1c8cbd3aff9e",
@@ -2093,7 +2147,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "1089555dbe1f77e9",
@@ -2111,7 +2165,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "4554a961e96cbe29",
@@ -2129,7 +2183,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "dbdb64e4f464d0fa",
@@ -2147,7 +2201,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "4328f7d3115e8cd0",
@@ -2183,7 +2237,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "79e4ece8ff3ccbdb",
@@ -2201,7 +2255,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "bf8a20f845540db6",
@@ -2219,7 +2273,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "3a718bf367f6f20e",
@@ -2237,7 +2291,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "ee51824798fc492e",
@@ -2255,7 +2309,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "67523ef56f3d4c99",
@@ -2273,7 +2327,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "3e6e10ada7e9007a",
@@ -2435,7 +2489,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -2633,7 +2687,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-11T10:14"
+   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "86c5285660016dae",
@@ -9278,24 +9332,6 @@
    "last_seen": "2026-11-23T10:01"
   },
   {
-   "id": "56e4cdb8ccf9ce71",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "A travers l’Europe, des mobilisations vendredi et tout ce week-end contre la « militarisation », la vie chère et pour l’éducation",
-   "summary": "Alors que la colère sociale gronde depuis des semaines, syndicats, associations et organisations de jeunesse ont lancé des appels à des actions vendredi, samedi et dimanche dans de nombreux pays, dont la France, l’Allemagne et l’Italie. Dès vendredi, des organisations de lycéens et d’étudiants ont…",
-   "link": "https://www.lemonde.fr/international/article/2026/11/20/a-travers-l-europe-des-mobilisations-vendredi-et-tout-ce-week-end-contre-la-militarisation-la-vie-chere-et-pour-l-education_6813661_3210.html",
-   "published": "2026-11-20T17:04",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
    "id": "6753cc317db8f875",
    "zone": "montpellier",
    "affects": [],
@@ -9546,24 +9582,6 @@
    "soon": false,
    "first_seen": "2026-11-20T18:01",
    "last_seen": "2026-11-21T13:56"
-  },
-  {
-   "id": "cd42b3208bb945a0",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "À Grenoble, un devoir sur les mobilisations lycéennes provoque une polémique autour de la liberté pédagogique",
-   "summary": "L'enseignante de 35 ans est convoquée le 26 novembre pour \"recueillir son point de vue\", après des alertes de plusieurs parents.",
-   "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/a-grenoble-un-devoir-sur-les-mobilisations-lyceennes-provoque-une-polemique-autour-de-la-liberte-pedagogique_8291693.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-20T10:59",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-20T18:01"
   },
   {
    "id": "3679e751b24564f8",
@@ -9872,42 +9890,6 @@
    "last_seen": "2026-11-22T00:32"
   },
   {
-   "id": "269ba168c2ef9a34",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Représenté frappant du pied droit par des drones et exploité sans accord : la colère de Lionel Messi contre sa propre fédération",
-   "summary": "Lionel Messi envisagerait d’adresser une mise en demeure à la Fédération argentine de football (AFA) pour lui interdire l’exploitation commerciale de son image, révèle le quotidien argentin Clarín. En conflit avec le...",
-   "link": "https://www.midilibre.fr/2026/11/19/represente-frappant-du-pied-droit-par-des-drones-et-exploite-sans-accord-la-colere-de-lionel-messi-contre-sa-propre-federation-13661333.php",
-   "published": "2026-11-19T16:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
-   "id": "aa2653e2a55bcba3",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Le résultat de 20 ans de sabordage de l’enseignement supérieur\" : le directeur du centre universitaire Paul-Valéry Du Guesclin tire la sonnette d’alarme à Béz…",
-   "summary": "Benoît Prévost, le directeur du centre universitaire Du Guesclin de l’université Paul-Valéry livre son ressenti sur la mobilisation étudiante à Béziers depuis la rentrée. Comme ailleurs, la situation est très tendue.",
-   "link": "https://www.midilibre.fr/2026/11/19/le-resultat-de-20-ans-de-sabordage-de-lenseignement-superieur-le-directeur-du-centre-universitaire-paul-valery-du-guesclin-tire-la-sonnette-dalarme-a-13661356.php",
-   "published": "2026-11-19T15:43",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-20T18:01"
-  },
-  {
    "id": "f10b45113bd3ca0e",
    "zone": "it_national",
    "affects": [],
@@ -10016,24 +9998,6 @@
    "last_seen": "2026-11-21T05:47"
   },
   {
-   "id": "c575ae5b40817a50",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Morti a 24 ore di distanza. Lacrime e commozione al funerale della coppia",
-   "summary": "Un breve corteo dalla cappella di San Bartolomeo ha accompagnato alla pieve di Santa Cecilia a Decimo, ieri, le salme di Marisa Dainelli 80 anni e Carlo Verdiani 83 anni, moglie e marito venuti a mancare a distanza di 24 ore l’uno dall’altra. Un fatto che non era mai successo nel comune di San Casc…",
-   "link": "https://www.lanazione.it/firenze/cronaca/morti-a-24-ore-di-c91a9ea5",
-   "published": "2026-11-19T04:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T12:21",
-   "last_seen": "2026-11-20T23:58"
-  },
-  {
    "id": "04b058ac0353e560",
    "zone": "rimini",
    "affects": [],
@@ -10050,24 +10014,6 @@
    "soon": false,
    "first_seen": "2026-11-19T12:21",
    "last_seen": "2026-11-22T00:32"
-  },
-  {
-   "id": "c2230570d8e9e464",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il diktat di Avs sulle primarie: \"Senza programma sono divisive\"",
-   "summary": "\"Dicono che le primarie sono una ‘festa di popolo’, ma io le ho sempre vissute come una personalizzazione del confronto, forse dovremmo stare attenti\". Non nasconde la propria preoccupazione Dario Danti , assessore alla Formazione a Palazzo Vecchio e segretario regionale di Sinistra Italiana, per l…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-diktat-di-avs-sulle-ea9b3c5a",
-   "published": "2026-11-19T04:39",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-19T12:21",
-   "last_seen": "2026-11-20T23:58"
   },
   {
    "id": "4816f58090a83bf2",
@@ -10104,80 +10050,6 @@
    "soon": false,
    "first_seen": "2026-11-18T15:34",
    "last_seen": "2026-11-21T05:47"
-  },
-  {
-   "id": "dac05a98696efe30",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La présidente de l’université Paul-Valéry de Montpellier prend une décision radicale face aux blocages et à l’échec d’une \"dernière négociation\"",
-   "summary": "Alors que le mouvement de contestation étudiante perturbe fortement le fonctionnement de l’université montpelliéraine depuis plusieurs semaines, sa présidente, Anne Fraïsse, vient d’annoncer la fermeture totale et de...",
-   "link": "https://www.midilibre.fr/2026/11/18/la-presidente-de-luniversite-paul-valery-de-montpellier-prend-une-decision-radicale-face-aux-blocages-et-a-lechec-dune-derniere-negociation-13658649.php",
-   "published": "2026-11-18T11:30",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-20T23:58"
-  },
-  {
-   "id": "5f00ec7bb39002da",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Colpo nella notte al Punto Oro, cinque ladri incappucciati portano via gioielli",
-   "summary": "Montelupo Fiorentino (Firenze), 18 novembre 2026 – Colpo nella notte ai danni del Punto Oro di Montelupo Fiorentino , in via della Pace, al civico 10. A entrare in azione, intorno alle 3, sono state cinque persone con il volto travisato. Germogli Ph 21 novembre 2016 Empoli Carabinieri Radiomobile p…",
-   "link": "https://www.lanazione.it/firenze/colpo-punto-oro-dt40w7d0",
-   "published": "2026-11-18T06:51",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T15:34",
-   "last_seen": "2026-11-20T23:58"
-  },
-  {
-   "id": "ceaa3d2ec0baf68d",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Piazza Guafredotto sotto l’assedio del traffico: \"Troppe multe alle auto, serve più buonsenso\"",
-   "summary": "\"Oltre al danno, la beffa. Questo è ciò che sento dire da residenti e frequentatori di piazza Gualfredotto da Milano e vie limitrofe a Gavinana, dove da qualche giorno la Polizia municipale sta effettuando decine e decine di multe con il sistema Cerbero alle auto in divieto di sosta\". La denuncia a…",
-   "link": "https://www.lanazione.it/firenze/cronaca/piazza-guafredotto-sotto-lassedio-del-3a0defd5",
-   "published": "2026-11-18T06:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T06:06",
-   "last_seen": "2026-11-20T23:58"
-  },
-  {
-   "id": "da3a5a4022b8087f",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Cambio al vertice della Gendarmeria, il timone a Zuccarelli",
-   "summary": "Cambia la mano al timone della Gendarmeria sammarinese , nel segno di una continuità che guarda insieme alle radici del territorio e alle nuove frontiere della sicurezza. A Palazzo Pubblico si è consumato il passaggio di consegne tra il generale Maurizio Faraone , rimasto al vertice del Corpo per u…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/cambio-al-vertice-della-gendarmeria-3a6efa32",
-   "published": "2026-11-18T04:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-18T06:06",
-   "last_seen": "2026-11-20T23:58"
   },
   {
    "id": "b130d9a6920361a5",
