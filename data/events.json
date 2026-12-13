@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:45",
+ "updated": "2026-12-13T23:12",
  "events": [
   {
    "id": "f21923ae8a79dbce",
@@ -17,7 +17,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "1aa8c2ddb3b66cc6",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "7be6d8d8c14f7fda",
@@ -1518,24 +1518,6 @@
    "last_seen": "2026-11-25T19:54"
   },
   {
-   "id": "64feeded28cca055",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Marcatori colorati alla Polizia durante i cortei, la proposta di Fratelli d’Italia per identificare i manifestanti violenti",
-   "summary": "Marchiare con dei coloranti i manifestanti violenti ai cortei per identificarli anche a evento concluso. A proporlo è Alessandro Urzì , Fratelli d’Italia, nell’emendamento 98bis alla legge di Bilancio . “Al fine di rafforzare gli strumenti di prevenzione e contrasto delle condotte violente in occas…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/22/marcatori-colorati-alla-polizia-durante-i-cortei-la-proposta-di-fratelli-ditalia-per-identificare-i-manifestanti-violenti/8580243/",
-   "published": "2026-11-22T11:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-22T15:30",
-   "last_seen": "2026-11-22T15:30"
-  },
-  {
    "id": "272c6fb7d80996ee",
    "zone": "it_national",
    "affects": [],
@@ -1570,24 +1552,6 @@
    "soon": false,
    "first_seen": "2026-11-22T07:26",
    "last_seen": "2026-11-25T01:24"
-  },
-  {
-   "id": "2cd28b798960fe95",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Débat à Midi Libre sur le mouvement lycéen : \"Les violences ne sont pas acceptables mais expriment une colère...\"",
-   "summary": "Deux mois après le début des blocages lycéens, toujours très actifs à Montpellier, Midi Libre a réuni les principaux acteurs éducatifs régionaux pour un débat autour des sources et des conséquences de ce mouvement....",
-   "link": "https://www.midilibre.fr/2026/11/21/debat-a-midi-libre-sur-le-mouvement-lyceen-les-violences-ne-sont-pas-acceptables-mais-expriment-une-colere-13663283.php",
-   "published": "2026-11-21T08:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-22T15:30",
-   "last_seen": "2026-11-22T15:30"
   },
   {
    "id": "783dd247fd0ed0a6",
@@ -1752,22 +1716,184 @@
    "last_seen": "2026-11-23T01:52"
   },
   {
-   "id": "c3ad4171d4ce168c",
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-13T23:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "7edb5366ede6c629",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève sur le RER A et les lignes L et J du Transilien : le trafic perturbé lundi par un mouvement social opposé à la concurrence",
+   "summary": "Les salariés veulent défendre « le maintien de leurs droits sociaux » face à l’arrivée de la concurrence sur ces lignes.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/13/plusieurs-lignes-de-rer-et-trains-de-l-ouest-francilien-fortement-perturbees-lundi-14-decembre-par-une-greve-contre-la-concurrence_6821420_3224.html",
+   "published": "2026-12-13T21:03",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "ecdef6af98292cae",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Budget 2027 : censure, 49.3, vote final, ce qui attend le gouvernement à l'Assemblée cette semaine",
+   "summary": "Le gouvernement affronte dès ce lundi de nouvelles motions de censure, mais faute du soutien du Rassemblement national, elles ont peu de chances d'aboutir. Sébastien Lecornu vise une adoption définitive des textes vendredi, avant les vacances de Noël.",
+   "link": "https://www.ici.fr/infos/politique/budget-2027-censure-49-3-vote-final-ce-qui-attend-le-gouvernement-a-l-assemblee-cette-semaine-1350525?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-13T20:23",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "8b010ce6bc658ea9",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Giornata internazionale per i Diritti degli animali, corteo a Milano",
+   "summary": "Oltre mille per protestare contro gli allevamenti estensivi in gabbia",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/13/giornata-internazionale-per-i-diritti-degli-animali-corteo-a-milano_fb59772d-457a-4376-bd10-cea499283640.html",
+   "published": "2026-12-13T20:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "a1883442b43ca840",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "VIDÉOS - Mort de Valentin à Nîmes : le rassemblement, pourtant interdit ce dimanche, a réuni environ 500 personnes",
+   "summary": "Une manifestation interdite par la préfète du Gard pour rendre hommage à Valentin, poignardé il y a une semaine, s'est tenue malgré tout à Nîmes. Environ 500 personnes se sont rassemblées, peu avant 16 heures.",
+   "link": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-a-nimes-la-manifestation-pourtant-interdite-ce-dimanche-aura-t-elle-lieu-6484259?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-13T17:27",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "b8a90e7b06ed8ca0",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mouvement lycéen : la Préfecture de police de Paris interdit tout rassemblement près de 16 établissements de la capitale la semaine prochaine",
+   "summary": "Le syndicat étudiant Unef a annoncé « qu’en solidarité avec les lycéens, les étudiants contesteront cette ultime décision liberticide qui vise à mater une fois de plus la colère qui perdure ».",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/13/mouvement-lyceen-la-prefecture-de-police-de-paris-interdit-tout-rassemblement-pres-de-16-etablissements-de-la-capitale-la-semaine-prochaine_6821393_3224.html",
+   "published": "2026-12-13T16:05",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "25748a0d11f88a86",
    "zone": "firenze",
    "affects": [],
    "source_id": "nazione_fi",
    "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Cortei, disagi e fasce garantite. Il vademecum sullo sciopero",
-   "summary": "firenze Va in scena da stamane lo sciopero generale proclamato dalla Cgil e dai sindacati di base coinvolgerà numerosi settori pubblici e privati: scuola, sanità, uffici, servizi e aziende. L’effettiva ricaduta dipenderà dalle adesioni, con possibili riduzioni e rallentamenti. Il corteo promosso da…",
-   "link": "https://www.lanazione.it/firenze/cronaca/cortei-disagi-e-fasce-ede9aab5",
-   "published": "2026-11-20T05:32",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Strage di piazza Dalmazia, 15 anni dopo il ricordo di Samb e Diop. Funaro: “Rinnoviamo ogni giorno l’impegno contro il razzismo”",
+   "summary": "Firenze, 13 dicembre 2026 – Sono passati quindici anni dalla strage di piazza Dalmazia, una delle pagine più dolorose della storia recente di Firenze. Era il 13 dicembre 2011 quando un atto di odio razzista costò la vita a Samb Modou e Diop Mor , segnando per sempre anche quella di Moustapha Dieng…",
+   "link": "https://www.lanazione.it/firenze/cronaca/strage-di-piazza-dalmazia-ricordo-samb-diop-hb6qspif",
+   "published": "2026-12-13T15:34",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-22T15:30"
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "83e57cf13bbe2267",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Saint-Jean-du-Gard, un village de Justes très discrets, accueillant des juifs pendant la Seconde Guerre mondiale",
+   "summary": "Série Le Refuge juif en Cévennes (3/4) – Dans le fief protestant de Saint-Jean-du-Gard, les juifs pourchassés ont été accueillis ou répartis entre Gard et Lozère à partir de 1942, dans le plus grand secret. Chacun...",
+   "link": "https://www.midilibre.fr/2026/12/12/saint-jean-du-gard-un-village-de-justes-tres-discrets-accueillant-des-juifs-pendant-la-seconde-guerre-mondiale-13697961.php",
+   "published": "2026-12-13T14:26",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-12T18:40",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "fb9dd7a573bf2067",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Flotilla in corteo a Torino con il 'sudario' e i nomi dei bambini di Gaza",
+   "summary": "Un migliaio in marcia, sul telo i nomi di 18.457 vittime",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/13/flotilla-in-corteo-a-torino-con-il-sudario-e-i-nomi-dei-bambini-di-gaza_314ff538-69bd-4d81-ac5f-708d45783421.html",
+   "published": "2026-12-13T12:27",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
+  },
+  {
+   "id": "81d0a12df236012d",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Le motard est solidaire, il est généreux\" : plus de 300 pères et mères Noël à moto mobilisés pour les enfants malades des Cévennes",
+   "summary": "Ce samedi 12 décembre 2026, la Fédération française des motards en colère (FFMC) du Gard a réuni plus de 300 pilotes déguisés au pôle mécanique pour collecter des jouets destinés aux enfants hospitalisés sur le bassin...",
+   "link": "https://www.midilibre.fr/2026/12/12/le-motard-est-solidaire-il-est-genereux-plus-de-300-peres-et-meres-noel-a-moto-mobilises-pour-les-enfants-malades-des-cevennes-13700019.php",
+   "published": "2026-12-13T10:05",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-12T18:40",
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "abae978a0a4f126f",
@@ -1803,25 +1929,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
+   "id": "42510a3ce1312786",
+   "zone": "rimini",
    "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
    "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-13T07:44",
+   "title": "Caldaie ko: ragazzi a scuola con le coperte: “Molti si sono ammalati per il freddo”",
+   "summary": "In classe coi giubbotti addosso. Qualche studente si è anche portato la coperta da casa. Perché da qualche giorno fa freddo, molto freddo all’istituto tecnico tecnologico ‘Leonardo da Vinci - Belluzzi’. Colpa del guasto a una delle caldaie della scuola superiore alla Colonnella, che ha lasciato sen…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/caldaie-ko-ragazzi-a-scuola-375cab68",
+   "published": "2026-12-13T05:53",
    "dates": "",
-   "national": true,
+   "national": false,
    "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-13T07:44"
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "036cc18e44ba39d6",
@@ -1875,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "84cec09b255df187",
@@ -1896,24 +2022,6 @@
    "last_seen": "2026-12-13T07:44"
   },
   {
-   "id": "83e57cf13bbe2267",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Saint-Jean-du-Gard, un village de Justes très discrets, accueillant des juifs pendant la Seconde Guerre mondiale",
-   "summary": "Série Le Refuge juif en Cévennes (3/4) – Dans le fief protestant de Saint-Jean-du-Gard, les juifs pourchassés ont été accueillis ou répartis entre Gard et Lozère à partir de 1942, dans le plus grand secret. Chacun...",
-   "link": "https://www.midilibre.fr/2026/12/12/saint-jean-du-gard-un-village-de-justes-tres-discrets-accueillant-des-juifs-pendant-la-seconde-guerre-mondiale-13697961.php",
-   "published": "2026-12-12T23:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
-  },
-  {
    "id": "f1b3e870d2f503f1",
    "zone": "montpellier",
    "affects": [],
@@ -1929,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "d489c3d5c2511945",
@@ -1947,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "f3356c693a376b2a",
@@ -2022,24 +2130,6 @@
    "last_seen": "2026-12-13T07:44"
   },
   {
-   "id": "81d0a12df236012d",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Le motard est solidaire, il est généreux\" : plus de 300 pères et mères Noël à moto mobilisés pour les enfants malades des Cévennes",
-   "summary": "Ce samedi 12 décembre 2026, la Fédération française des motards en colère (FFMC) du Gard a réuni plus de 300 pilotes déguisés au pôle mécanique pour collecter des jouets destinés aux enfants hospitalisés sur le bassin...",
-   "link": "https://www.midilibre.fr/2026/12/12/le-motard-est-solidaire-il-est-genereux-plus-de-300-peres-et-meres-noel-a-moto-mobilises-pour-les-enfants-malades-des-cevennes-13700019.php",
-   "published": "2026-12-12T19:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
-  },
-  {
    "id": "b6a148f072830014",
    "zone": "firenze",
    "affects": [],
@@ -2055,7 +2145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "d88c307dae871bf7",
@@ -2199,7 +2289,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "0e2580844670fbd1",
@@ -2235,7 +2325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "40993e571362af53",
@@ -2253,7 +2343,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "c07a8a7d31d93b57",
@@ -2271,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "86fe2f77f48193af",
@@ -2289,7 +2379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "bb7a6e67653890b5",
@@ -2307,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "72f5fcd4952ac866",
@@ -2397,7 +2487,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "0895e69b3eb4b572",
@@ -2523,7 +2613,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "4554a961e96cbe29",
@@ -2847,7 +2937,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-13T07:44"
+   "last_seen": "2026-12-13T23:10"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -8700,42 +8790,6 @@
    "last_seen": "2026-11-23T01:52"
   },
   {
-   "id": "19f4725c36ea0110",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Préfet soupçonné d'avoir renseigné le RN : \"Je n'ai jamais reçu d'informations confidentielles\", affirme Marine Le Pen",
-   "summary": "La candidate du Rassemblement national à la présidentielle Marine Le Pen assure ce dimanche n'avoir jamais reçu d'informations confidentielles de la part du préfet Hugues Moutouh, malgré la découverte d'un mail lors d'une perquisition chez un de ses proches, a appris franceinfo ce dimanche.",
-   "link": "https://www.ici.fr/centre-val-de-loire/loiret-45/prefet-soupconne-d-avoir-renseigne-le-rn-je-n-ai-jamais-recu-d-informations-confidentielles-affirme-marine-le-pen-5805454?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-22T15:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-22T15:30",
-   "last_seen": "2026-11-22T15:30"
-  },
-  {
-   "id": "9f1b867f265c81bc",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Emendamento FdI, alla Polizia marcatori colorati per identificare violenti nei cortei",
-   "summary": "Manovra, la proposta per fornirli in via sperimentale per il 2027",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/22/emendamento-fdi-alla-polizia-marcatori-colorati-per-identificare-violenti-nei_4e9b6a3b-1ca0-4550-be09-01305f8c9881.html",
-   "published": "2026-11-22T13:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-22T15:30",
-   "last_seen": "2026-11-22T15:30"
-  },
-  {
    "id": "2a392c574637caf3",
    "zone": "firenze",
    "affects": [],
@@ -8914,42 +8968,6 @@
    "soon": false,
    "first_seen": "2026-11-22T07:26",
    "last_seen": "2026-11-25T01:24"
-  },
-  {
-   "id": "e6210c5c3314285b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tentatives de bloquer l'A10, vitres cassées : sept personnes en garde à vue après l'Acte VI de la mobilisation à Tours",
-   "summary": "L'Acte VI de la mobilisation ce samedi 21 novembre à Tours a rassemblé 1.500 personnes selon les manifestants et 1.800 selon la préfecture. Selon les autorités, 200 personnes ont tenté de bloquer l'A10 et d'autres ont cassé les vitres d'un McDonald's. Sept personnes sont en garde à vue.",
-   "link": "https://www.ici.fr/centre-val-de-loire/indre-et-loire-37/tours/blocage-de-l-a10-vitres-cassees-sept-personnes-interpellees-lors-de-l-acte-vi-de-la-mobilisation-a-tours-7493602?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-21T20:52",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-21T20:21",
-   "last_seen": "2026-11-22T15:30"
-  },
-  {
-   "id": "d4f4a26eb29765f8",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "REPLAY Manifestation du 21 novembre : cortèges à Nîmes et Montpellier, 112 actions recensées… retour sur la mobilisation",
-   "summary": "Ce samedi 21 novembre 2026, après deux mois de mobilisation, plusieurs manifestations sont attendues dans de nombreuses villes de France, et notamment dans la région. Le ministre de l’Intérieur a annoncé le...",
-   "link": "https://www.midilibre.fr/2026/11/21/en-direct-manifestation-du-21-novembre-huitieme-anniversaire-des-gilets-jaunes-mobilisations-interdites-les-dernieres-informations-13663702.php",
-   "published": "2026-11-21T20:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-21T20:21",
-   "last_seen": "2026-11-22T21:16"
   },
   {
    "id": "f4aad9846ad8ff6f",
@@ -9348,24 +9366,6 @@
    "last_seen": "2026-11-23T10:01"
   },
   {
-   "id": "0b336561c1edd71d",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Tre cortei oggi a Roma per lo sciopero, pronto il piano sicurezza",
-   "summary": "In piazza la Cgil e gli studenti, oggi tavolo tecnico in Questura",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/19/tre-cortei-domani-a-roma-per-lo-sciopero-pronto-il-piano-sicurezza_97e312f2-e87d-415e-9c60-e0adc23bfd3b.html",
-   "published": "2026-11-20T07:20",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-22T15:30"
-  },
-  {
    "id": "d307430ccf0f02c9",
    "zone": "rimini",
    "affects": [],
@@ -9382,42 +9382,6 @@
    "soon": false,
    "first_seen": "2026-11-20T09:42",
    "last_seen": "2026-11-23T01:52"
-  },
-  {
-   "id": "a2c645f4eb7a9ef8",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Capodanno in versione maxi a Rimini. Eventi fino all’Epifania, Baricco e Bregović le star",
-   "summary": "Rimini, 20 novembre 2026 – Un Capodanno da guiness, volendo esagerare. Il ‘Capodanno più lungo del mondo’, per utilizzare lo slogan scelto dal Comune di Rimini. Eventi, feste, mostre e concerti- Alessandro Baricco, La Niña, Joy (Anonymous) e Goran Bregović le star - inizieranno domani con l’accensi…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cosa-fare/capodanno-2027-rimini-ptfmlj8g",
-   "published": "2026-11-20T00:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T01:57",
-   "last_seen": "2026-11-22T21:16"
-  },
-  {
-   "id": "f81fe75f1abba604",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Rete conoscenza, Link e Uds 'domani studenti e giovani in piazza'",
-   "summary": "45 città coinvolte in 15 regioni, mobilitazioni in scuole, università e territori",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/19/rete-conoscenza-link-e-uds-domani-studenti-e-giovani-in-piazza_0a74c089-c24a-455a-97ca-a41b7d1a899e.html",
-   "published": "2026-11-19T19:17",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-19T20:51",
-   "last_seen": "2026-11-22T15:30"
   },
   {
    "id": "b130d9a6920361a5",
