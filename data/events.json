@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-13T23:12",
+ "updated": "2026-12-14T10:43",
  "events": [
+  {
+   "id": "f7ee648fca03c23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Réaliser que quelqu'un a brisé ton enfant, c'est impardonnable\" : la colère des parents après de nouvelles accusations de violences sexuelles dans le périscol…",
+   "summary": "Une quinzaine de plaintes ont été déposées par des parents d'enfants âgés de 3 à 5 ans, qui dénoncent des viols et des agressions sexuelles commis par des animateurs périscolaires dans le 13e arrondissement de Paris. Trois mères racontent à franceinfo leur colère, leur culpabilité et leurs interrog…",
+   "link": "https://www.franceinfo.fr/societe/education/violences-dans-le-periscolaire/temoignages-realiser-que-quelqu-un-a-brise-ton-enfant-c-est-impardonnable-la-colere-des-parents-apres-de-nouvelles-accusations-de-violences-sexuelles-dans-le-periscolaire-a-paris_8327787.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-14T06:54",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
+  },
   {
    "id": "f21923ae8a79dbce",
    "zone": "it_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "1aa8c2ddb3b66cc6",
@@ -35,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "7be6d8d8c14f7fda",
@@ -1608,112 +1626,40 @@
    "last_seen": "2026-11-23T22:01"
   },
   {
-   "id": "1c78688900450153",
-   "zone": "it_national",
+   "id": "f224c8f88ddbddb3",
+   "zone": "rimini",
    "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, la Cgil: 'Un milione e mezzo in oltre 100 piazze'. Landini: Non ci fermeremo, siamo la maggioranza nel Paese'",
-   "summary": "Cortei di lavoratori e studenti. Il sindacato: 'Adesione al 60%'. Il segretario: 'Messaggio a tutta la politica, le persone chiedono risposte'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/oggi-lo-sciopero-generale.-in-piazza-lavoratori-e-studenti.-landini-ascoltare-le-piazze-non_599c502c-b0d3-44aa-8e7b-cdf04b274aeb.html",
-   "published": "2026-11-20T21:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "fa78728ae649a907",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
    "kind": "protest",
-   "severity": "high",
-   "title": "Idranti e lacrimogeni sul corteo a Torino davanti alla Gran Madre",
-   "summary": "Manifestanti lanciano bottiglie poi cercano di tornare in piazza Vittorio Veneto",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/idranti-e-lacrimogeni-sul-corteo-a-torino-davanti-alla-gran-madre_e02568e6-29d9-4ad9-8e93-d35f43b6b7ab.html",
-   "published": "2026-11-20T21:21",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T23:58",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "6633a60c4d5a965d",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale a Bologna la polizia blocca i manifestanti a manganellate. I video dalle piazze",
-   "summary": "Le immagini dei cortei della Cgil e della mobilitazione studentesca",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/sciopero-generale-le-piazze-da-milano-a-napoli_6e8664c2-d3b8-454f-b25f-4d6839031630.html",
-   "published": "2026-11-20T19:01",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "eb39dbed1ebec6ef",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "high",
-   "title": "L'attrice Anna Foglietta in piazza con gli studenti: 'Abbiamo tolto i loro sogni'",
-   "summary": "\"Palestina e welfare devastati, normale siano arrabbiati\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/lattrice-foglietta-in-piazza-con-gli-studenti-abbiamo-tolto-i-loro-sogni_5c6410bd-2a3a-4cc8-9b52-a11e914f449b.html",
-   "published": "2026-11-20T16:51",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "176f3db209666d53",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Rete studenti, 50 cortei in tutta Italia, in piazza per il nostro futuro",
-   "summary": "\"Siamo una generazione che chiede ascolto e investimenti concreti\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/rete-studenti-50-cortei-in-tutta-italia-in-piazza-per-il-nostro-futuro_a2cfbc17-c63c-4be8-b7c0-726e966bf68b.html",
-   "published": "2026-11-20T09:05",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-23T01:52"
-  },
-  {
-   "id": "4bf4c4e8c44368a1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Le otto piazze dello sciopero generale in Toscana e i cortei in Umbria. Studenti bruciano immagine coi loghi dei sindacati",
-   "summary": "Firenze, 20 novembre 2026 – E’ il giorno dello sciopero generale , nello stesso giorno dello sciopero internazionale dei giovani contro il riarmo. In Toscana sono otto le piazze che ospitano manifestazioni organizzate dalla Cgil . Lo sciopero riguarda l'intera giornata di lavoro e interessa tutti i…",
-   "link": "https://www.lanazione.it/firenze/cronaca/corteo-sciopero-generale-firenze-o5670t6l",
-   "published": "2026-11-20T08:56",
+   "severity": "medium",
+   "title": "Il Ponte di Tiberio torna a splendere: svelati il restauro e la nuova illuminazione",
+   "summary": "Folla in Piazza sull'Acqua a Rimini per l'accensione serale. L'intervento restituisce il bianco originario alla pietra millenaria senza cancellarne la storia. Il sindaco Sadegholvaad: \"Un giorno di orgoglio\"",
+   "link": "https://www.sanmarinortv.sm/news/italia-c7/il-ponte-di-tiberio-torna-a-splendere-svelati-il-restauro-e-la-nuova-illuminazione-a299814",
+   "published": "2026-12-14T11:19",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T01:52"
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "ce05ed9436a5555a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : \"Ça accentue la dynamique de rassemblement\", se félicite Manon Aubry après le ralliement des Ecologistes à Jean-Luc Mélenchon",
+   "summary": "L'eurodéputée LFI s'est félicitée d'une décision \"historique\", après le vote des militants écologistes approuvant le retrait de Marine Tondelier au profit du leader insoumis.",
+   "link": "https://www.franceinfo.fr/elections/presidentielle-en-meeting-en-martinique-jean-luc-melenchon-accuse-david-lisnard-de-vouloir-saccager-la-securite-sociale_8328261.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-14T10:55",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1726,12 +1672,102 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-13T23:10",
+   "published": "2026-12-14T10:42",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "0b44e3a7d1fe69d0",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation lycéenne : les rassemblements non déclarés interdits devant 16 établissements parisiens",
+   "summary": "Près de ces établissements, les rassemblements non déclarés sont interdits par la préfecture de police, de lundi à vendredi. Contestée par plusieurs syndicats étudiants et lycéens, cette décision fait l'objet de recours en urgence devant la justice administrative.",
+   "link": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/mobilisation-lyceenne-arago-voltaire-chaptal-16-lycees-parisiens-sous-le-coup-d-une-interdiction-de-rassemblement-3465731.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-14T10:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "f2181b0ebdd2c9fb",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Ile-de-France : trois lignes de RER et trains régionaux perturbées par une grève contre la concurrence",
+   "summary": "Le trafic était conforme, lundi matin, aux annonces du groupe ferroviaire dimanche soir : un train par heure sur la ligne L, un train sur trois sur la ligne J et trois trains sur quatre sur le RER A, selon SNCF Voyageurs.",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/14/ile-de-france-trois-lignes-de-rer-et-trains-regionaux-perturbees-par-une-greve-contre-la-concurrence_6821535_3234.html",
+   "published": "2026-12-14T09:38",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "a1883442b43ca840",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "VIDÉOS - Mort de Valentin à Nîmes : le rassemblement, pourtant interdit ce dimanche, a réuni environ 500 personnes",
+   "summary": "Une manifestation interdite par la préfète du Gard pour rendre hommage à Valentin, poignardé il y a une semaine, s'est tenue malgré tout à Nîmes. Environ 500 personnes se sont rassemblées, peu avant 16 heures.",
+   "link": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-a-nimes-la-manifestation-pourtant-interdite-ce-dimanche-aura-t-elle-lieu-6484259?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-14T08:06",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-13T23:10",
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "09a30cbe9b41ca4e",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rimini, il Ponte di Tiberio torna a splendere: inaugurata la nuova illuminazione",
+   "summary": "Folla in Piazza sull’Acqua per celebrare la conclusione del restauro del monumento bimillenario. Un sistema di 24 proiettori ne valorizzerà l’architettura durante le ore notturne.",
+   "link": "https://www.sanmarinortv.sm/news/italia-c7/rimini-il-ponte-di-tiberio-torna-a-splendere-inaugurata-la-nuova-illuminazione-a299803",
+   "published": "2026-12-14T07:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
+  },
+  {
+   "id": "4c8770bdd37d936b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"On ne voit pas le bout du tunnel\" : à l'université de Nanterre, un campus presque désert après près de trois mois de blocage",
+   "summary": "Plusieurs mois après le début des blocages, les cours n'ont toujours pas repris à l'université de Nanterre. Les personnels administratifs tentent de s'organiser malgré l'occupation de certains bâtiments.",
+   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-on-ne-voit-pas-le-bout-du-tunnel-a-l-universite-de-nanterre-un-campus-presque-desert-apres-pres-de-trois-mois-de-blocage_8306289.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-14T06:54",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-14T10:42",
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "7edb5366ede6c629",
@@ -1785,25 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T23:10",
-   "last_seen": "2026-12-13T23:10"
-  },
-  {
-   "id": "a1883442b43ca840",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "VIDÉOS - Mort de Valentin à Nîmes : le rassemblement, pourtant interdit ce dimanche, a réuni environ 500 personnes",
-   "summary": "Une manifestation interdite par la préfète du Gard pour rendre hommage à Valentin, poignardé il y a une semaine, s'est tenue malgré tout à Nîmes. Environ 500 personnes se sont rassemblées, peu avant 16 heures.",
-   "link": "https://www.ici.fr/occitanie/gard-30/nimes/mort-de-valentin-a-nimes-la-manifestation-pourtant-interdite-ce-dimanche-aura-t-elle-lieu-6484259?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-13T17:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-13T23:10",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "b8a90e7b06ed8ca0",
@@ -1839,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T23:10",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "83e57cf13bbe2267",
@@ -1857,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "fb9dd7a573bf2067",
@@ -1875,7 +1893,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T23:10",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "81d0a12df236012d",
@@ -1893,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "abae978a0a4f126f",
@@ -1929,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "42510a3ce1312786",
@@ -1947,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T23:10",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "036cc18e44ba39d6",
@@ -2001,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "84cec09b255df187",
@@ -2055,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "f3356c693a376b2a",
@@ -2145,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "d88c307dae871bf7",
@@ -2289,7 +2307,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-13T07:44",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "0e2580844670fbd1",
@@ -2325,7 +2343,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "40993e571362af53",
@@ -2343,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "c07a8a7d31d93b57",
@@ -2361,7 +2379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "86fe2f77f48193af",
@@ -2379,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "bb7a6e67653890b5",
@@ -2397,7 +2415,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-12T18:40",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "72f5fcd4952ac866",
@@ -2487,7 +2505,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "0895e69b3eb4b572",
@@ -2937,7 +2955,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-13T23:10"
+   "last_seen": "2026-12-14T10:42"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -8592,24 +8610,6 @@
    "last_seen": "2026-11-25T01:24"
   },
   {
-   "id": "602e694f71494fed",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation sociale : l'ancien patron de la CFDT Laurent Berger dénonce \"une forme de mépris\" face aux difficultés du quotidien",
-   "summary": "Sur France Inter, le désormais directeur de l'Institut mutualiste pour l'environnement et la solidarité de Crédit Mutuel Alliance Fédérale s'inquiète de la réponse au mouvement social en cours.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-sociale-l-ancien-patron-de-la-cfdt-laurent-berger-denonce-une-forme-de-mepris-face-aux-difficultes-du-quotidien_8295662.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-23T10:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T10:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
    "id": "d03d4852a38d0492",
    "zone": "firenze",
    "affects": [],
@@ -8626,60 +8626,6 @@
    "soon": false,
    "first_seen": "2026-11-23T22:01",
    "last_seen": "2026-11-25T01:24"
-  },
-  {
-   "id": "ed331e417f36650e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les rassemblements interdits autour de plusieurs établissements scolaires dans les Hauts-de-Seine, dans le Val-de-Marne et en Seine-Saint-Denis",
-   "summary": "En tout, quarante établissements sont concernés par des restrictions lundi. Certaines mesures sont prolongées jusqu'à vendredi soir.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/les-rassemblements-interdits-autour-de-plusieurs-etablissements-scolaires-dans-les-hauts-de-seine-dans-le-val-de-marne-et-en-seine-saint-denis_8295563.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-23T09:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T10:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "9294abe4616cb91b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Exaspérés et inquiets\" : à Montélimar, la colère des parents d'élèves privés d'institutrice depuis septembre",
-   "summary": "À l'école Le Bouquet de Montélimar, une classe de CE1/CE2 est sans institutrice depuis la rentrée de septembre. L'enseignante, malade, n'est remplacée qu'épisodiquement. Les parents d'élèves interpellent l'inspection d'académie de la Drôme pour obtenir un remplaçant.",
-   "link": "https://www.ici.fr/auvergne-rhone-alpes/drome-26/montelimar/exasperes-et-inquiets-a-montelimar-la-colere-des-parents-d-eleves-prives-d-institutrice-depuis-septembre-3093720?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-23T08:21",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T10:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "f44bd6c17dcc099e",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sono due le navi russe colpite in Libia. Zelensky rivendica: “Operazione esemplare”. Onu: “Seria preoccupazione”",
-   "summary": "L'articolo Sono due le navi russe colpite in Libia. Zelensky rivendica: “Operazione esemplare”. Onu: “Seria preoccupazione” proviene da Il Fatto Quotidiano .",
-   "link": "https://www.ilfattoquotidiano.it/mondo/live-post/2026/11/23/navi-russe-libia-zelensky-notizie/8580675/",
-   "published": "2026-11-23T08:13",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T10:01",
-   "last_seen": "2026-11-23T10:01"
   },
   {
    "id": "b4d4a8c7c5c7edbc",
@@ -8700,42 +8646,6 @@
    "last_seen": "2026-11-25T01:24"
   },
   {
-   "id": "c19c7369b37f9776",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Angers, militants identitaires et antifascistes se toisent en marge d’un rassemblement interdit contre le « racisme anti-Blancs »",
-   "summary": "L’agression de trois étudiants, le 2 octobre sur la terrasse d’un bar à Angers, a mobilisé, dimanche, 200 activistes de l’ultradroite identitaire.",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/22/a-angers-militants-identitaires-et-antifascistes-se-toisent-en-marge-d-un-rassemblement-interdit-contre-le-racisme-anti-blancs_6814249_823448.html",
-   "published": "2026-11-22T23:42",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T01:52",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "f137309ea6ed191c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Istanbul, des milliers de manifestants ont dénoncé la mise sous tutelle des médias d’opposition par l’Etat",
-   "summary": "La manifestation a été organisée à l’appel du principal parti d’opposition de Turquie, le Yeni Parti (« Nouveau Parti »), après que la chaîne d’opposition Sözcü TV a vu ses bureaux perquisitionnés, mardi, plusieurs de ses dirigeants arrêtés, et un administrateur nommé à sa tête par le gouvernement.",
-   "link": "https://www.lemonde.fr/international/article/2026/11/22/a-istanbul-des-milliers-de-manifestants-ont-denonce-la-mise-sous-tutelle-des-medias-d-opposition-par-l-etat_6814246_3210.html",
-   "published": "2026-11-22T20:58",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-22T21:16",
-   "last_seen": "2026-11-23T01:52"
-  },
-  {
    "id": "c152daf3a5d4273a",
    "zone": "montpellier",
    "affects": [],
@@ -8754,42 +8664,6 @@
    "last_seen": "2026-11-25T01:24"
   },
   {
-   "id": "932cb845ea4fdfec",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation le samedi, crise du pouvoir d'achat : esprit de Noël, es-tu (déjà) là à Montpellier ?",
-   "summary": "À quasiment un mois de Noël, est-ce que vous êtes déjà dans l'ambiance ? Ou cette année est-elle un peu plus morose que les autres ? Reportage dans les rues de Montpellier, où de nombreux passants ont des envies de magie à l'approche du mois de décembre.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/manifestation-le-samedi-crise-du-pouvoir-d-achat-esprit-de-noel-es-tu-deja-la-a-montpellier-8926546?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-22T18:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-22T21:16",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "a7cfbb909721c4d2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Colère sociale : les rassemblements interdits autour de plusieurs lycées des Hauts-de-Seine et du Val-de-Marne",
-   "summary": "Les \"regroupements de personnes aux abords de certains lycées\" des Hauts-de-Seine et du Val-de-Marne sont interdits à partir de lundi. C'est ce qu'indiquent les arrêtés publiés ce dimanche par les préfectures des deux départements.",
-   "link": "https://www.ici.fr/ile-de-france/hauts-de-seine-92/colere-sociale-les-rassemblements-interdits-autour-de-plusieurs-lycees-des-hauts-de-seine-et-du-val-de-marne-8972019?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-22T15:37",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-22T15:30",
-   "last_seen": "2026-11-23T01:52"
-  },
-  {
    "id": "2a392c574637caf3",
    "zone": "firenze",
    "affects": [],
@@ -8806,24 +8680,6 @@
    "soon": false,
    "first_seen": "2026-11-22T15:30",
    "last_seen": "2026-11-25T01:24"
-  },
-  {
-   "id": "a7204c8949c7aafb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 21 novembre : rangs clairsemés et détermination… Une mobilisation en baisse pour l'\"Acte VI\"",
-   "summary": "La mobilisation a reculé samedi en France, avec 82 500 manifestants selon le ministère de l’Intérieur et 150 000 selon les organisateurs. Les cortèges ont réclamé de meilleurs revenus, services publics et conditions...",
-   "link": "https://www.midilibre.fr/2026/11/22/manifestation-du-21-novembre-rangs-clairsemes-et-determination-une-mobilisation-en-baisse-pour-lacte-vi-13664974.php",
-   "published": "2026-11-22T07:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-22T07:26",
-   "last_seen": "2026-11-23T10:01"
   },
   {
    "id": "3697ee0f423975c2",
@@ -8988,24 +8844,6 @@
    "last_seen": "2026-11-25T01:24"
   },
   {
-   "id": "71d4511c1a3c2e1d",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 21 novembre : le cortège est arrivé jusqu'au centre-ville de Montpellier, malgré l'interdiction",
-   "summary": "La préfecture de l'Hérault avait prévu le même dispositif de sécurité que les samedis précédents, ce 21 novembre, pour l'acte VI de la mobilisation. Malgré l'interdiction, un cortège de plusieurs milliers de personnes a rejoint le centre ville de Montpellier.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-du-21-novembre-le-cortege-est-arrive-jusqu-au-centre-ville-de-montpellier-malgre-l-interdiction-5382393?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-21T20:09",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-21T20:21",
-   "last_seen": "2026-11-23T01:52"
-  },
-  {
    "id": "4b87b26dab0a9686",
    "zone": "milano",
    "affects": [],
@@ -9022,42 +8860,6 @@
    "soon": false,
    "first_seen": "2026-11-23T22:01",
    "last_seen": "2026-11-24T05:58"
-  },
-  {
-   "id": "5b9ea91563eb6b82",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "In centinaia a Milano in corteo contro i data center",
-   "summary": "Obbediscono solo a legge del mercato e sono pericolo per ambiente e salute",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/21/in-centinaia-a-milano-in-corteo-contro-i-data-center_289abb4e-5af8-4c7d-ba9e-5bbb000c4c0d.html",
-   "published": "2026-11-21T17:49",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-21T20:21",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "b9bf35d5501f38c1",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Laval-MHSC. \"De l’agacement, de la déception\", \"on est vite rattrapé par la réalité\" : la \"colère froide\" de Zoumana Camara après la défaite en Mayenne",
-   "summary": "Le coach du MHSC, Zoumana Camara, n’a pas caché son \"agacement\" après la défaite concédée samedi 21 novembre à Laval (1-0). Le technicien a pointé de la \"suffisance\" chez ses joueurs et pourrait hausser le ton.",
-   "link": "https://www.midilibre.fr/2026/11/21/laval-mhsc-de-lagacement-de-la-deception-on-est-vite-rattrape-par-la-realite-la-colere-froide-de-zoumana-camara-apres-la-defaite-en-mayenne-13664704.php",
-   "published": "2026-11-21T17:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-21T20:21",
-   "last_seen": "2026-11-23T01:52"
   },
   {
    "id": "c915efe861552e83",
@@ -9132,96 +8934,6 @@
    "last_seen": "2026-11-23T22:01"
   },
   {
-   "id": "62da54cc58a1fa83",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Ambulanze bloccate nel traffico spengono le sirene: quando la manifestazione paralizza la città. Viabilità nel caos e tanti disagi",
-   "summary": "Firenze, 21 novembre 2026 – C’è un momento in cui il diritto di manifestare incontra quello, altrettanto legittimo, di attraversare la propria città. A Firenze, sempre più spesso, quel momento coincide con una mattinata di code, strade chiuse e automobilisti intrappolati. Non è una questione di ess…",
-   "link": "https://www.lanazione.it/firenze/cronaca/manifestazione-disagi-traffico-ambulanza-og6w0x6g",
-   "published": "2026-11-21T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-21T05:47",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "83d92c22d6e33d89",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tensioni in centro a Torino con il corteo contro guerra e carovita",
-   "summary": "I manifestanti hanno cercato di deviare da via Po, poco dopo la partenza",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/tensioni-in-centro-a-torino-con-il-corteo-contro-guerra-e-carovita_80940078-13b7-4f9e-bac7-18a62a9ec130.html",
-   "published": "2026-11-20T20:11",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T23:58",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "a0a4cc45fbebbf63",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo a Torino, bandiera israeliana con scritta 'Nazi'",
-   "summary": "Il vessillo imbrattato di nero in testa alla manifestazione",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/corteo-a-torino-bandiera-israeliana-con-scritta-nazi_f88af852-13fb-409e-b97a-3d320fb3673b.html",
-   "published": "2026-11-20T19:15",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T23:58",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "47a5a2adc6fcfcce",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Traffico nei pressi di Ponte al Pino: il 28 novembre apre la terza corsia. Ma per completare l’opera nuove chiusure e disagi",
-   "summary": "Firenze, 20 novembre 2026 – C’è aria di traffico in quella zona di Firenze rivoluzionata prima dai lavori della tramvia e poi da quelli per la sostituzione del Ponte al Pino . La creazione di una lunga tangente che comincia su via Luca Giordano e continua su viale Mannelli per arrivare in piazza Al…",
-   "link": "https://www.lanazione.it/firenze/cronaca/traffico-nei-pressi-di-ponte-al-pino-il-28-novembre-apre-la-terza-corsia-ma-per-completare-lopera-nuove-chiusure-e-disagi-gv4kzi53",
-   "published": "2026-11-20T17:09",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "c041d604a9ca53e1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A San Jacopino parcometri vandalizzati, spaccio e bivacchi: il quartiere torna in piazza per la sicurezza",
-   "summary": "Firenze, 20 novembre 2026 – Parcometri forzati per rubare gli spiccioli, bivacchi e spaccio di droga a cielo aperto. San Jacopino chiede per l’ennesima volta aiuto. Da troppi anni infatti il quartiere deve fare i conti con l’emergenza sicurezza. Per questo il battagliero comitato di zona non demord…",
-   "link": "https://www.lanazione.it/firenze/cronaca/a-san-jacopino-parcometri-vandalizzati-spaccio-e-bivacchi-il-quartiere-torna-in-piazza-per-la-sicurezza-w5wuaycp",
-   "published": "2026-11-20T16:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
    "id": "007a8a4554c638cb",
    "zone": "montpellier",
    "affects": [],
@@ -9274,114 +8986,6 @@
    "soon": false,
    "first_seen": "2026-11-20T18:01",
    "last_seen": "2026-11-24T05:58"
-  },
-  {
-   "id": "eb4dd1805b438ee8",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo a Torino, bruciata una gigantografia di Bernini e di Crosetto",
-   "summary": "Davanti ai cordoni delle forze dell'ordine sulla tangenziale",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/corteo-a-torino-bruciata-una-gigantografia-di-bernini-e-di-crosetto_3bffb311-fe52-409c-a816-7030bd7f0f07.html",
-   "published": "2026-11-20T15:01",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "5dad6fe11de92fca",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Collettivo Osa, 'cortei gremiti, ora appuntamento il 12 dicembre'",
-   "summary": "'Bruciamo simbolicamente le bollette alle stelle. Non ci rappresenta nessuno'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/collettivo-osa-cortei-gremiti-ora-appuntamento-il-12-dicembre_50455df0-4feb-400e-be5a-fd62efc69f6b.html",
-   "published": "2026-11-20T14:13",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "0f8b3db55cdbfaf8",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il corteo a Torino va verso la tangenziale, traffico bloccato",
-   "summary": "Gli organizzatori dello spezzone sociale: \"Siamo 30mila\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/il-corteo-a-torino-va-verso-la-tangenziale-traffico-bloccato_7673341c-2632-492a-b9ca-8c47396c84e0.html",
-   "published": "2026-11-20T13:52",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "3679e751b24564f8",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Finita l'occupazione liceali puliscono e lasciano fiori a scuola",
-   "summary": "Nel liceo Labriola del litorale romano",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/20/finita-loccupazione-liceali-puliscono-e-lasciano-fiori-a-scuola_574e3f65-a6f9-4aae-94af-a09ef6ade3f4.html",
-   "published": "2026-11-20T10:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "47a8d7772b70627a",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Viticulture : vives tensions entre les producteurs et les négociants en Languedoc-Roussillon",
-   "summary": "En pleine négociation interprofessionnelle sur le prix du vin, la colère des viticulteurs du Languedoc-Roussillon. Après un ultime rendez-vous cette semaine avec les négociants, aucun accord n’a pu être trouvé sur une augmentation du prix du vin dans les magasins.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/viticulture-vives-tensions-entre-les-producteurs-et-les-negociants-en-languedoc-roussillon-2856759?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-20T07:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-23T10:01"
-  },
-  {
-   "id": "d307430ccf0f02c9",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Coop 134, oltre la crisi. Dall’incontro in Prefettura: \"garanzie per i lavoratori\"",
-   "summary": "\"Ampia assicurazioni\" sul futuro occupazionale dei lavoratori e delle lavoratrici di Coop 134 . Allo stesso modo non dovrebbero esserci problemi sulla continuità del servizio che la Cooperativa svolgeva in ambito ambientale, e non solo. Quella emersa ieri in prefettura, al tavolo di crisi riunito p…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/coop-134-oltre-la-crisi-1ed2c432",
-   "published": "2026-11-20T06:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-20T09:42",
-   "last_seen": "2026-11-23T01:52"
   },
   {
    "id": "b130d9a6920361a5",
