@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-16T03:30",
+ "updated": "2026-12-16T14:47",
  "events": [
+  {
+   "id": "91d6812b0bce1bf9",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Il raid dal “Benzivendolo”. Devastato il distributore: \"Volevano i soldi in cassa\"",
+   "summary": "FIRENZE Alle sei e mezzo del mattino Andrea Di Salvo arriva in piazza Alberti per aprire il distributore e trova l’ufficio a soqquadro. La scrivania è spaccata, i cassetti sono stati rovesciati e anche gli oggetti che contenevano sono danneggiati. Il registratore di cassa è fuori uso e manca il com…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-raid-dal-benzivendolo-devastato-99493e14",
+   "published": "2026-12-16T05:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
   {
    "id": "f7ee648fca03c23e",
    "zone": "fr_national",
@@ -1510,12 +1528,174 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-16T03:29",
+   "published": "2026-12-16T14:45",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "2c794b956ed9cd68",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Hommage à Ginette Kolinka : sa famille sera bien présente, Emmanuel Macron en appelle à la \"décence\" du RN",
+   "summary": "La famille de Ginette Kolinka, décédée mercredi dernier à 101 ans, sera bien présente à l'hommage national de jeudi, indiquent des proches à franceinfo. Plusieurs d'entre eux ont dénoncé la présence annoncée de représentants du Rassemblement national. Emmanuel Macron appelle à \"l'esprit de décence\".",
+   "link": "https://www.ici.fr/infos/societe/hommage-national-a-ginette-kolinka-sa-famille-envisage-de-ne-pas-venir-en-cas-de-presence-du-rassemblement-national-4142980?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-16T14:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "e79d10756b9c73db",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Avete tradito la Lombardia”. Opposizioni bloccano la seduta al Pirellone per protestare contro i tagli del governo Meloni",
+   "summary": "“ Avete tradito la Lombardia ”. Con uno striscione e vari cartelli i consiglieri di opposizione in Consiglio regionale della Lombardia – Pd, M5a, Avs, Patto civico e Italia viva – hanno occupato il centro dell’Aula. A fianco della scritta erano riportati i simboli sbiaditi e stropicciati di Fratell…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/16/tagli-governo-meloni-lombardia-pirellone-notizie/8604615/",
+   "published": "2026-12-16T13:52",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "c086b41e90b7d1b1",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Precipita con l'auto nel canale a Rimini, 67enne salvato da una barca",
+   "summary": "Rimini, 16 dicembre 2026 – Momenti di paura nella mattinata di mercoledì al porto di Rimini, dove un’auto con a bordo un uomo di 67 anni è finita nelle acque del canale. L’allarme è scattato attorno alle 9.30 , sotto gli occhi delle persone che in quel momento si trovavano in piazzale Boscovich . S…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/auto-canale-barca-i4sjhoqm",
+   "published": "2026-12-16T10:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "051093bfdbe3ec29",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestation du 19 décembre : la CGT a déclaré un parcours le 19 décembre à Paris, mais n’a pas décidé si elle défilera",
+   "summary": "Très viral sur les réseaux sociaux, l’appel à manifester samedi 19 décembre n’est pas partagé par tous les syndicats, la CFDT et FO restent en retrait.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/16/manifestation-du-19-decembre-la-cgt-de-paris-a-declare-un-parcours-de-manifestation-entre-la-place-de-la-republique-et-de-la-nation_6822171_3224.html",
+   "published": "2026-12-16T10:15",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "e97c76a503dd0913",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Vous êtes des incapables !\" : les seniors de cette commune enragent car ils n’ont pas reçu leur colis de Noël",
+   "summary": "À Arzon, dans le Morbihan, la distribution des colis de Noël aux plus de 75 ans a suscité une vive polémique. Seuls 200 des 600 bénéficiaires ont reçu leur paquet, faute d’inscription préalable. Face à la colère des...",
+   "link": "https://www.midilibre.fr/2026/12/16/vous-etes-des-incapables-les-seniors-de-cette-commune-enragent-car-ils-nont-pas-recu-leur-colis-de-noel-13705892.php",
+   "published": "2026-12-16T09:42",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "a9254befbfceaeec",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Ostréiculteurs de l'étang de Thau : \"Y'en a qui vont couler, ils attendaient Noël pour se refaire, mais là, c'est cuit\"",
+   "summary": "Les ostréiculteurs de l'étang de Thau se sont rassemblés ce mardi à Mèze (Hérault) au moment où la préfecture annonçait le maintien de l'interdiction de vente des coquillages à cause de la présence d'alexandrium. Dégustation, colère et inquiétude à l'approche des fêtes de fin d'année.",
+   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/ostreiculteurs-de-l-etang-de-thau-y-en-a-qui-vont-couler-ils-attendaient-noel-pour-se-refaire-mais-la-c-est-cuit-9335513?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-16T09:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "d0c5eafd5880dd95",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mort de Ginette Kolinka : le RN confirme sa venue jeudi à l’hommage national, Emmanuel Macron appelle à \"l’esprit de décence\"",
+   "summary": "Marine Le Pen a confirmé mardi la présence du Rassemblement national jeudi aux Invalides pour l’hommage national à Ginette Kolinka, rescapée d’Auschwitz décédée à 101 ans, malgré l’opposition de sa famille. Emmanuel...",
+   "link": "https://www.midilibre.fr/2026/12/16/mort-de-ginette-kolinka-le-rn-confirme-sa-venue-jeudi-a-lhommage-national-emmanuel-macron-appelle-a-lesprit-de-decence-13705888.php",
+   "published": "2026-12-16T07:33",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "09bdb3a61a65ea38",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Protesta contro il taglio degli alberi: \"Fermiamo i 22 abbattimenti\"",
+   "summary": "La passeggiata alla scoperta dei futuri interventi di riqualificazione del centro cittadino, effettuata domenica scorsa come prima tappa del percorso partecipativo per i lavori, evidentemente non ha convinto tutti. Sicuramente non ha convinto gli esponenti del Comitato Tutela Alberi Sesto che polem…",
+   "link": "https://www.lanazione.it/firenze/cronaca/protesta-contro-il-taglio-degli-f1ad9fff",
+   "published": "2026-12-16T05:15",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "83783d01176d0678",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "I Re Magi tornano a mettersi in cammino nel cuore di Rimini",
+   "summary": "Il Ponte di Tiberio , la luce della sera e una stella da seguire fino al Duomo. Il 6 gennaio Rimini tornerà a mettersi in cammino con i Re Magi: alle 17, dalla piazza sull’Acqua, partirà la quarta edizione del corteo dell’Epifania , intitolato quest’anno Una stella nella notte. Una parata tra music…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-re-magi-tornano-a-e3fa19f2",
+   "published": "2026-12-16T04:26",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T14:45",
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -1551,7 +1731,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "622db5c340ab213e",
@@ -1569,7 +1749,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "7e22d732994f4531",
@@ -1587,7 +1767,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "4a19370186bc353b",
@@ -1659,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "1b84a2c549271d60",
@@ -1695,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "7922d2a8bbada27b",
@@ -1713,7 +1893,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "44a3493a395e438d",
@@ -1731,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "041de44916380beb",
@@ -3099,7 +3279,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-16T03:29"
+   "last_seen": "2026-12-16T14:45"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -7908,42 +8088,6 @@
    "last_seen": "2026-11-26T11:28"
   },
   {
-   "id": "7b1a642182a00bdb",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Blocage de plateformes, actions en magasin : des agriculteurs dénoncent les prix imposés par la grande distribution",
-   "summary": "Alors que les négociations commerciales vont débuter, plusieurs syndicats agricoles organisent des actions ce mercredi dans plusieurs régions, contre les \"prix bas\" imposés par la grande distribution. La Coordination rurale bloque depuis mardi des plateformes E.Leclerc dans l'Aude et dans l'Allier.",
-   "link": "https://www.ici.fr/infos/agriculture-peche/blocage-de-plateformes-actions-en-magasin-des-agriculteurs-denoncent-les-prix-imposes-par-la-grande-distribution-9668762?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-25T10:52",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-25T10:01"
-  },
-  {
-   "id": "4c3347356cf345fd",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Le trafic des trains Eurostar entre Londres et Paris fortement perturbé dans les deux sens en raison d'une \"grève imprévue\"",
-   "summary": "La société ferroviaire \"présente ses excuses aux clients pour les désagréments occasionnés\".",
-   "link": "https://www.franceinfo.fr/economie/transports/le-trafic-des-trains-eurostar-entre-londres-et-paris-fortement-perturbe-en-raison-d-une-greve-imprevue_8299053.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-25T10:48",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-25T10:01"
-  },
-  {
    "id": "00e5746565d0c667",
    "zone": "montpellier",
    "affects": [],
@@ -7978,24 +8122,6 @@
    "soon": false,
    "first_seen": "2026-11-25T10:01",
    "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "4aef47171574e273",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation lycéenne : l’inspection générale de l’éducation nationale livre une première analyse du mouvement et formule des recommandations pour sortir de la…",
-   "summary": "Après plusieurs semaines de vives confrontations politiques sur la nature et les ressorts du mouvement, les inspecteurs ont remis, mardi, au ministre Edouard Geffray un rapport sur l’évolution de la mobilisation, le rôle des élèves, des parents et du personnel, ainsi que sur les attentes de provise…",
-   "link": "https://www.lemonde.fr/education/article/2026/11/25/mobilisation-lyceenne-l-inspection-generale-de-l-education-nationale-livre-une-premiere-analyse-du-mouvement-et-formule-des-recommandations-pour-sortir-de-la-crise_6815037_1473685.html",
-   "published": "2026-11-25T05:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-25T10:01"
   },
   {
    "id": "3898ffd4b0852fcf",
@@ -8068,24 +8194,6 @@
    "soon": false,
    "first_seen": "2026-11-25T10:01",
    "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "4d775d13c7df461e",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"On va nettoyer les rues\", \"deux claques et au lit\" : quand Hugues Moutouh, \"le préfet bulldozer\" de l’Hérault, alignait formules-choc et décisions contestées",
-   "summary": "Hugues Moutouh est accusé d’avoir transmis des informations confidentielles au Rassemblement National et dénonce un \"lynchage médiatique\". Quand il était préfet de l’Hérault, il s’était distingué par des déclarations...",
-   "link": "https://www.midilibre.fr/2026/11/24/on-va-nettoyer-les-rues-deux-claques-et-au-lit-quand-hugues-moutouh-le-prefet-bulldozer-de-lherault-alignait-formules-choc-et-decisions-contestees-13667307.php",
-   "published": "2026-11-24T18:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-25T10:01"
   },
   {
    "id": "2b1867338eb82500",
@@ -8322,24 +8430,6 @@
    "last_seen": "2026-11-26T02:33"
   },
   {
-   "id": "c96285a1acca87c7",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Fin du blocage sur le campus Paul-Valéry, des taux inquiétants de Pfas dans le sang à Salindres, la plus vieille image de la ville de Sète… l’essentiel de l’ac…",
-   "summary": "Chaque soir à 20 h 30, retrouvez les 5 informations régionales de la journée qu’il ne fallait pas rater.",
-   "link": "https://www.midilibre.fr/2026/11/23/fin-du-blocage-sur-le-campus-paul-valery-des-taux-inquietants-de-pfas-dans-le-sang-a-salindres-la-plus-vieille-image-de-la-ville-de-sete-lessentiel-de-13667606.php",
-   "published": "2026-11-23T20:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-23T22:01",
-   "last_seen": "2026-11-25T10:01"
-  },
-  {
    "id": "70a3cb025f805a55",
    "zone": "montpellier",
    "affects": [],
@@ -8392,24 +8482,6 @@
    "soon": false,
    "first_seen": "2026-11-23T22:01",
    "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "b130d9a6920361a5",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "libertas",
-   "source": "Libertas.sm",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Al via il Processo per il killer dei cani, Apas organizza sit-in davanti al tribunale",
-   "summary": "Oggi dalle 14 e 30 presidio pacifico. APAS: “Basta veleno, è tempo di giustizia” SAN MARINO – Si apre oggi, L'articolo Al via il Processo per il killer dei cani, Apas organizza sit-in davanti al tribunale proviene da libertas .",
-   "link": "https://www.libertas.sm/al-via-il-processo-per-il-killer-dei-cani-apas-organizza-sit-in-davanti-al-tribunale/",
-   "published": "2026-11-16T09:20",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-16T16:43",
-   "last_seen": "2026-11-25T10:01"
   }
  ]
 }
