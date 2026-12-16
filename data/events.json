@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-16T14:47",
+ "updated": "2026-12-16T22:28",
  "events": [
+  {
+   "id": "f6c24500d67bd263",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation lycéenne : la région Ile-de-France suspend une aide à la ville de Saint-Denis",
+   "summary": "La majorité de droite de la région suspend une subvention à la commune de Saint-Denis - Pierrefitte. Elle reproche au maire La France insoumise Bally Bagayoko des propos qui auraient semblé légitimer la violence lors du mouvement lycéen, ce dont il s’était défendu.",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/16/mobilisation-lyceenne-la-region-ile-de-france-suspend-une-aide-a-la-ville-de-saint-denis_6822277_823448.html",
+   "published": "2026-12-16T21:18",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "a3812f67f4c89a27",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Papa Leone XIV chiama il presidente israeliano Herzog: “Preoccupazione per la situazione a Gaza e per le violenze in Cisgiordania”",
+   "summary": "Non solo una chiamata di cortesia, a pochi giorni dalla conclusione di Hanukkah e a ridosso delle festività natalizie. Ma un colloquio in cui è stata espressa preoccupazione per la drammatica situazione umanitaria nella Striscia di Gaza e per le ripetute violenze dei coloni israeliani contro le com…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/16/papa-leone-xiv-herzog-gaza-cisgiordania-notizie/8605006/",
+   "published": "2026-12-16T17:31",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
   {
    "id": "91d6812b0bce1bf9",
    "zone": "firenze",
@@ -17,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "f7ee648fca03c23e",
@@ -1356,24 +1392,6 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
-   "id": "e1cdbd9ff25bd478",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_tos",
-   "source": "ANSA 托斯卡纳",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Violenza sulle donne, installazione in piazza Duomo a Firenze",
-   "summary": "Scultura di Anna Izzo resterà fino al 30 novembre",
-   "link": "https://www.ansa.it/toscana/notizie/2026/11/25/violenza-sulle-donne-installazione-in-piazza-duomo-a-firenze_a9089ded-e942-4030-ac97-8f3f586f25d2.html",
-   "published": "2026-11-25T19:55",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-25T19:54"
-  },
-  {
    "id": "fcc3e57aa698be93",
    "zone": "montpellier",
    "affects": [],
@@ -1500,22 +1518,22 @@
    "last_seen": "2026-11-26T02:33"
   },
   {
-   "id": "e08b1d44d559aadb",
-   "zone": "rimini",
+   "id": "aa5e282c6bb11dbe",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
    "kind": "protest",
-   "severity": "high",
-   "title": "Paura in centro storico: prima la rissa in piazza Malatesta, poi la spaccata contro il Nuovo Caffè Turismo",
-   "summary": "Rimini, 23 novembre 2026 – La spaccata nel cuore della notte , in piazza Tre Martiri. E, alcune ore prima, una rissa tra ragazzi in piazza Malatesta. Sabato pomeriggio i l centro storico di Rimini si è acceso con lo spettacolo delle luminarie, preceduto dalla camminata contro la violenza sulle donn…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/rissa-e-spaccata-in-centro-storico-s9vcmlkr",
-   "published": "2026-11-23T01:00",
+   "severity": "medium",
+   "title": "Le Paris Saint-Germain et le Paris FC, respectivement vainqueurs de la Juventus et du Servette, se qualifient pour les barrages de la Ligue des champions fémin…",
+   "summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1)) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0).",
+   "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-16T22:57",
    "dates": "",
-   "national": false,
+   "national": true,
    "soon": false,
-   "first_seen": "2026-11-23T01:52",
-   "last_seen": "2026-11-25T19:54"
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1528,12 +1546,102 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-16T14:45",
+   "published": "2026-12-16T22:27",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "39c24ba8daee3726",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "France Télévisions : malgré un budget bouclé in extremis, les personnels sont appelés à se mettre en grève jeudi 17 décembre",
+   "summary": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros des concours publics. Le groupe table sur 170 millions d’euros d’économies.",
+   "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
+   "published": "2026-12-16T21:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "36128154779c7360",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Votre épargne salariale bientôt déblocable ? Cette proposition de loi pourrait tout changer dès le début d’année",
+   "summary": "L’Assemblée nationale a adopté, le 15 décembre, une proposition de loi \"visant au renforcement de l’attractivité de l’épargne salariale et à la mise en œuvre d’une procédure de déblocage exceptionnelle\". Voici...",
+   "link": "https://www.midilibre.fr/2026/12/16/votre-epargne-salariale-bientot-deblocable-cette-proposition-de-loi-pourrait-tout-changer-des-le-debut-dannee-13706991.php",
+   "published": "2026-12-16T20:06",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "73ce863f2bfed8b5",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“No al condono, no al Salva Milano”. La veglia di protesta della rete dei comitati davanti alla Prefettura di Milano",
+   "summary": "Una veglia di protesta davanti alla Prefettura. I protagonisti sono gli attivisti della Rete dei comitati della città di Milano che questa sera hanno acceso le candele e srotolato degli striscioni nella sede locale del governo. “No al condono , no al salva Milano”, la scritta sullo striscione. “Sia…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/16/salva-milano-veglia-protesta-prefettura-notizie/8605094/",
+   "published": "2026-12-16T18:17",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "1cc259dbf45fa52a",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Milano torna dopo 7 anni il concerto in piazza Duomo",
+   "summary": "Rose Villain, Rkomi e tanti altri, capienza massima di 20mila persone",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/16/a-milano-torna-dopo-7-anni-il-concerto-di-capodanno-in-piazza-duomo_79226af7-c44d-4ec8-8ccb-da06f6c91b54.html",
+   "published": "2026-12-16T16:44",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
+  },
+  {
+   "id": "d02e71761c9b0594",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : Laurent Nuñez s'attend à une journée \"à haut risque\" et réclame un \"dispositif robuste\"",
+   "summary": "Laurent Nuñez a demandé mardi aux préfets d'être \"très réactifs\" lors de la mobilisation du 19 décembre, selon un télégramme consulté ce mercredi par franceinfo. Il réclame un dispositif \"robuste\" alors que la journée est présentée comme pouvant avoir la même ampleur que celle du 17 octobre.",
+   "link": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-laurent-nunez-s-attend-a-une-journee-a-haut-risque-et-reclame-un-dispositif-robuste-6298760?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-16T16:38",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "2c794b956ed9cd68",
@@ -1570,6 +1678,24 @@
    "soon": false,
    "first_seen": "2026-12-16T14:45",
    "last_seen": "2026-12-16T14:45"
+  },
+  {
+   "id": "33515c86ab757625",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Precipita con l'auto nel canale a Rimini, 67enne salvato da una barca / Video",
+   "summary": "Rimini, 16 dicembre 2026 – Momenti di paura nella mattinata di mercoledì al porto di Rimini, dove un’auto con a bordo un uomo di 67 anni è finita nelle acque del canale. L’allarme è scattato attorno alle 9.30 , sotto gli occhi delle persone che in quel momento si trovavano in piazzale Boscovich . S…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/auto-canale-barca-i4sjhoqm",
+   "published": "2026-12-16T10:24",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -1623,7 +1749,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "a9254befbfceaeec",
@@ -1641,7 +1767,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -1659,7 +1785,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "09bdb3a61a65ea38",
@@ -1677,7 +1803,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "83783d01176d0678",
@@ -1695,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -1731,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "622db5c340ab213e",
@@ -1749,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "7e22d732994f4531",
@@ -1767,7 +1893,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "4a19370186bc353b",
@@ -1875,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "7922d2a8bbada27b",
@@ -1893,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "44a3493a395e438d",
@@ -1911,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "041de44916380beb",
@@ -3279,7 +3405,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-16T14:45"
+   "last_seen": "2026-12-16T22:26"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -7998,24 +8124,6 @@
    "last_seen": "2026-11-26T02:33"
   },
   {
-   "id": "3e1e13a41d2516b4",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève surprise à Eurostar, \"d'importantes perturbations\" ce mercredi entre Londres et Paris selon la compagnie",
-   "summary": "Eurostar prévient qu'à cause d'une \"grève imprévue\", la circulation de ses trains subit \"d'importantes perturbations\" ce mercredi 25 novembre entre Londres et Paris. Elle propose aux voyageurs concernés d'échanger gratuitement leur billet.",
-   "link": "https://www.ici.fr/hauts-de-france/pas-de-calais-62/greve-surprise-a-eurostar-d-importantes-perturbations-ce-mercredi-entre-londres-et-paris-selon-la-compagnie-3078735?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-25T15:23",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-25T19:54"
-  },
-  {
    "id": "13d00576d962c69d",
    "zone": "fr_national",
    "affects": [],
@@ -8356,60 +8464,6 @@
    "soon": false,
    "first_seen": "2026-11-24T05:58",
    "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "e740b7915142c7b9",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Variante Grassina aggiornamenti e nuove risorse sul secondo lotto",
-   "summary": "BAGNO A RIPOLI In arrivo nuove risorse per arrivare al traguardo finale del completamento della Variante di Grassina . La Città metropolitana ha aggiornato il proprio bilancio per far fronte all’aumento dei costi del secondo lotto, quello che collegherà Capannuccia alle Mortinete, attraversando Bag…",
-   "link": "https://www.lanazione.it/firenze/cronaca/variante-grassina-aggiornamenti-e-nuove-56b3d59b",
-   "published": "2026-11-24T04:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-25T19:54"
-  },
-  {
-   "id": "23386f5fb6994f5b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Il Chianti è la terra dell’olio ‘sapiens’. Tra convegni e gare",
-   "summary": "SAN CASCIANO Tre Comuni del Chianti, San Casciano, Barberino Tavarnelle e Greve in Chianti ospitano \"Olio Sapiens. L’evoluzione dell’olio\" , ovvero una rassegna che mette al centro uno dei prodotti simbolo del territorio e il lavoro degli olivicoltori. Il programma coinvolge teatri, palazzi storici…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-chianti-e-la-terra-d774d3ae",
-   "published": "2026-11-24T04:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-25T19:54"
-  },
-  {
-   "id": "1d1d9afd1bbffaa9",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Faentina, servizio inaccettabile\". Triberti si arrabbia e scrive a Rfi",
-   "summary": "MARRADI Stavolta il sindaco di Marradi Tommaso Triberti ha deciso di mettere nero su bianco il disappunto e la grave preoccupazione per lo stato dei servizi ferroviari in Mugello . E ha scritto due lettere, una indirizzata a Rfi, l’altra a Trenitalia, e inviate per conoscenza anche all’assessore re…",
-   "link": "https://www.lanazione.it/firenze/cronaca/faentina-servizio-inaccettabile-triberti-0ebb0de3",
-   "published": "2026-11-24T04:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-25T19:54"
   },
   {
    "id": "89ce3dfd7120af4d",
