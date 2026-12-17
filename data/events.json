@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-17T02:40",
+ "updated": "2026-12-17T08:53",
  "events": [
+  {
+   "id": "80d762f21691ae09",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisations sociales : la Ligue des droits de l’homme tente de faire le difficile recensement des victimes de violences policières",
+   "summary": "La LDH a recueilli 431 témoignages de personnes disant avoir subi ou constaté des comportements problématiques des forces de l’ordre depuis le début du mouvement lycéen. Elle a aussi cherché à montrer des dimensions plus rarement mises en avant de la relation police-population, comme les propos ins…",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/17/violences-policieres-la-ligue-des-droits-de-l-homme-tente-de-faire-le-difficile-recensement-des-blesses-des-mobilisations-sociales_6822507_3224.html",
+   "published": "2026-12-17T07:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T08:52",
+   "last_seen": "2026-12-17T08:52"
+  },
   {
    "id": "d9e783a8602564b7",
    "zone": "fr_national",
@@ -89,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "f7ee648fca03c23e",
@@ -1474,12 +1492,84 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-17T02:39",
+   "published": "2026-12-17T08:52",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
+  },
+  {
+   "id": "c3d1222a1d0826c1",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Petitti: \"Ci sono 40mila donne senza lavoro nel nostro territorio\"",
+   "summary": "\"Sono oltre 40mila le donne nella provincia di Rimini che non lavorano e non cercano occupazione\". Questo il dato che presenta la consigliera regionale del Pd, Emma Petitti. Un numero che fa riflettere. La consigliera presenta i dati emersi nel Gender Policy Report 2026 , presentato dall’Inapp (Ist…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/petitti-ci-sono-40mila-donne-3ffe3984",
+   "published": "2026-12-17T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-17T08:52",
+   "last_seen": "2026-12-17T08:52"
+  },
+  {
+   "id": "250127e223f6497b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il parcheggio ‘fantasma’. Protestano i residenti: \"Aprite l’area di sosta\"",
+   "summary": "SESTO Le case sono terminate e abitate da tempo ma il parcheggio previsto nel progetto è invece ancora chiuso, con disagi quotidiani per chi abita in zona. La vicenda avviene in viale XX Settembre , area densamente abitata con la presenza di grandi condomini: \"Questa zona – racconta proprio una fam…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-parcheggio-fantasma-protestano-i-1c6448a2",
+   "published": "2026-12-17T05:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-17T08:52",
+   "last_seen": "2026-12-17T08:52"
+  },
+  {
+   "id": "0b068e7e5818e387",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Concerie, è alta tensione. Sindacati sulle barricate: \"Zero margini di trattativa\"",
+   "summary": "SANTA CROCE (Pisa) All’orizzonte ci sono picchetti, sciopero e blocco degli straordinari . La protesta dei lavoratori della concia non arretra e il rinnovo del contratto nazionale resta lontano. È muro contro muro. Una vertenza che in Toscana coinvolge oltre 5mila lavoratori, concentrati quasi inte…",
+   "link": "https://www.lanazione.it/firenze/cronaca/concerie-e-alta-tensione-sindacati-d38b736d",
+   "published": "2026-12-17T04:27",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-17T08:52",
+   "last_seen": "2026-12-17T08:52"
+  },
+  {
+   "id": "96e5d54a1023080a",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Alessandro Baricco al Galli. Tutto esaurito in 27 minuti per la prima di ‘Waterloo live #1’",
+   "summary": "Sono bastati appena 27 minuti per lasciare il teatro Galli senza un posto libero. Le prenotazioni gratuite per Waterloo live #1 , la prima versione dal vivo della nuova opera di Alessandro Baricco , aperte ieri mattina alle 10, sono andate sold out in poco meno di mezz’ora. L’appuntamento è fissato…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/alessandro-baricco-al-galli-tutto-13c54d01",
+   "published": "2026-12-17T04:20",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-17T08:52",
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "4854c43772312693",
@@ -1497,7 +1587,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T02:39",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "aa5e282c6bb11dbe",
@@ -1551,7 +1641,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "73ce863f2bfed8b5",
@@ -1587,7 +1677,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "d02e71761c9b0594",
@@ -1659,7 +1749,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -1713,7 +1803,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "a9254befbfceaeec",
@@ -1731,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -1749,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "09bdb3a61a65ea38",
@@ -1767,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "83783d01176d0678",
@@ -1785,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -1821,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "622db5c340ab213e",
@@ -1839,7 +1929,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "7e22d732994f4531",
@@ -1857,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "4a19370186bc353b",
@@ -3369,7 +3459,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-17T02:39"
+   "last_seen": "2026-12-17T08:52"
   },
   {
    "id": "07fb5dd47b54bdaf",
