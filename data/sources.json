@@ -1,20 +1,11 @@
 [
  {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 751,
-  "error": ""
- },
- {
   "id": "smrtv",
   "name": "San Marino RTV",
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 802,
+  "ms": 456,
   "error": ""
  },
  {
@@ -23,25 +14,7 @@
   "ok": true,
   "items": 90,
   "kept": 5,
-  "ms": 1308,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 1,
-  "ms": 786,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 43,
-  "kept": 0,
-  "ms": 1572,
+  "ms": 860,
   "error": ""
  },
  {
@@ -50,16 +23,25 @@
   "ok": true,
   "items": 100,
   "kept": 6,
-  "ms": 1599,
+  "ms": 918,
   "error": ""
  },
  {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
   "ok": true,
-  "items": 56,
+  "items": 40,
   "kept": 1,
-  "ms": 1609,
+  "ms": 461,
+  "error": ""
+ },
+ {
+  "id": "libertas",
+  "name": "Libertas.sm",
+  "ok": true,
+  "items": 100,
+  "kept": 1,
+  "ms": 937,
   "error": ""
  },
  {
@@ -68,7 +50,34 @@
   "ok": true,
   "items": 27,
   "kept": 0,
-  "ms": 1611,
+  "ms": 948,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 56,
+  "kept": 1,
+  "ms": 954,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 43,
+  "kept": 0,
+  "ms": 957,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 43,
+  "kept": 1,
+  "ms": 43,
   "error": ""
  },
  {
@@ -77,61 +86,16 @@
   "ok": true,
   "items": 16,
   "kept": 2,
-  "ms": 106,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 44,
-  "kept": 0,
-  "ms": 251,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 3,
-  "ms": 1112,
+  "ms": 145,
   "error": ""
  },
  {
   "id": "franceinfo",
   "name": "franceinfo",
   "ok": true,
-  "items": 25,
-  "kept": 2,
-  "ms": 601,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
+  "items": 27,
   "kept": 1,
-  "ms": 992,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 141,
-  "kept": 0,
-  "ms": 1136,
-  "error": ""
- },
- {
-  "id": "cgt",
-  "name": "CGT 全国工会",
-  "ok": true,
-  "items": 10,
-  "kept": 1,
-  "ms": 1472,
+  "ms": 282,
   "error": ""
  },
  {
@@ -140,7 +104,43 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 1518,
+  "ms": 298,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 506,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 142,
+  "kept": 0,
+  "ms": 602,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 4,
+  "ms": 919,
+  "error": ""
+ },
+ {
+  "id": "cgt",
+  "name": "CGT 全国工会",
+  "ok": true,
+  "items": 10,
+  "kept": 1,
+  "ms": 1075,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 83195,
+  "ms": 83191,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
