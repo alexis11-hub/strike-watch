@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-16T22:28",
+ "updated": "2026-12-17T02:40",
  "events": [
+  {
+   "id": "d9e783a8602564b7",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "La Région Île-de-France suspend une subvention de 100 000 euros à la commune de Saint-Denis après des propos du maire Bally Bagayoko pendant la mobilisation ly…",
+   "summary": "La majorité de droite de la Région reproche à l'élu LFI des propos qui auraient semblé légitimer la violence lors du mouvement lycéen, ce dont il s'était défendu.",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/la-region-ile-de-france-suspend-une-subvention-de-100-000-euros-a-la-commune-de-saint-denis-apres-des-propos-du-maire-lfi-bally-bagayoko-pendant-la-mobilisation-lyceenne_8332635.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-17T00:06",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T02:39",
+   "last_seen": "2026-12-17T02:39"
+  },
   {
    "id": "f6c24500d67bd263",
    "zone": "fr_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "a3812f67f4c89a27",
@@ -35,7 +53,25 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
+  },
+  {
+   "id": "bad32b189cc77b02",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : le ministre de l'Intérieur demande aux préfets d'être \"très réactifs\" lors de cette journée \"à haut risque\"",
+   "summary": "Dans un télégramme envoyé mardi aux préfets, Laurent Nuñez s'inquiète des risques de pillages, de dégradations des bâtiments publics et de blocages des axes de circulation.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-ministre-de-l-interieur-demande-aux-prefets-d-etre-tres-reactifs-face-a-une-journee-a-haut-risque_8331915.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-16T16:34",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T02:39",
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "91d6812b0bce1bf9",
@@ -53,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "f7ee648fca03c23e",
@@ -1356,24 +1392,6 @@
    "last_seen": "2026-11-26T20:25"
   },
   {
-   "id": "5928bcae486fd303",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Decine di migliaia di persone in piazza in Spagna contro la violenza di genere",
-   "summary": "Manifestazioni da Madrid a Barcellona, a Valencia e Siviglia. A Murcia un'altra vittima",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/11/25/decine-di-migliaia-di-persone-in-piazza-in-spagna-contro-la-violenza-di-genere_705ac19d-b234-414d-89e7-5c17017a1c47.html",
-   "published": "2026-11-25T21:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T02:33",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
    "id": "aa72cfe56a8b734b",
    "zone": "firenze",
    "affects": [],
@@ -1410,24 +1428,6 @@
    "last_seen": "2026-11-27T03:00"
   },
   {
-   "id": "b9653b62a6827313",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Très peu d'enseignants accusés de complicité dans des violences en marge des mobilisations lycéennes, révèle un document interne du gouvernement",
-   "summary": "Ce document, consulté par franceinfo, liste une dizaine de cas de personnels accusés de complicité, mais seulement quelques-uns aboutissent à des poursuites judiciaires.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/tres-peu-d-enseignants-accuses-de-complicite-dans-des-violences-en-marge-des-mobilisations-lyceennes-revele-un-document-interne-du-gouvernement_8299731.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-25T14:43",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
    "id": "8e1e5e964e6d2e01",
    "zone": "rimini",
    "affects": [],
@@ -1444,24 +1444,6 @@
    "soon": false,
    "first_seen": "2026-11-25T10:01",
    "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "76c9c0ae2670ee2a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scuola devastata dai vandali, torna la dad: istituto inagibile, via alle lezioni a distanza",
-   "summary": "Firenze, 24 novembre 2026 – Il ritorno alla didattica a distanza, l'incubo dei mesi del Covid, questa volta non è legato a un'emergenza sanitaria ma…. ad una scuola devastata. Ebbene sì: i vandali che nottetempo hanno sfregiato l’Iis Galilei anche con scritte razziste e omofobe hanno costretto l’is…",
-   "link": "https://www.lanazione.it/firenze/cronaca/scuola-devastata-dai-vandali-torna-la-dad-istituto-inagibile-via-alle-lezioni-a-distanza-eg7v3zix",
-   "published": "2026-11-24T12:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-26T02:33"
   },
   {
    "id": "5fbb629af771ef56",
@@ -1482,60 +1464,6 @@
    "last_seen": "2026-11-27T03:00"
   },
   {
-   "id": "b0f2f89dc615b0b8",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Il preside finito nel mirino: \"Quelle scritte fanno orrore. Chiarire subito la matrice\"",
-   "summary": "\"Le scritte fanno orrore. Ma non colpiscono me personalmente: colpiscono un’intera comunità scolastica e il suo territorio\". Alessandro Giorni, dirigente dell’Iis Galilei, commenta così quanto accaduto nella sua scuola di via di Scandicci, devastata da un’incursione notturna durante la quale sono c…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-preside-finito-nel-mirino-9c99d925",
-   "published": "2026-11-24T06:05",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "40d6a0eb8bed6163",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Il film su Giulia. Biglietti gratis per i più giovani al cinema Everest",
-   "summary": "Tra le tante iniziative portate avanti dall’associazione Plantula Aps , ce n’è una dedicata alla \" Giornata internazionale per l’eliminazione della violenza contro le donne \". In sostanza, sono stati messi a disposizione di ragazze e ragazzi tra i 14 e i 18 anni nei giorni di sabato 28 novembre all…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-film-su-giulia-biglietti-4e5a72d7",
-   "published": "2026-11-24T05:37",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "aa5e282c6bb11dbe",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le Paris Saint-Germain et le Paris FC, respectivement vainqueurs de la Juventus et du Servette, se qualifient pour les barrages de la Ligue des champions fémin…",
-   "summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1)) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0).",
-   "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-16T22:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
-  },
-  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1546,12 +1474,48 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-16T22:27",
+   "published": "2026-12-17T02:39",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
+  },
+  {
+   "id": "4854c43772312693",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La Caritas vende il palazzo, ora gli orafi sono sotto sfratto. “Qui dal 3 novembre 1966”",
+   "summary": "Firenze, 17 dicembre 2026 – “Sono qui dal 3 novembre del ’66 , dal giorno prima dell’alluvione. Sono sessant’anni che il mio laboratorio è in questo palazzo”. Luciano continua a lavorare senza alzare la testa mentre racconta una vita passata al suo tavolo, orafo di una generazione che assembla e in…",
+   "link": "https://www.lanazione.it/firenze/cronaca/caritas-sfratto-orafi-p093li93",
+   "published": "2026-12-17T00:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-17T02:39",
+   "last_seen": "2026-12-17T02:39"
+  },
+  {
+   "id": "aa5e282c6bb11dbe",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le Paris Saint-Germain et le Paris FC, respectivement vainqueurs de la Juventus et du Servette, se qualifient pour les barrages de la Ligue des champions fémin…",
+   "summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0).",
+   "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-16T22:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-16T22:26",
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "39c24ba8daee3726",
@@ -1562,14 +1526,14 @@
    "kind": "strike",
    "severity": "medium",
    "title": "France Télévisions : malgré un budget bouclé in extremis, les personnels sont appelés à se mettre en grève jeudi 17 décembre",
-   "summary": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros des concours publics. Le groupe table sur 170 millions d’euros d’économies.",
+   "summary": "Le conseil d’administration de l’entreprise dirigée par Delphine Ernotte devrait approuver le budget pour 2027, qui acte la baisse de 47 millions d’euros de la dotation de l’Etat. Le groupe table sur 170 millions d’euros d’économies.",
    "link": "https://www.lemonde.fr/actualite-medias/article/2026/12/16/france-televisions-malgre-un-budget-boucle-in-extremis-les-personnels-sont-appeles-a-se-mettre-en-greve-jeudi-17-decembre_6822274_3236.html",
    "published": "2026-12-16T21:00",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "36128154779c7360",
@@ -1587,7 +1551,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "73ce863f2bfed8b5",
@@ -1605,7 +1569,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "1cc259dbf45fa52a",
@@ -1623,7 +1587,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "d02e71761c9b0594",
@@ -1641,7 +1605,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "2c794b956ed9cd68",
@@ -1695,7 +1659,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -1749,7 +1713,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "a9254befbfceaeec",
@@ -1767,7 +1731,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -1785,7 +1749,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "09bdb3a61a65ea38",
@@ -1803,7 +1767,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "83783d01176d0678",
@@ -1821,7 +1785,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -1857,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "622db5c340ab213e",
@@ -1875,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "7e22d732994f4531",
@@ -1893,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T03:29",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "4a19370186bc353b",
@@ -2001,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "7922d2a8bbada27b",
@@ -2019,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-15T07:57",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "44a3493a395e438d",
@@ -3405,7 +3369,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-16T22:26"
+   "last_seen": "2026-12-17T02:39"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -8070,24 +8034,6 @@
    "last_seen": "2026-11-27T03:00"
   },
   {
-   "id": "bdcedbd9ceaecb05",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "La moitié des chèques au Trésor public bloquée depuis quarante jours en raison de la grève de quatre agents",
-   "summary": "Le dernier centre d’encaissement des chèques au Trésor public, à Rennes, doit fermer en 2027. Le personnel demande une prime. Le conflit empêche l’encaissement de près de 150 millions d’euros, selon les syndicats.",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/25/la-moitie-des-cheques-au-tresor-public-bloquee-depuis-quarante-jours-en-raison-de-la-greve-de-quatre-agents_6815142_823448.html",
-   "published": "2026-11-25T17:34",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
    "id": "a82f17c1881ddb2c",
    "zone": "fr_national",
    "affects": [],
@@ -8104,42 +8050,6 @@
    "soon": false,
    "first_seen": "2026-11-25T19:54",
    "last_seen": "2026-11-26T11:28"
-  },
-  {
-   "id": "532983cb163d75a9",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Allier : les agriculteurs de la Coordination rurale lèvent le blocage à Avermes, une réunion prévue en décembre à Paris",
-   "summary": "Le blocage de la plateforme logistique d'approvisionnement des magasins Leclerc, située à Avermes à côté de Moulins, est levé ce mercredi après-midi par les agriculteurs de la Coordination rurale. Ils ont pu obtenir une réunion avec la direction de Leclerc prochainement à Paris.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-pays-d-auvergne/allier-les-agriculteurs-de-la-coordination-rurale-levent-le-blocage-a-avermes-une-reunion-prevue-en-decembre-a-paris-7117751?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-25T15:43",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "13d00576d962c69d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"C'est le fruit de la mobilisation d'une France de terrain\" : David Lisnard, candidat à la présidentielle, est réélu à la tête de l'Association des maires de F…",
-   "summary": "Le candidat du parti libéral Nouvelle Energie, qui a récolté 72% des voix, est élu pour un troisième mandat.",
-   "link": "https://www.franceinfo.fr/politique/david-lisnard/c-est-le-fruit-de-la-mobilisation-d-une-france-de-terrain-david-lisnard-candidat-a-la-presidentielle-est-reelu-a-la-tete-de-l-association-des-maires-de-france_8299698.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-25T14:39",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-26T02:33"
   },
   {
    "id": "8cde0f4f1f3bb85c",
@@ -8358,24 +8268,6 @@
    "last_seen": "2026-11-28T02:56"
   },
   {
-   "id": "61343d490cb7f10b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Valditara a Firenze: \"Lo striscione a testa in giù è un messaggio violento\". E Funaro condanna",
-   "summary": "Firenze, 25 novembre 2026 – \"Non è una goliardata, ricorda Piazzale Loreto. È un messaggio subliminale per dire: vi appenderemo a testa in giù perché voi siete dei fascisti. Sono messaggi violenti, incompatibili con la democrazia\". Giuseppe Valditara , ministro dell'Istruzione e del Merito, arriva…",
-   "link": "https://www.lanazione.it/firenze/cronaca/valditara-firenze-striscione-lz2ag7wd",
-   "published": "2026-11-24T16:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
    "id": "5c89a52933510cac",
    "zone": "it_national",
    "affects": [],
@@ -8428,114 +8320,6 @@
    "soon": false,
    "first_seen": "2026-11-24T17:03",
    "last_seen": "2026-11-26T11:28"
-  },
-  {
-   "id": "e74bf05ec83ba436",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il precedente di sei anni fa. Blitz, tensioni e spinte ai prof",
-   "summary": "Un precedente che torna inevitabilmente alla memoria. È il blitz del 3 ottobre 2020 , quando almeno dodici militanti appartenenti al Blocco Studentesco, organizzazione giovanile legata a CasaPound, fecero irruzione nell’istituto di via di Scandicci, interrompendo le lezioni e provocando momenti di…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-precedente-di-sei-anni-a9fa99c2",
-   "published": "2026-11-24T06:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "046d1f13f6f6e3f1",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "In tribunale contro i tagli. Oggi è atteso il verdetto",
-   "summary": "↪La battaglia contro la tramvia 3.2.2 lascia le piazze e arriva davanti al giudice. Oggi cittadini, comitati e associazioni porteranno il Comune in tribunale per chiedere di fermare il progetto della linea Libertà-Rovezzano e, soprattutto, gli abbattimenti degli alberi previsti lungo il tracciato.…",
-   "link": "https://www.lanazione.it/firenze/cronaca/in-tribunale-contro-i-tagli-a46ca617",
-   "published": "2026-11-24T05:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "89ce3dfd7120af4d",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il giorno in cui le donne fermarono un Paese. La rivoluzione islandese",
-   "summary": "Per un giorno smisero di lavorare, di cucinare, di pulire casa e di occuparsi dei figli. E un intero Paese scoprì quanto fosse indispensabile quel lavoro che fino ad allora aveva considerato quasi scontato. Accadde in Islanda il 24 ottobre 1975 , quando il 90% delle donne decise di incrociare le br…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-giorno-in-cui-le-94f9b912",
-   "published": "2026-11-24T04:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-24T05:58",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "70a3cb025f805a55",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gardois blessé par un tir de mortier à Montpellier : une personne de 53 ans arrêtée et mise en examen",
-   "summary": "Une personne de 53 ans a été arrêtée et placée en détention provisoire un mois après la grave blessure d'un jeune Gardois à Montpellier le 17 octobre dernier. Le bras de Killian, 21 ans, a été mutilé par un tir de mortier en marge d'un cortège.",
-   "link": "https://www.ici.fr/occitanie/gard-30/vergeze/gardois-blesse-par-un-tir-de-mortier-a-montpellier-une-personne-de-53-ans-arretee-et-mise-en-examen-7378056?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-23T18:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "b3e03debde1ea029",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Piantedosi a Firenze, protesta degli studenti",
-   "summary": "Alcune decine si sono radunati in piazza San Lorenzo, slogan e cori contro il ministro",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/23/piantedosi-a-firenze-protesta-degli-studenti_99541b5e-8fc2-4e5a-9073-e82f08232033.html",
-   "published": "2026-11-23T11:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T22:01",
-   "last_seen": "2026-11-26T02:33"
-  },
-  {
-   "id": "dcbf6d66f896bc12",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tensioni ai cortei di Torino, identificati una trentina di antagonisti",
-   "summary": "La digos indaga sugli incidenti di venerdì e sabato",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/23/tensioni-ai-cortei-di-torino-identificati-una-trentina-di-antagonisti_dbd7f8af-2214-47c3-bc67-9ca6956fa2e6.html",
-   "published": "2026-11-23T11:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-23T22:01",
-   "last_seen": "2026-11-26T02:33"
   }
  ]
 }
