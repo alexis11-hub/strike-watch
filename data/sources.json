@@ -1,11 +1,11 @@
 [
  {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
+  "id": "libertas",
+  "name": "Libertas.sm",
   "ok": true,
   "items": 100,
-  "kept": 6,
-  "ms": 219,
+  "kept": 1,
+  "ms": 751,
   "error": ""
  },
  {
@@ -13,8 +13,17 @@
   "name": "San Marino RTV",
   "ok": true,
   "items": 20,
-  "kept": 2,
-  "ms": 422,
+  "kept": 0,
+  "ms": 802,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 90,
+  "kept": 5,
+  "ms": 1308,
   "error": ""
  },
  {
@@ -22,53 +31,44 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 2,
-  "ms": 443,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 29,
-  "kept": 0,
-  "ms": 766,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 54,
   "kept": 1,
-  "ms": 771,
+  "ms": 786,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 38,
+  "items": 43,
   "kept": 0,
-  "ms": 773,
+  "ms": 1572,
   "error": ""
  },
  {
-  "id": "libertas",
-  "name": "Libertas.sm",
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
   "ok": true,
   "items": 100,
-  "kept": 1,
-  "ms": 886,
+  "kept": 6,
+  "ms": 1599,
   "error": ""
  },
  {
-  "id": "ici_nat",
-  "name": "ICI 全国",
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 43,
+  "items": 56,
   "kept": 1,
-  "ms": 144,
+  "ms": 1609,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 27,
+  "kept": 0,
+  "ms": 1611,
   "error": ""
  },
  {
@@ -76,62 +76,17 @@
   "name": "Le Monde",
   "ok": true,
   "items": 16,
-  "kept": 1,
-  "ms": 164,
+  "kept": 2,
+  "ms": 106,
   "error": ""
  },
  {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
+  "id": "ici_nat",
+  "name": "ICI 全国",
   "ok": true,
-  "items": 91,
-  "kept": 5,
-  "ms": 1026,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 29,
-  "kept": 3,
-  "ms": 389,
-  "error": ""
- },
- {
-  "id": "ilfatto",
-  "name": "Il Fatto Quotidiano",
-  "ok": true,
-  "items": 25,
+  "items": 44,
   "kept": 0,
-  "ms": 249,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 435,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 138,
-  "kept": 0,
-  "ms": 498,
-  "error": ""
- },
- {
-  "id": "cgt",
-  "name": "CGT 全国工会",
-  "ok": true,
-  "items": 10,
-  "kept": 1,
-  "ms": 980,
+  "ms": 251,
   "error": ""
  },
  {
@@ -140,7 +95,52 @@
   "ok": true,
   "items": 100,
   "kept": 3,
-  "ms": 1268,
+  "ms": 1112,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 25,
+  "kept": 2,
+  "ms": 601,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 1,
+  "ms": 992,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 141,
+  "kept": 0,
+  "ms": 1136,
+  "error": ""
+ },
+ {
+  "id": "cgt",
+  "name": "CGT 全国工会",
+  "ok": true,
+  "items": 10,
+  "kept": 1,
+  "ms": 1472,
+  "error": ""
+ },
+ {
+  "id": "ilfatto",
+  "name": "Il Fatto Quotidiano",
+  "ok": true,
+  "items": 25,
+  "kept": 0,
+  "ms": 1518,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 83768,
+  "ms": 83195,
   "error": "URLError: <urlopen error timed out>"
  }
 ]

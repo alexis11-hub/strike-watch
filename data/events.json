@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:32",
+ "updated": "2026-12-17T19:59",
  "events": [
   {
    "id": "91c7ce4b8d53e627",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "80d762f21691ae09",
@@ -143,7 +143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "f7ee648fca03c23e",
@@ -1518,6 +1518,78 @@
    "last_seen": "2026-11-27T03:00"
   },
   {
+   "id": "c5680ea92f5b552e",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Meloni sente Eisenkot, Israele contrasti coloni estremisti e sblocchi fondi dell'Anp",
+   "summary": "\"Il nuovo corso delle relazioni con l'Ue va accompagnato con gesti concreti\"",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/meloni-sente-eisenkot-israele-contrasti-coloni-estremisti-e-sblocchi-fondi-dellanp_b58d91cc-7bc7-41ce-8a13-0387a4842541.html",
+   "published": "2026-12-17T20:17",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T19:57",
+   "last_seen": "2026-12-17T19:57"
+  },
+  {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-17T19:58",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-17T19:57"
+  },
+  {
+   "id": "ffc905d17c8a1ec5",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La mort de casques bleus en Syrie met en lumière l’expansion de l’occupation israélienne dans le sud du pays",
+   "summary": "L’obus qui a tué quatre casques bleus népalais et en a blessé onze autres dans leur base de la région du mont Hermon a « dévié de sa cible », selon l’armée israélienne.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/17/la-mort-de-casques-bleus-en-syrie-met-en-lumiere-l-expansion-de-l-occupation-israelienne-dans-le-sud-du-pays_6822606_3210.html",
+   "published": "2026-12-17T19:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T19:57",
+   "last_seen": "2026-12-17T19:57"
+  },
+  {
+   "id": "d1d5082e76c9ed4a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Procès des effondrements de la rue d'Aubagne à Marseille : entre plaidoiries de la défense et colère des familles, une dernière journée sous tension",
+   "summary": "Au dernier jour du procès en appel des effondrements de la rue d’Aubagne, à Marseille, ce jeudi 17 décembre, les plaidoiries de la défense se succèdent dans une salle d’audience particulièrement remplie. Plusieurs avocats ont demandé la relaxe de leurs clients. Des demandes difficiles à entendre po…",
+   "link": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/proces-de-la-rue-d-aubagne-c-etait-une-semaine-horrible-entre-plaidoiries-de-la-defense-et-colere-des-familles-une-derniere-journee-sous-tension-3467939.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-17T16:44",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T19:57",
+   "last_seen": "2026-12-17T19:57"
+  },
+  {
    "id": "66cfcf65941d5eee",
    "zone": "montpellier",
    "affects": [],
@@ -1533,7 +1605,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "744c469611dcc9b6",
@@ -1551,25 +1623,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-17T15:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "5fbc9f8d3fc1c935",
@@ -1634,14 +1688,14 @@
    "kind": "protest",
    "severity": "medium",
    "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-   "summary": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a prévenu que les forces de l’ordre seraient « intraitables ».",
+   "summary": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a fait savoir que les forces de l’ordre seraient « intraitables ».",
    "link": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
    "published": "2026-12-17T15:10",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "198473d1bc5b1128",
@@ -1659,7 +1713,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "c8d692c244840b2d",
@@ -1695,7 +1749,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -1713,7 +1767,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "250127e223f6497b",
@@ -1731,7 +1785,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "0b068e7e5818e387",
@@ -1749,7 +1803,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "96e5d54a1023080a",
@@ -1767,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "47b150dc215c361a",
@@ -1803,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T02:39",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "aa5e282c6bb11dbe",
@@ -1857,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "73ce863f2bfed8b5",
@@ -1893,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "d02e71761c9b0594",
@@ -1965,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -2037,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -2073,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "83783d01176d0678",
@@ -2091,7 +2145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -3675,7 +3729,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-17T15:31"
+   "last_seen": "2026-12-17T19:57"
   },
   {
    "id": "07fb5dd47b54bdaf",
