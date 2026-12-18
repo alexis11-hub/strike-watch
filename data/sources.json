@@ -1,20 +1,11 @@
 [
  {
-  "id": "smrtv",
-  "name": "San Marino RTV",
-  "ok": true,
-  "items": 20,
-  "kept": 0,
-  "ms": 456,
-  "error": ""
- },
- {
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 90,
+  "items": 91,
   "kept": 5,
-  "ms": 860,
+  "ms": 439,
   "error": ""
  },
  {
@@ -23,7 +14,7 @@
   "ok": true,
   "items": 100,
   "kept": 6,
-  "ms": 918,
+  "ms": 687,
   "error": ""
  },
  {
@@ -32,7 +23,7 @@
   "ok": true,
   "items": 40,
   "kept": 1,
-  "ms": 461,
+  "ms": 255,
   "error": ""
  },
  {
@@ -41,7 +32,7 @@
   "ok": true,
   "items": 100,
   "kept": 1,
-  "ms": 937,
+  "ms": 751,
   "error": ""
  },
  {
@@ -50,7 +41,7 @@
   "ok": true,
   "items": 27,
   "kept": 0,
-  "ms": 948,
+  "ms": 797,
   "error": ""
  },
  {
@@ -59,7 +50,7 @@
   "ok": true,
   "items": 56,
   "kept": 1,
-  "ms": 954,
+  "ms": 801,
   "error": ""
  },
  {
@@ -68,7 +59,16 @@
   "ok": true,
   "items": 43,
   "kept": 0,
-  "ms": 957,
+  "ms": 803,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 123,
   "error": ""
  },
  {
@@ -77,16 +77,7 @@
   "ok": true,
   "items": 43,
   "kept": 1,
-  "ms": 43,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 2,
-  "ms": 145,
+  "ms": 187,
   "error": ""
  },
  {
@@ -95,7 +86,7 @@
   "ok": true,
   "items": 27,
   "kept": 1,
-  "ms": 282,
+  "ms": 233,
   "error": ""
  },
  {
@@ -104,25 +95,7 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 298,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 506,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 142,
-  "kept": 0,
-  "ms": 602,
+  "ms": 55,
   "error": ""
  },
  {
@@ -131,7 +104,25 @@
   "ok": true,
   "items": 100,
   "kept": 4,
-  "ms": 919,
+  "ms": 365,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 302,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 142,
+  "kept": 0,
+  "ms": 432,
   "error": ""
  },
  {
@@ -140,8 +131,17 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1075,
+  "ms": 777,
   "error": ""
+ },
+ {
+  "id": "smrtv",
+  "name": "San Marino RTV",
+  "ok": false,
+  "items": 0,
+  "kept": 0,
+  "ms": 8081,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "mit",
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 83191,
+  "ms": 82355,
   "error": "URLError: <urlopen error timed out>"
  }
 ]
