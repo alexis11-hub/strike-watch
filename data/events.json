@@ -1,6 +1,132 @@
 {
- "updated": "2026-12-18T15:30",
+ "updated": "2026-12-18T20:01",
  "events": [
+  {
+   "id": "54867d88d9177d1a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : la justice confirme l'interdiction du parcours entre République et Nation à Paris",
+   "summary": "A la veille d'une nouvelle journée de manifestations dans tout le pays samedi, l'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-l-appel-a-manifester-n-a-pas-grand-chose-a-voir-avec-la-mobilisation-lyceenne-affirme-le-ministre-de-l-education-nationale_8334792.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-18T20:41",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "8534d83abc1a0072",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Askatasauna, tensioni al corteo a un anno dallo sgombero: lacrimogeni della polizia, fuochi d’artificio e bombe carta dai manifestanti",
+   "summary": "Scontri a Torino tra manifestanti e forze dell’ordine durante il corteo promosso per celebrare un anno dallo sgombero del centro sociale Askatasuna . Quando i manifestanti dopo aver passeggiato per le vie del quartiere Vanchiglia sono avanzati per cercare di forzare il blocco delle forze dell’ordin…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/18/askatasuna-corteo-torino-scontri-notizie/8607368/",
+   "published": "2026-12-18T19:49",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "aa0e7f6d4da55adb",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Si un pilleur rentre, je le fracasse\" : avec l’appel au \"Noël gratuit\", la mobilisation du 19 décembre inquiète les commerçants",
+   "summary": "Face à l’appel au \"Noël gratuit\" lancé sur les réseaux sociaux pour ce dernier week-end avant les fêtes, les commerçants du centre-ville redoutent de nouveaux pillages, comme le 17 octobre.",
+   "link": "https://www.midilibre.fr/2026/12/18/si-un-pilleur-rentre-je-le-fracasse-avec-lappel-au-noel-gratuit-la-mobilisation-du-19-decembre-inquiete-les-commercants-13710176.php",
+   "published": "2026-12-18T18:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "64494c99f41ae0d1",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "high",
+   "title": "À quelques jours de Noël, les commerçants de l'Écusson à Montpellier redoutent la nouvelle journée de mobilisation",
+   "summary": "Bien que les manifestations soient interdites dans les centres-villes, les commerçants de l'Écusson à Montpellier appréhendent et redoutent les débordements et les pillages.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/a-quelques-jours-de-noel-les-commercants-de-l-ecusson-de-montpellier-redoutent-la-nouvelle-journee-de-mobilisation-1434632?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-18T17:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "87908eb36b4b569e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
+   "summary": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndicats appellent à se joindre aux différentes actions sur le te…",
+   "link": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-18T16:50",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T15:31",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "f27e23752ca3c560",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Comment s'organise la mobilisation du 19 décembre sur les réseaux sociaux ?",
+   "summary": "Sur X et TikTok, les appels à manifester se multiplient. Selon notre outil de veille sur les réseaux sociaux, il y a une dynamique \"réelle\" et les appels à la violence restent minoritaires.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/comment-s-organise-la-mobilisation-du-19-decembre-sur-les-reseaux-sociaux_8335227.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-18T16:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "77a911ccd293a0af",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : le gouvernement sera \"intraitable avec ceux qui veulent créer le désordre\"",
+   "summary": "Emmanuel Macron a présidé ce vendredi matin un Conseil de défense à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. Le gouvernement redoute une réitération du 17 octobre en raison de nombreux appels à la violence relayés par les réseaux sociaux.",
+   "link": "https://www.ici.fr/infos/societe/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10h-5359775?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-18T16:38",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
   {
    "id": "7bfed82f7b485a3c",
    "zone": "fr_national",
@@ -20,24 +146,6 @@
    "last_seen": "2026-12-18T15:30"
   },
   {
-   "id": "87908eb36b4b569e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "A quoi faut-il s'attendre pour la journée de mobilisation du 19 décembre, jugée à \"haut risque\" par Laurent Nuñez ?",
-   "summary": "Les autorités redoutent des pillages et des dégradations pour cette nouvelle journée de manifestations contre la vie chère. Les appels à se mobiliser sur les réseaux sociaux se sont multipliés et les gilets jaunes ainsi que certains syndicats appellent à se joindre aux différentes actions sur le te…",
-   "link": "https://www.franceinfo.fr/societe/manifestations/a-quoi-faut-il-s-attendre-pour-la-journee-de-mobilisation-du-19-decembre-jugee-a-haut-risque-par-laurent-nunez_8331660.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-18T15:12",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T15:30"
-  },
-  {
    "id": "28f20d8e0e13f75e",
    "zone": "it_national",
    "affects": [],
@@ -53,7 +161,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -107,7 +215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "6c60c3e53d7a633b",
@@ -1572,6 +1680,150 @@
    "last_seen": "2026-11-28T02:56"
   },
   {
+   "id": "e53b65c167b46936",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestations du 19 décembre : la justice confirme l’interdiction du défilé entre République et Nation, à Paris",
+   "summary": "La préfecture de police avait interdit jeudi le parcours déclaré par la coordination nationale des gilets jaunes, l’Interfac et des organisations lycéennes et étudiantes ainsi que le syndicat CGT-Paris, proposant un rassemblement statique au cours de Vincennes.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/18/manifestations-du-19-decembre-la-justice-confirme-l-interdiction-du-defile-entre-republique-et-nation-a-paris_6822887_3224.html",
+   "published": "2026-12-18T20:53",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "84ce5d46dbe65d5b",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le bonbon cachou renaît ici, des auditions après la manifestation d’ultra-droite, des stations de ski ouvertes : l’essentiel de l’actu en région",
+   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité sur midilibre.fr.",
+   "link": "https://www.midilibre.fr/2026/12/18/le-bonbon-cachou-renait-ici-des-auditions-apres-la-manifestation-dultra-droite-des-stations-de-ski-ouvertes-lessentiel-de-lactu-en-region-13710823.php",
+   "published": "2026-12-18T20:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "7c9a216b3ac4f36b",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestations du 19 décembre : hashtags, Noël gratuit et emballement médiatique… Le gouvernement s’inquiète-t-il dans le vide ?",
+   "summary": "Alors que le gouvernement redoute des débordements lors des manifestations du 19 décembre 2026, les réseaux sociaux font émerger des appels à la mobilisation plus ou moins pacifiques. Mais que faut-il prendre au...",
+   "link": "https://www.midilibre.fr/2026/12/18/manifestations-du-19-decembre-hashtags-noel-gratuit-et-emballement-mediatique-le-gouvernement-sinquiete-t-il-dans-le-vide-13710159.php",
+   "published": "2026-12-18T20:01",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-18T20:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "1bc5fe4029c42dc5",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Askatasuna, partito il corteo a un anno dallo sgombero",
+   "summary": "Alcune centinaia di manifestanti a Torino, percorso non preavvisato",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/18/askatasuna-partito-il-corteo-a-un-anno-dallo-sgombero_ddb8239d-1a3e-4d60-8c7d-061ab0beba4e.html",
+   "published": "2026-12-18T19:33",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "116aa3ca997caea9",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Blitz sul condono fallisce, protesta delle opposizioni in Parlamento",
+   "summary": "Ritirato l'emendamento alla manovra che avrebbe esteso i confini della sanatoria",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/blitz-sul-condono-fallisce-protesta-delle-opposizioni-in-parlamento_af032d59-e6c3-4fd8-a26e-f25ffc8a5aa7.html",
+   "published": "2026-12-18T19:31",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "10db2b0e7228c4d2",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Svolta sugli Ex Lupi di Toscana, cade il nodo rischio idraulico: “Avanti con le 234 case popolari”",
+   "summary": "Firenze, 18 dicembre 2026 – La “spada di Damocle” idrogeologica che ha tenuto col fiato sospeso il più grande progetto di social housing della città è caduta. E lo ha fatto lasciando intatto il maxi cantiere del futuro. Sull’area dell’ex caserma Lupi di Toscana , il piano delle case a prezzo calmie…",
+   "link": "https://www.lanazione.it/firenze/cronaca/ex-lupi-di-toscana-case-popolari-dgkl3hvm",
+   "published": "2026-12-18T19:27",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
+   "id": "b0ec2aeafdbb1a36",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Crainte de débordements, manifestations interdites : à quoi faut-il s'attendre pour la mobilisation de ce samedi ?",
+   "summary": "La coordination des gilets jaunes, des organisations de jeunesse et des syndicats appellent à une nouvelle journée de mobilisation ce samedi. Le gouvernement craint des débordements à l'image du 17 octobre alors que des appels à ériger \"des barricades\" ont été recensés sur les réseaux sociaux.",
+   "link": "https://www.ici.fr/infos/economie-social/crainte-de-debordements-manifestations-interdites-a-quoi-faut-il-s-attendre-pour-la-mobilisation-de-ce-samedi-7538257?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-18T18:36",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-18T20:01"
+  },
+  {
    "id": "c3e02b58040d08b1",
    "zone": "montpellier",
    "affects": [],
@@ -1587,25 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T15:30"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-18T15:30",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -1623,7 +1857,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "1d4a56862af58091",
@@ -1641,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "40690485c191c35d",
@@ -1749,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "fe4e9124ddcea810",
@@ -1767,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "dcece3d9692c96a7",
@@ -1839,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "50be89fa887cd70e",
@@ -1857,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -1875,7 +2109,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "aaca9480fc17477a",
@@ -2127,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "c8d692c244840b2d",
@@ -2163,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -2181,7 +2415,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "250127e223f6497b",
@@ -2199,7 +2433,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "0b068e7e5818e387",
@@ -2217,7 +2451,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "96e5d54a1023080a",
@@ -2235,7 +2469,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "47b150dc215c361a",
@@ -2271,7 +2505,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T02:39",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "aa5e282c6bb11dbe",
@@ -2433,7 +2667,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -2505,7 +2739,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -2559,7 +2793,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -4143,7 +4377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-18T15:30"
+   "last_seen": "2026-12-18T20:01"
   },
   {
    "id": "07fb5dd47b54bdaf",
