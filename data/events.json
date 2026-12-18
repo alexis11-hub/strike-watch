@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-18T02:34",
+ "updated": "2026-12-18T08:46",
  "events": [
+  {
+   "id": "9fc29e5935ff195e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un Conseil de défense ce vendredi à 10h",
+   "summary": "Emmanuel Macron préside ce vendredi à 10h un Conseil de défense à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. Le gouvernement redoute une réitération du 17 octobre en raison de nombreux appels à la violence relayés par les réseaux sociaux.",
+   "link": "https://www.ici.fr/infos/societe/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10h-5359775?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-18T07:44",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "12e9e80d25edc695",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Manifestation du 19 décembre : à la veille d’une journée à \"haut risque\", Emmanuel Macron réunit un conseil de défense ce vendredi matin",
+   "summary": "Emmanuel Macron présidera vendredi à 10 heures un conseil de défense et de sécurité nationale à l’Élysée, selon la présidence. L’exécutif redoute une réédition des violences du 17 octobre, à la veille de...",
+   "link": "https://www.midilibre.fr/2026/12/18/manifestation-du-19-decembre-a-la-veille-dune-journee-a-haut-risque-emmanuel-macron-reunit-un-conseil-de-defense-ce-vendredi-matin-13709713.php",
+   "published": "2026-12-18T07:31",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "6c60c3e53d7a633b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Le parcours entre République et Nation interdit à Paris par la préfecture de police, un \"rassemblement statique\" proposé sur le cours de Vincennes",
+   "summary": "La préfecture affirme avoir pris cette décision \"en particulier à la lumière des violences et des exactions constatées lors de mobilisations précédentes et, surtout, dans la perspective des risques graves de troubles à l'ordre public estimés\" pour samedi.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-le-parcours-entre-republique-et-nation-interdit-a-paris-par-la-prefecture-de-police-un-rassemblement-statique-propose-sur-le-cours-de-vincennes_8333619.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-17T15:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
   {
    "id": "91c7ce4b8d53e627",
    "zone": "fr_national",
@@ -35,7 +89,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "80d762f21691ae09",
@@ -1446,24 +1500,6 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
-   "id": "fcc3e57aa698be93",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Blocus des lycées : plus de 400 élèves exclus définitivement de leur établissement",
-   "summary": "Plus de 400 élèves ont été exclus définitivement après des violences lors de la mobilisation lycéenne, a indiqué ce mercredi 25 novembre Edouard Geffray. Le ministre de l’Éducation nationale fait état de 3 000...",
-   "link": "https://www.midilibre.fr/2026/11/25/blocus-des-lycees-plus-de-400-eleves-exclus-definitivement-de-leur-etablissement-13671427.php",
-   "published": "2026-11-25T19:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
    "id": "8e1e5e964e6d2e01",
    "zone": "rimini",
    "affects": [],
@@ -1482,22 +1518,22 @@
    "last_seen": "2026-11-28T02:56"
   },
   {
-   "id": "5fbb629af771ef56",
-   "zone": "rimini",
+   "id": "fdde5c2d09986c1a",
+   "zone": "montpellier",
    "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
+   "source_id": "midilibre",
+   "source": "Midi Libre",
    "kind": "protest",
-   "severity": "high",
-   "title": "Violenza sessuale in Riviera, la vittima 15enne: “Si è avvicinato a me, non riuscivo a scappare”",
-   "summary": "Rimini, 24 novembre 2026 – Una violenza sessuale consumata durante la notte Rosa sulla spiaggia di Bellaria , in provincia di Rimini . A raccontare l’episodio la vittima. Una minore di 15 anni di Torino , che a luglio dello scorso anno si trovava in vacanza nella riviera romagnola. La 15enne era in…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/violenza-sessuale-riviera-notte-rosa-np0oatkf",
-   "published": "2026-11-24T11:54",
+   "severity": "medium",
+   "title": "Déremboursement du Zoladex : \"On a toutes ces mêmes sentiments de peur, de colère, d’incompréhension\"",
+   "summary": "Jasmine Rebbani, atteinte d’un cancer du sein, a lancé une pétition contre le déremboursement du Zoladex un traitement d’immunothérapie à la charge des patients qui refusent un traitement alternatif depuis le 15...",
+   "link": "https://www.midilibre.fr/2026/12/18/deremboursement-du-zoladex-on-a-toutes-ces-memes-sentiments-de-peur-de-colere-dincomprehension-13708996.php",
+   "published": "2026-12-18T09:04",
    "dates": "",
    "national": false,
    "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-27T03:00"
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1510,12 +1546,156 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-18T02:33",
+   "published": "2026-12-18T08:45",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "fe4e9124ddcea810",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "SONDAGE Présidentielle 2027 : l'adhésion des Français aux idées du RN en baisse, près d'un sur deux estiment que le parti est \"dangereux pour la démocratie\"",
+   "summary": "Le Rassemblement national est jugé dangereux pour la démocratie par 48 % des Français, en hausse de sept points depuis le début de l'année. Ce sondage Verian pour Le Monde a été mené après la révélation d'écrits...",
+   "link": "https://www.midilibre.fr/2026/12/18/sondage-presidentielle-2027-ladhesion-des-francais-aux-idees-du-rn-en-baisse-pres-dun-sur-deux-estiment-que-le-parti-est-dangereux-pour-la-democratie-13709733.php",
+   "published": "2026-12-18T08:38",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "dcece3d9692c96a7",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Emmanuel Macron convoque un conseil de défense ce matin à 10 heures, en amont de la mobilisation de samedi",
+   "summary": "Le ministre de l'Intérieur Laurent Nuñez a fait état jeudi d'\"appels inquiétants\" à \"tonalité insurrectionnelle\" publiés sur les réseaux sociaux, face auxquels les forces de l'ordre seront \"intraitables\".",
+   "link": "https://www.franceinfo.fr/societe/manifestations/emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10-heures-en-amont-de-la-mobilisation-de-samedi_8334576.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-18T08:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "0a0c9878b862794b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : 70.000 forces de l'ordre mobilisées, les manifestations interdites en centre-ville",
+   "summary": "Laurent Nuñez, ministre de l'Intérieur, a présenté ce jeudi le dispositif de sécurité mis en place pour encadrer la mobilisation prévue samedi 19 décembre. 70.000 policiers et gendarmes seront mobilisés, les manifestations seront interdites en centre-ville.",
+   "link": "https://www.ici.fr/infos/faits-divers-justice/mobilisation-du-19-decembre-70-000-forces-de-l-ordre-mobilisees-les-manifestations-interdites-dans-les-centres-villes-1722490?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-18T07:17",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-17T15:31",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "bfd09873f8a52b4b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestation du 19 décembre : un dispositif policier massif déployé pour un samedi à « haut risque »",
+   "summary": "Le ministre de l’intérieur a annoncé, jeudi, le déploiement de 70 000 forces de l’ordre et l’interdiction de manifester dans les centres-villes. De leur côté, les syndicats de policiers alertent sur l’état de fatigue, en particulier chez les CRS, sursollicités depuis le début du mouvement lycéen, f…",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/18/mobilisation-du-19-decembre-laurent-nunez-deploie-un-dispositif-policier-massif-pour-un-samedi-a-haut-risque_6822770_3224.html",
+   "published": "2026-12-18T06:30",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "472113541138be74",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Musei civici. Lavoratori in assemblea: \"Fondi spariti\"",
+   "summary": "Musei civici in stato di agitazione. Lunedì, dalle 14.30 alle 17.30, le lavoratrici e i lavoratori dei Musei Civici fiorentini si fermeranno in assemblea e staranno in piazza della Signoria con la Fp Cgil di Firenze e la Uil Fpl Toscana e Area Vasta Centro, le federazioni del pubblico impiego dei d…",
+   "link": "https://www.lanazione.it/firenze/cronaca/musei-civici-lavoratori-in-assemblea-c148a2b7",
+   "published": "2026-12-18T06:01",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "50be89fa887cd70e",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Piazza Bartali s’illumina con la pista sul ghiaccio",
+   "summary": "FIRENZE Il Natale arriva anche a Gavinana, tra pattini sul ghiaccio, bancarelle e occasioni di svago per grandi e piccoli. È stata inaugurata in piazza Gino Bartali, davanti alla Coop, la manifestazione \"Aspettando Natale in Piazza Bartali\" , che animerà il quartiere fino al prossimo 6 gennaio. Tre…",
+   "link": "https://www.lanazione.it/firenze/cronaca/piazza-bartali-sillumina-con-la-c3c966df",
+   "published": "2026-12-18T05:32",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "f487b3e5e73b5395",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Doppio ponte sull’Arno La lettera di Vallina: \"Tutto è ancora fermo\"",
+   "summary": "Quarant’anni di attese, progetti, ricorsi e promesse. E ancora nessun cantiere. Gli abitanti di Vallina tornano a far sentire la propria voce sul doppio ponte sull’Arno , l’infrastruttura che dovrebbe collegare la frazione di Bagno a Ripoli con Compiobbi, nel Comune di Fiesole, alleggerendo il traf…",
+   "link": "https://www.lanazione.it/firenze/cronaca/doppio-ponte-sullarno-la-6d7903e5",
+   "published": "2026-12-18T04:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "aaca9480fc17477a",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Proteste antigovernative in Israele, arrestati una ventina di manifestanti",
+   "summary": "Aggrediti alcuni giornalisti durante le proteste",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/18/proteste-antigovernative-in-israele-arrestati-una-ventina-di-manifestanti_ecaa0edc-2240-4958-a4b9-59ea63dbbd14.html",
+   "published": "2026-12-18T04:01",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "32dfb1613ea055df",
@@ -1533,7 +1713,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T23:21",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "83f63b274f4cd82f",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "La grève sur la ligne L de la SNCF reconduite jusqu’au lundi 21 décembre",
+   "summary": "Selon les principaux syndicats, le transfert des cheminots de cette ligne de la SNCF vers une nouvelle entreprise, seule candidate à l’appel d’offres, sert à dégrader les conditions de travail au profit de la rentabilité.",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/17/sncf-la-greve-sur-la-ligne-l-en-banlieue-ouest-de-paris-reconduite-jusqu-a-lundi_6822623_3234.html",
+   "published": "2026-12-17T22:43",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "32cb8800e627632b",
@@ -1551,7 +1749,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T23:21",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "c5680ea92f5b552e",
@@ -1623,7 +1821,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
+  },
+  {
+   "id": "8db0a728df1b884f",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Aucune manifestation en centre-ville ne sera tolérée\" samedi 19 décembre, 70 000 policiers et gendarmes mobilisés, annonce le ministre de l'Intérieur",
+   "summary": "\"On sera absolument intraitables\", a affirmé jeudi Laurent Nuñez, qui a évoqué de \"nombreux appels sur les réseaux sociaux qui ont une tonalité insurrectionnelle\".",
+   "link": "https://www.franceinfo.fr/societe/manifestations/aucune-manifestation-en-centre-ville-ne-sera-toleree-samedi-19-decembre-70-000-policiers-et-gendarmes-mobilises-annonce-le-ministre-de-l-interieur_8333718.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-17T16:28",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-18T08:45",
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "744c469611dcc9b6",
@@ -1641,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "5fbc9f8d3fc1c935",
@@ -1680,24 +1896,6 @@
    "last_seen": "2026-12-17T15:31"
   },
   {
-   "id": "0a0c9878b862794b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 19 décembre : 70.000 forces de l'ordre mobilisées, les manifestations interdites en centre-ville",
-   "summary": "Laurent Nuñez, ministre de l'Intérieur, a présenté ce jeudi le dispositif de sécurité mis en place pour encadrer la mobilisation prévue samedi 19 décembre. 70.000 policiers et gendarmes seront mobilisés, les manifestations seront interdites en centre-ville.",
-   "link": "https://www.ici.fr/infos/faits-divers-justice/mobilisation-du-19-decembre-70-000-forces-de-l-ordre-mobilisees-les-manifestations-interdites-dans-les-centres-villes-1722490?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-17T15:27",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-17T15:31"
-  },
-  {
    "id": "fd9c81d0273501d6",
    "zone": "fr_national",
    "affects": [],
@@ -1731,7 +1929,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "c8d692c244840b2d",
@@ -1767,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -1785,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "250127e223f6497b",
@@ -1803,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "0b068e7e5818e387",
@@ -1821,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "96e5d54a1023080a",
@@ -1839,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "47b150dc215c361a",
@@ -1875,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T02:39",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "aa5e282c6bb11dbe",
@@ -1965,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "d02e71761c9b0594",
@@ -2037,7 +2235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -2109,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -2163,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -3747,7 +3945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-18T02:33"
+   "last_seen": "2026-12-18T08:45"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -7962,24 +8160,6 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
-   "id": "eafbadd951fba9ee",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "L'IGPN ouvre une enquête à Toulouse après la plainte d'un manifestant grièvement blessé à la main lors de la mobilisation du 24 octobre",
-   "summary": "Âgé de 20 ans, Tedy Durand a été mutilé par une grenade dans le quartier des Arènes lors de la mobilisation contre la vie chère. Le jeune homme témoigne de son lourd traumatisme, après deux opérations à l'hôpital Purpan.",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-du-17-octobre/l-igpn-ouvre-une-enquete-a-toulouse-apres-la-plainte-d-un-manifestant-grievement-blesse-a-la-main-lors-de-la-mobilisation-du-24-octobre_8302107.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-26T22:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T03:00",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
    "id": "2ac20f47bdf23685",
    "zone": "montpellier",
    "affects": [],
@@ -7998,24 +8178,6 @@
    "last_seen": "2026-11-28T02:56"
   },
   {
-   "id": "687d71a171337bcd",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Ils ont enlevé ma vie\" : Tedy, grièvement blessé lors d'une manifestation à Toulouse, prend la parole",
-   "summary": "Lors de la manifestation du 24 octobre 2026 à Toulouse, Tedy a reçu une grenade au niveau de sa main droite. Il a perdu son pouce, son index et une partie de son majeur. Le jeune homme de 20 ans, toujours en rééducation, parle d'un \"traumatisme\" et espère que justice sera faite.",
-   "link": "https://www.ici.fr/occitanie/haute-garonne-31/toulouse/ils-ont-enleve-ma-vie-tedy-grievement-blesse-lors-d-une-manifestation-a-toulouse-prend-la-parole-7205871?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-26T20:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
    "id": "570665df84867fb3",
    "zone": "montpellier",
    "affects": [],
@@ -8032,96 +8194,6 @@
    "soon": false,
    "first_seen": "2026-11-26T20:25",
    "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "869dbb352f581d3d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les opposants au banquet du Canon français vont organiser trois rassemblements à Biarritz pour bloquer l'événement",
-   "summary": "Plusieurs collectifs prévoient des rassemblements devant le lieu où doit se tenir l'événement, mais aussi des opérations escargots et une manifestation samedi 28 novembre au matin.",
-   "link": "https://www.franceinfo.fr/societe/racisme/les-opposants-au-banquet-du-canon-francais-vont-organiser-trois-rassemblements-a-biarritz-pour-bloquer-l-evenement_8301837.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-26T18:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "eefd7b00066e51c3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"La pensée anti-juifs obsédait Jordan Bardella\" : ce qu'il faut retenir des nouvelles révélations sur des écrits antisémites attribués au patron du Rassembleme…",
-   "summary": "Deux mois après les premières révélations de Mediapart, le site d'investigation et \"Le Monde\" publient de nouveaux messages antisémites attribués au leader d'extrême droite.",
-   "link": "https://www.franceinfo.fr/politique/jordan-bardella/la-pensee-anti-juifs-obsedait-jordan-bardella-ce-qu-il-faut-retenir-des-nouvelles-revelations-sur-des-ecrits-antisemites-attribues-au-patron-du-rassemblement-national_8300919.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-26T18:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "bd5dcb41afa28500",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Caccia, presidio contro la legge “sparatutto”. M5s, Avs e Pd in piazza: “La aboliremo una volta al governo. FI? Per ora solo parole”",
-   "summary": "Piazza Santi Apostoli a Roma si è riempita di cittadini, associazioni e rappresentanti politici scesi in piazza per chiedere il ritiro del ddl caccia , la legge ribattezzata “sparatutto” che arriverà domani in Aula per la discussione generale. Al presidio nazionale, promosso da 76 associazioni ambi…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/26/legge-caccia-presidio-opposizioni-notizie/8584831/",
-   "published": "2026-11-26T16:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "cfaa14967a16fc58",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La maison d’arrêt de Saint-Brieuc atteint un taux d’occupation critique de 250%",
-   "summary": "Avec 211 détenus pour seulement 84 places, l’unique établissement pénitentiaire des Côtes-d’Armor atteint un taux d’occupation critique de 250% en ce mois de novembre. Une surpopulation chronique qui pèse lourdement sur les conditions de travail des agents et le quotidien des familles.",
-   "link": "https://www.ici.fr/bretagne/cotes-d-armor-22/saint-brieuc/la-maison-d-arret-de-saint-brieuc-atteint-un-taux-d-occupation-critique-de-250-2670361?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-26T16:21",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "ed3e24d353e68709",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Colère étudiante : le ministre de l'Enseignement supérieur appelle à cesser \"immédiatement\" les blocages d'universités",
-   "summary": "Interrogé ce jeudi alors que les étudiants sont appelés à manifester dans la journée, Philippe Baptiste appelle à cesser les blocages d'universités \"immédiatement\". Le ministre de l'Enseignement supérieur réaffirme par ailleurs sa fermeté sur la tenue des examens.",
-   "link": "https://www.ici.fr/infos/education/colere-sociale-le-ministre-de-l-enseignement-superieur-appelle-a-cesser-immediatement-les-blocages-d-universites-9966800?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-26T16:08",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-27T03:00"
   },
   {
    "id": "625daa1066011579",
@@ -8176,24 +8248,6 @@
    "soon": false,
    "first_seen": "2026-11-26T11:28",
    "last_seen": "2026-11-27T11:55"
-  },
-  {
-   "id": "1a05c813feea8b4c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Affaire Jordan Bardella : de nouveaux messages Facebook relancent l’affaire malgré les dénégations du président du RN",
-   "summary": "Jordan Bardella, président du Rassemblement national, est de nouveau accusé d’antisémitisme après la publication, jeudi 26 novembre 2026, de nouveaux écrits de jeunesse par Mediapart et Le Monde. Ces messages, datant...",
-   "link": "https://www.midilibre.fr/2026/11/26/affaire-jordan-bardella-de-nouveaux-messages-facebook-relancent-laffaire-malgre-les-denegations-du-president-du-rn-13672117.php",
-   "published": "2026-11-26T08:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-27T03:00"
   },
   {
    "id": "88acb45372ee66bf",
@@ -8304,24 +8358,6 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
-   "id": "4d0d345cb156ccba",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Après l’installation de 400 caravanes, le maire de cette ville rachète deux terrains pour stopper l’occupation illégale",
-   "summary": "Lundi 23 novembre dernier, le conseil municipal de Berck (Pas-de-Calais) a acté l’achat de deux parcelles de terrain face au cimetière de la ville. Une acquisition qui a pour but de régler les problèmes...",
-   "link": "https://www.midilibre.fr/2026/11/25/apres-linstallation-de-400-caravanes-le-maire-de-cette-ville-rachete-deux-terrains-pour-stopper-loccupation-illegale-13671473.php",
-   "published": "2026-11-25T19:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T19:54",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
    "id": "00e5746565d0c667",
    "zone": "montpellier",
    "affects": [],
@@ -8338,114 +8374,6 @@
    "soon": false,
    "first_seen": "2026-11-25T10:01",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "cbb02841a13afff6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Firenze Marathon, ci siamo. Si alza il sipario sulla corsa. Un’altra edizione da record",
-   "summary": "di FIRENZE È diventata un ‘cult’ nel vasto universo delle maratone. Domenica prossima alle 8.30 con partenza (e arrivo) in piazza del Duomo prende il via la Estra Firenze Marathon , una delle più suggestive che si disputano sulla lunga distanza, giunta quest’anno alla 42a edizione. Nacque nel 1984…",
-   "link": "https://www.lanazione.it/firenze/cronaca/firenze-marathon-ci-siamo-si-9cda43ac",
-   "published": "2026-11-25T06:12",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "3898ffd4b0852fcf",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Apprezzabile la presa di distanza degli studenti\"",
-   "summary": "FIRENZE In merito a quanto accaduto ieri l’altro al \"Galilei\" di Firenze, relativi alla devastazione della scuola e alle scritte omofobe, vale la pena di precisare alcuni particolari. È senz’altro apprezzabile la presa di distanza degli studenti, che però tendono ad attribuire i comportamenti vanda…",
-   "link": "https://www.lanazione.it/firenze/cronaca/apprezzabile-la-presa-6505d146",
-   "published": "2026-11-25T05:44",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "07771cf7e1ae9c63",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Galilei inagibile dopo il raid. Per gli studenti torna la Dad: \"Speriamo di riaprire lunedì\"",
-   "summary": "di FIRENZE Si collegheranno dal proprio pc, da casa, come nei mesi più bui del Covid. Torna la Dad , la famigerata didattica a distanza, ma stavolta non certo per un’emergenza sanitaria, ma per le ferite inflitte da una furia vandalica. Dopo due giorni di stop alla didattica (ieri e ieri l’altro) c…",
-   "link": "https://www.lanazione.it/firenze/cronaca/galilei-inagibile-dopo-il-raid-74097f22",
-   "published": "2026-11-25T05:37",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "97e4b3881dfe8112",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tra bancarelle, luci, elfi e sapori toscani a Scandicci si accende lo spirito del Natale",
-   "summary": "Arancio Natale. Arancio come le divise dei volontari dell’Humanitas. L’atmosfera delle feste sta per invadere Scandicci con due imperdibili appuntamenti dedicati all’artigianato, alla tradizione e al divertimento per tutta la famiglia. Si parte domenica dalle 9 alle 19, in piazza Vittorio Veneto a…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tra-bancarelle-luci-elfi-e-962ae4b5",
-   "published": "2026-11-25T05:17",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "8841fa0b54b48386",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Brucianesi più sicura. Nuovi semafori in arrivo per ridurre la velocità",
-   "summary": "LASTRA A SIGNA Via libera ai nuovi semafori a Brucianesi, dove i residenti protestano da sempre per l’eccessiva velocità e la pericolosità della strada. È stato infatti approvato dalla giunta comunale il documento di indirizzo alla progettazione per la realizzazione di nuovi impianti semaforici del…",
-   "link": "https://www.lanazione.it/firenze/cronaca/brucianesi-piu-sicura-nuovi-semafori-e2d74c23",
-   "published": "2026-11-25T04:58",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-27T03:00"
-  },
-  {
-   "id": "2b1867338eb82500",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "L'université Paul-Valéry de Montpellier de nouveau fermée après des blocages",
-   "summary": "La présidente de l'université Paul-Valéry annonce mardi 24 novembre une nouvelle fermeture administrative de ses sites jusqu'au lundi 7 décembre. Rouverts ce lundi après une première fermeture administrative, \"des actions violentes ont mis les personnels et étudiants\" en danger.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/montpellier-l-universite-paul-valery-a-nouveau-fermee-apres-des-blocages-8519175?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-24T17:58",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T01:24",
-   "last_seen": "2026-11-27T03:00"
   },
   {
    "id": "b68a12d424fcc401",
