@@ -5,7 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 647,
+  "ms": 630,
   "error": ""
  },
  {
@@ -13,17 +13,8 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 3,
-  "ms": 422,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 93,
-  "kept": 5,
-  "ms": 1122,
+  "kept": 2,
+  "ms": 417,
   "error": ""
  },
  {
@@ -32,34 +23,7 @@
   "ok": true,
   "items": 100,
   "kept": 11,
-  "ms": 1278,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 52,
-  "kept": 0,
-  "ms": 1327,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 39,
-  "kept": 0,
-  "ms": 1330,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 25,
-  "kept": 0,
-  "ms": 1332,
+  "ms": 1324,
   "error": ""
  },
  {
@@ -67,17 +31,17 @@
   "name": "Libertas.sm",
   "ok": true,
   "items": 100,
-  "kept": 1,
-  "ms": 1349,
+  "kept": 0,
+  "ms": 1338,
   "error": ""
  },
  {
-  "id": "ici_nat",
-  "name": "ICI 全国",
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 44,
-  "kept": 2,
-  "ms": 128,
+  "items": 91,
+  "kept": 4,
+  "ms": 1377,
   "error": ""
  },
  {
@@ -86,25 +50,34 @@
   "ok": true,
   "items": 16,
   "kept": 1,
-  "ms": 236,
+  "ms": 126,
   "error": ""
  },
  {
   "id": "franceinfo",
   "name": "franceinfo",
   "ok": true,
-  "items": 29,
-  "kept": 7,
-  "ms": 306,
+  "items": 26,
+  "kept": 4,
+  "ms": 201,
   "error": ""
  },
  {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
+  "id": "ici_nat",
+  "name": "ICI 全国",
   "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 475,
+  "items": 44,
+  "kept": 2,
+  "ms": 210,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 8,
+  "ms": 1345,
   "error": ""
  },
  {
@@ -113,25 +86,7 @@
   "ok": true,
   "items": 25,
   "kept": 1,
-  "ms": 442,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 9,
-  "ms": 1415,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 127,
-  "kept": 3,
-  "ms": 1156,
+  "ms": 238,
   "error": ""
  },
  {
@@ -140,7 +95,52 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1771,
+  "ms": 1681,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 38,
+  "kept": 0,
+  "ms": 4567,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 3024,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 52,
+  "kept": 0,
+  "ms": 4578,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 19,
+  "kept": 0,
+  "ms": 4580,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 115,
+  "kept": 3,
+  "ms": 3142,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 11198,
+  "ms": 10833,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
