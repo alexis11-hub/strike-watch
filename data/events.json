@@ -1,6 +1,96 @@
 {
- "updated": "2026-12-19T02:39",
+ "updated": "2026-12-19T08:34",
  "events": [
+  {
+   "id": "520fae9193962ff3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Lors de la mobilisation du 19 décembre, les forces de l'ordre misent sur un dispositif \"massif\" et \"mobile\" pour éviter les violences, indique la porte-parole…",
+   "summary": "De nombreux contrôles sont prévus, notamment dans les gares et sur les axes routiers en amont des manifestations. 70 000 policiers et gendarmes sont mobilisés samedi.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/video-lors-de-la-mobilisation-du-19-decembre-les-forces-de-l-ordre-misent-sur-un-dispositif-massif-et-mobile-pour-eviter-les-violences-indique-la-porte-parole-de-la-police-nationale_8336229.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T07:53",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "bed1ffbbbc15ca2b",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : des appels à manifester dans de nombreuses villes, 70 000 policiers et gendarmes déployés en France",
+   "summary": "Les manifestations sont interdites dans les centres-villes et \"à proximité des centres commerciaux\", a annoncé le ministre de l'Intérieur, Laurent Nuñez. Cette mesure répond aux inquiétudes des commerçants, qui craignent de nouvelles violences pour ce dernier week-end avant Noël.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T07:02",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "c5bd4b097476d88a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : comment les autorités comptent-elles sécuriser les centres-villes, les centres commerciaux et les gares ?",
+   "summary": "Le gouvernement a prévu un dispositif sécuritaire massif, avec 70 000 policiers et gendarmes mobilisés. Il veut éviter que les scènes de violences survenues le 17 octobre ne se reproduisent en ce dernier week-end avant Noël.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-comment-les-autorites-comptent-elles-securiser-les-centres-villes-les-centres-commerciaux-et-les-gares_8334807.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T07:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "25b2e1f9ee1b42bf",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Pitti accorcia gli orari. A rischio quindici precari: \"Così si taglia il lavoro\"",
+   "summary": "Un’assemblea pubblica davanti agli Uffizi per lanciare l’allarme sul taglio degli orari di Palazzo Pitti e tenere alta l’attenzione sui livelli occupazionali di Ales, la società in house del Ministero della Cultura. Ieri mattina, tra le 10.30 e le 11.30, Filcams Cgil Firenze e UilTucs Toscana hanno…",
+   "link": "https://www.lanazione.it/firenze/cronaca/pitti-accorcia-gli-orari-a-43db3eb4",
+   "published": "2026-12-19T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "7eebe43081575e8d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Scontro sul taglio degli alberi. La Sinistra unita non ci sta: \"Le nuove piante saranno 52 in più\"",
+   "summary": "SESTO Solo polemiche pretestuose. I capigruppo e segretari della maggioranza, Pd, Avs e Per Sesto, bollano così le proteste a proposito del taglio di 22 alberi in piazza Vittorio Veneto previsto nel progetto di riqualificazione dell’area di fronte al Comune che partirà subito dopo le vacanze di Nat…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scontro-sul-taglio-degli-alberi-6dcda621",
+   "published": "2026-12-19T05:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
   {
    "id": "87908eb36b4b569e",
    "zone": "fr_national",
@@ -17,7 +107,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "caf474ea649b9914",
@@ -35,7 +125,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "54867d88d9177d1a",
@@ -89,7 +179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -107,7 +197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "f27e23752ca3c560",
@@ -179,7 +269,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -233,7 +323,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "6c60c3e53d7a633b",
@@ -1644,24 +1734,6 @@
    "last_seen": "2026-11-28T11:19"
   },
   {
-   "id": "02782fe91d7ab323",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Manifestation du 28 novembre à Lille : un accord trouvé entre \"Nous Toutes\" et la préfecture sur le parcours",
-   "summary": "La manifestation contre les violences sexistes et sexuelles dans le centre de Lille aura bien lieu ce samedi. Le collectif \"Nous Toutes\" a trouvé un accord sur le parcours avec la préfecture qui avait refusé un premier tracé.",
-   "link": "https://www.ici.fr/hauts-de-france/nord-59/manifestation-du-28-novembre-a-lille-un-accord-trouve-entre-nous-toutes-et-la-prefecture-sur-le-parcours-5675293?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-27T17:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
    "id": "aa72cfe56a8b734b",
    "zone": "firenze",
    "affects": [],
@@ -1680,24 +1752,6 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
-   "id": "8e1e5e964e6d2e01",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Centro antiviolenza. Aumentano gli accessi",
-   "summary": "Sono 145 le donne che, dal 1° gennaio 2026 a oggi, si sono rivolte al Centro antiviolenza Chiama ChiAma (distretto di Riccione) che ha sede a Cattolica, in piazza della Repubblica. Un dato che evidenzia un aumento degli accessi rispetto al 2025, quando le donne prese in carico erano state 133. Nume…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/centro-antiviolenza-aumentano-gli-accessi-a8cc9f2c",
-   "published": "2026-11-25T05:17",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1708,12 +1762,156 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-19T02:39",
+   "published": "2026-12-19T08:34",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "1f1a243a3101ff78",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestations du 19 décembre : à quoi s’attendre pour cette nouvelle journée de mobilisation ?",
+   "summary": "De nombreux messages publiés sur les réseaux sociaux appellent à un « acte X » de la mobilisation contre la vie chère. Le ministère de l’intérieur, qui juge cette journée « à haut risque », a déployé un important dispositif, tandis que dans de nombreuses villes, les préfets ont pris des arrêtés pou…",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/19/manifestations-du-19-decembre-a-quoi-s-attendre-pour-cette-nouvelle-journee-de-mobilisation_6823390_823448.html",
+   "published": "2026-12-19T08:04",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "c86212e270239f0f",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il nuovo tram a batteria è arrivato a Firenze: viaggio nella notte per l’approdo in città. Sarà visitabile in Piazza Beccaria",
+   "summary": "Firenze, 19 dicembre 2026 – Un viaggio lungo tutta la penisola, da Reggio Calabria fino al cuore di Firenze. È arrivato nella notte tra venerdì 18 e sabato 19 dicembre il nuovo tram a batteria , che i fiorentini potranno ammirare da vicino in piazza Beccaria durante le festività natalizie. Un trasp…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-nuovo-tram-a-batteria-e-arrivato-a-firenze-viaggio-nella-notte-per-lapprodo-in-citta-sara-visitabile-in-piazza-beccaria-nmqdd14g",
+   "published": "2026-12-19T07:43",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "381a2b8a6999db69",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Ils sont en train de tuer tout le commerce\": des commerçants parisiens résignés, à l'aube d'une nouvelle journée de mobilisation",
+   "summary": "Dans le quartier de Nation, le chiffre d'affaires des commerçants a chuté au fil des manifestations successives. Dépités, ils abordent le rassemblement du 19 décembre sans illusion.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/reportage-ils-sont-en-train-de-tuer-tout-le-commerce-des-commercants-parisiens-resignes-a-l-aube-d-une-nouvelle-journee-de-mobilisation_8335761.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T07:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "517d7d3d8d38f422",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Une journée d’appel au désordre, un climat insurrectionnel\" : le gouvernement tente d’éviter un nouveau \"17 octobre\" ce samedi",
+   "summary": "Un imposant dispositif de sécurité déployé ce week-end, à travers la France, face aux appels à la mobilisation et à l’insurrection.",
+   "link": "https://www.midilibre.fr/2026/12/19/une-journee-dappel-au-desordre-un-climat-insurrectionnel-le-gouvernement-tente-deviter-un-nouveau-17-octobre-ce-samedi-13711048.php",
+   "published": "2026-12-19T06:01",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "bab7fdf7ef405b86",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Omaggio a Brunelleschi. A Palazzo Strozzi Sacrati la mostra \"Volti e figure\"",
+   "summary": "FIRENZE \"Volti e figure. Brunelleschi dal suo riscoperto ritratto del Buggiano\" è la mostra visitabile a Palazzo Guadagni Strozzi Sacrati in piazza Duomo 10, fino al 14 febbraio 2027. E’ su questa mostra che interviene lo storico dell’arte Antonio Natali: \"Nel 2024 il patrimonio d’arte dell’Opera d…",
+   "link": "https://www.lanazione.it/firenze/cronaca/omaggio-a-brunelleschi-a-1b6189f7",
+   "published": "2026-12-19T05:33",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "2b1d84207ec54811",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sicurezza, rafforzati i controlli. Polizia locale ‘schierata’ sulle strade anche di notte",
+   "summary": "Una decina di persone identificate in una sola notte, verifiche sulle auto sospette e controlli alle attività commerciali. Bellaria Igea Marina rafforza il presidio del territorio , schierando la polizia locale anche nelle ore notturne. A pochi giorni dalla violenta rapina ai danni di due anziani i…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/sicurezza-rafforzati-i-controlli-polizia-09861f58",
+   "published": "2026-12-19T05:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "3d1644a1a91e4c2d",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Migliaia in piazza a Roma con USB e Cambiare Rotta: un’alternativa a repressione e guerra esiste",
+   "summary": "Sabato 12 dicembre a Roma è stata una bellissima giornata, relativamente fredda ma assolata. Da piazza della Repubblica a San Giovanni sono sfilate in corteo decine di migliaia di persone, organizzate da Unione Sindacale di Base, Cambiare Rotta, OSA, Potere al Popolo ed altri. Lavoratori, donne, gi…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/19/corteo-roma-usb-cambiare-rotta-alternativa-guerra-analisi/8604844/",
+   "published": "2026-12-19T05:02",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "f3c3490ab1a2a612",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Tisg, offerta a sorpresa di Sanlorenzo. Ma c’è l’ok per la cessione a Sri. Operai in sciopero: \"Ora gli arretrati\"",
+   "summary": "Marina di Carrara Il futuro di The Italian Sea Group è legato al piano di acquisizione di Sri Global , ma sul tavolo arriva inattesa una nuova offerta vincolante da parte di Sanlorenzo . Se il tribunale di Firenze ha aperto formalmente il concordato preventivo in continuità indiretta, nei cantieri…",
+   "link": "https://www.lanazione.it/firenze/cronaca/tisg-offerta-a-sorpresa-di-e9d484b2",
+   "published": "2026-12-19T04:25",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -1731,7 +1929,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -1749,7 +1947,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "35fec45f6724d989",
@@ -1767,7 +1965,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "4d2991b2631f45b8",
@@ -1785,7 +1983,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "de412884669fe872",
@@ -1839,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "7c9a216b3ac4f36b",
@@ -1857,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "1bc5fe4029c42dc5",
@@ -1875,7 +2073,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "116aa3ca997caea9",
@@ -1911,7 +2109,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "33e7dca8c52325a0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Crainte de débordements, manifestations interdites : à quoi faut-il s'attendre pour la mobilisation de ce samedi ?",
+   "summary": "La coordination des gilets jaunes, des organisations de jeunesse et des syndicats appellent à une nouvelle journée de mobilisation ce samedi. Le gouvernement craint des débordements à l'image du 17 octobre alors que des appels à ériger \"des barricades\" ont été recensés sur les réseaux sociaux.",
+   "link": "https://www.ici.fr/infos/economie-social/crainte-de-debordements-manifestations-interdites-a-quoi-faut-il-s-attendre-pour-la-mobilisation-de-ce-samedi-7538257?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-18T18:36",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T08:34",
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "b0ec2aeafdbb1a36",
@@ -1929,7 +2145,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "c3e02b58040d08b1",
@@ -1947,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -1983,7 +2199,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "40690485c191c35d",
@@ -2091,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "fe4e9124ddcea810",
@@ -2109,7 +2325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "dcece3d9692c96a7",
@@ -2181,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "50be89fa887cd70e",
@@ -2199,7 +2415,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -2217,7 +2433,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "aaca9480fc17477a",
@@ -2469,7 +2685,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "c8d692c244840b2d",
@@ -2505,7 +2721,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -2523,7 +2739,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "250127e223f6497b",
@@ -2577,7 +2793,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "47b150dc215c361a",
@@ -2775,7 +2991,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -2847,7 +3063,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -4485,7 +4701,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-19T02:39"
+   "last_seen": "2026-12-19T08:34"
   },
   {
    "id": "07fb5dd47b54bdaf",
@@ -8430,60 +8646,6 @@
    "last_seen": "2026-11-30T14:44"
   },
   {
-   "id": "c9d976bb4438ab9f",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Dans le Pas-de-Calais inondé, la colère des sinistrés : « Ce n’est plus possible. Je ne vais pas attendre tous les hivers le moment où l’eau monte chez moi »",
-   "summary": "Plus de 200 communes du département ont été touchées par la montée des eaux de la rivière Canche. Alors que la décrue s’amorce, les habitants cherchent des responsables et redoutent la suite de l’hiver.",
-   "link": "https://www.lemonde.fr/planete/article/2026/11/27/dans-le-pas-de-calais-inonde-le-ras-le-bol-des-sinistres-faut-imaginer-ce-que-c-est-l-eau-boueuse-qui-monte-chez-vous_6815928_3244.html",
-   "published": "2026-11-27T20:15",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "54481db5a96cc302",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Legge elettorale, La Russa: “Se la Consulta dice no all’indicazione del premier è un indebito aiuto alla sinistra”. Le proteste: “È una minaccia”",
-   "summary": "Se la Corte costituzionale intervenisse sulla legge elettorale per stabilire che l’indicazione del premier non si può fare, sarebbe un “ indebito aiuto alla sinistra , una violazione della costituzione”. È polemica per le parole pronunciate dal presidente del Senato Ignazio La Russa , durante un in…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/27/legge-elettorale-la-russa-consulta-polemiche-notizie/8586156/",
-   "published": "2026-11-27T20:08",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "64390e671ac7f710",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Canon français à Biarritz : les opposants veulent bloquer les accès, une mobilisation annoncée et des tensions redoutées",
-   "summary": "À l’occasion du banquet du Canon français, organisé ce samedi 28 novembre à la halle d’Iraty de Biarritz, plusieurs collectifs appellent à une mobilisation massive. Entre blocages des accès, rassemblements festifs et dispositif de sécurité, les organisateurs se préparent à une journée sous tension.",
-   "link": "https://www.ici.fr/nouvelle-aquitaine/pyrenees-atlantiques-64/bayonne/canon-francais-a-biarritz-trois-points-de-blocage-une-mobilisation-annoncee-et-des-tensions-redoutees-9869326?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-27T18:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
    "id": "b80438f91c2c774d",
    "zone": "montpellier",
    "affects": [],
@@ -8518,24 +8680,6 @@
    "soon": false,
    "first_seen": "2026-11-27T20:32",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "1640bf8b4157d3c7",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 28 novembre : les marchés de Noël \"constituent une vulnérabilité supplémentaire\", selon Laurent Nuñez",
-   "summary": "Les préfets vont devoir être particulièrement attentifs à la sécurisation des marchés de Noël qui \"constituent une vulnérabilité supplémentaire\", en marge des nouvelles manifestations prévues ce samedi 28 novembre, indique le ministre de l'Intérieur dans un télégramme consulté vendredi par l'AFP.",
-   "link": "https://www.ici.fr/infos/economie-social/mobilisation-du-28-novembre-les-marches-de-noel-constituent-une-vulnerabilite-supplementaire-selon-laurent-nunez-7510034?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-27T14:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-11-28T02:56"
   },
   {
    "id": "4deca3fe379aeaec",
@@ -8664,42 +8808,6 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
-   "id": "2ac20f47bdf23685",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 26 novembre : malgré le recul des blocages, les lycéens et étudiants veulent poursuivre le combat et appellent à manifester samedi 28",
-   "summary": "Malgré le recul des blocages, les organisations de jeunesse étaient à nouveau dans la rue ou devant les établissements ce 26 novembre. Selon le ministère de l’Éducation, 16 % des établissements du supérieur étaient...",
-   "link": "https://www.midilibre.fr/2026/11/26/mobilisation-du-26-novembre-malgre-le-recul-des-blocages-les-lyceens-et-etudiants-veulent-poursuivre-le-combat-et-appellent-a-manifester-samedi-28-13673256.php",
-   "published": "2026-11-26T21:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T03:00",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "570665df84867fb3",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un cœur géant, un sapin et un appel à consommer local : Montpellier lance Noël après des semaines difficiles dans le centre-ville",
-   "summary": "Après des semaines de manifestations et de dégradations, la ville a renoué avec la magie de Noël, le jour de son anniversaire, c’était le 26 novembre 985. Entre appel à soutenir les commerçants et tradition…",
-   "link": "https://www.midilibre.fr/2026/11/26/un-coeur-geant-un-sapin-et-un-appel-a-consommer-local-montpellier-lance-noel-apres-des-semaines-difficiles-dans-le-centre-ville-13673231.php",
-   "published": "2026-11-26T19:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T20:25",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
    "id": "625daa1066011579",
    "zone": "firenze",
    "affects": [],
@@ -8718,24 +8826,6 @@
    "last_seen": "2026-11-28T11:19"
   },
   {
-   "id": "88acb45372ee66bf",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le zone rosse si allargano. Il Prefetto ha firmato: altre 13 strade nella lista",
-   "summary": "Adesso c’è anche il nero su bianco. Le zone a vigilanza rafforzata si allargano a Firenze e il provvedimento della Prefettura mette in fila le strade interessate, ampliando quanto già emerso nei rumors del Comitato provinciale per l’ordine e la sicurezza pubblica di lunedì, al quale aveva partecipa…",
-   "link": "https://www.lanazione.it/firenze/cronaca/le-zone-rosse-si-allargano-b3121fc2",
-   "published": "2026-11-26T05:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
    "id": "0af35072fc113297",
    "zone": "rimini",
    "affects": [],
@@ -8752,42 +8842,6 @@
    "soon": false,
    "first_seen": "2026-11-26T11:28",
    "last_seen": "2026-11-29T00:33"
-  },
-  {
-   "id": "0f1b4e184a0cd541",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sesto accende il suo Natale. La pista sul ghiaccio è regina, mercatini in piazza IV Novembre",
-   "summary": "sesto fiorentino La pista del ghiaccio in piazza Vittorio Veneto come attrazione principale, in particolare per bambini e ragazzi, affiancata però da tante iniziative e anche da alcune novità. Un calendario ampio quello organizzato, nel periodo natalizio, dal Comune di Sesto in collaborazione con i…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sesto-accende-il-suo-89ebc985",
-   "published": "2026-11-26T05:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "ac25d9f5ca646ba5",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Variante di Grassina: \"Ci avvicina a Firenze e cambia gli equilibri\"",
-   "summary": "La nuova iniezione di liquidità per la Variante di Grassina riaccende il dibattito politico sugli assetti istituzionali del territorio. Con lo stanziamento di ulteriori 3,5 milioni di euro deliberato dalla Regione per fronteggiare il caro prezzi e garantire la prosecuzione del secondo lotto tra Cap…",
-   "link": "https://www.lanazione.it/firenze/cronaca/variante-di-grassina-ci-avvicina-fa01984a",
-   "published": "2026-11-26T04:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-28T02:56"
   },
   {
    "id": "a86678d2d6ab967a",
@@ -8842,60 +8896,6 @@
    "soon": false,
    "first_seen": "2026-11-25T10:01",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "b68a12d424fcc401",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Studente morto alla Sapienza, protesta e danni in sede Lazio Disco",
-   "summary": "Digos indaga sull'irruzione degli studenti. Rocca, 'denunceremo i violenti'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/24/studente-morto-alla-sapienza-protesta-e-danni-in-sede-lazio-disco_4b3de532-e577-4578-ae2d-ede8a4d4933e.html",
-   "published": "2026-11-24T16:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "5c89a52933510cac",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilitazione contro una preside in Friuli, ci sarà reggenza temporanea",
-   "summary": "Sindacati e famiglie a S. Daniele, 'primo passo ma servono garanzie definitive'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/24/mobilitazione-contro-una-preside-in-friuli-ci-sara-reggenza-temporanea_e8626635-95f6-4aa1-8af3-3e2e53a8a39c.html",
-   "published": "2026-11-24T12:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-28T02:56"
-  },
-  {
-   "id": "72dac21585e7d88f",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Aule vuote in tribunale a Torino per sciopero avvocati",
-   "summary": "Fra le poche cause discusse una richiesta di estradizione dal Brasile",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/24/aule-vuote-in-tribunale-a-torino-per-sciopero-avvocati_590f4dae-d3f9-4e6b-bd6b-0b7aef2c73b8.html",
-   "published": "2026-11-24T12:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-24T17:03",
-   "last_seen": "2026-11-28T02:56"
   }
  ]
 }
