@@ -1,6 +1,60 @@
 {
- "updated": "2026-12-19T14:38",
+ "updated": "2026-12-19T18:48",
  "events": [
+  {
+   "id": "fdc425a778971243",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "EN DIRECT Mobilisation du 19 décembre : 73 000 manifestants en France ce samedi, tensions au centre de Montpellier… Suivez le mouvement en région",
+   "summary": "Ce samedi 19 décembre, de nombreux Français seront réunis dans les rues et un peu partout à l’occasion d’une manifestation nationale. D’aucuns aimeraient que cette journée ait la même ampleur que celle du 17 octobre....",
+   "link": "https://www.midilibre.fr/2026/12/19/en-direct-mobilisation-du-19-decembre-un-nouveau-17-octobre-attendu-dans-le-pays-plus-de-1-500-actions-programmees-ce-samedi-13711711.php",
+   "published": "2026-12-19T18:57",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "81eaea9bf9569061",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : 73 000 personnes ont manifesté dans toute la France, dont 5 500 à Paris, selon le ministère de l'Intérieur",
+   "summary": "Les appels à manifester samedi contre la vie chère se sont multipliés dans de nombreuses villes de France, notamment sur les réseaux sociaux, émanant du mouvement des gilets jaunes et d'une partie des lycéens et des étudiants.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T18:53",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "d353ca72a3c95e6f",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Bassetti va da Gilli e spende 16 euro per cappuccino, caffè e acqua. L’infettivologo: “Il conto vi sembra eccessivo?”",
+   "summary": "Firenze, 19 dicembre 2026 – Dipende come si legge, quella domanda e quello scontrino. Sono prezzi giustificati, oppure valgono per una delle location più belle del mondo? In fondo è la domanda delle domande, che sicuramente fa parlare, fa commentare. L’ infettivologo genovese Matteo Bassetti pubbli…",
+   "link": "https://www.lanazione.it/firenze/cronaca/bassetti-gilli-scontrino-piazza-della-repubblica-tx9hf3cw",
+   "published": "2026-12-19T18:08",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
   {
    "id": "71923dc768d90981",
    "zone": "montpellier",
@@ -89,7 +143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "7eebe43081575e8d",
@@ -107,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "87908eb36b4b569e",
@@ -143,7 +197,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "54867d88d9177d1a",
@@ -197,7 +251,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -215,7 +269,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "f27e23752ca3c560",
@@ -287,7 +341,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1734,6 +1788,204 @@
    "last_seen": "2026-11-28T19:01"
   },
   {
+   "id": "3b6b03e90b8b84ae",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+   "summary": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI.",
+   "link": "https://www.ici.fr/infos/economie-social/direct-mobilisation-du-19-decembre-un-samedi-classe-a-haut-risque-suivez-cette-nouvelle-journee-de-manifestations-7120012?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-19T19:41",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "a6594b1692544687",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Je crois qu'on a été invisibles\" : à Paris, une capitale verrouillée par les forces de l'ordre et une mobilisation en berne",
+   "summary": "Un peu plus de 5 000 personnes ont manifesté à Paris, dans le calme malgré quelques heurts en début de soirée. Les autorités avaient déployé un dispositif très imposant pour éviter de vivre un \"17 octobre bis\".",
+   "link": "https://www.franceinfo.fr/societe/manifestations/je-crois-qu-on-a-ete-invisibles-a-paris-une-capitale-verrouillee-par-les-forces-de-l-ordre-et-une-mobilisation-en-berne_8336658.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T19:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "57d563f7ab669a1a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : \"C'est une journée de commerce complètement gâchée à Paris\", déplore l'Umih",
+   "summary": "Le président de l'Union des métiers et des industries de l'hôtellerie de Paris-Île-de-France déplore les conséquences de la mobilisation du 19 décembre sur les commerces de la capitale",
+   "link": "https://www.franceinfo.fr/societe/manifestations/mobilisation-du-19-decembre-c-est-une-journee-de-commerce-completement-gachee-a-paris-deplore-l-umih_8336781.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T19:13",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-19T18:48",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "66042b7f81093cee",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "“Riprendiamoci la città”, terminato il corteo per il diritto alla casa: oltre 400 manifestanti in piazza. “Continuiamo a lottare”",
+   "summary": "Firenze, 19 dicembre 2026 – Un nuovo corteo ha attraversato le strade di Firenze, oggi, 19 dicembre , per difendere il diritto alla casa e richiedere maggiori tutele per le fasce più deboli. La manifestazione, che ha riunito oltre 400 partecipanti , è stata organizzata dall’ Assemblea per lo Sciope…",
+   "link": "https://www.lanazione.it/firenze/cronaca/corteo-manifestazione-firenze-oggi-f08l84lm",
+   "published": "2026-12-19T18:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "ad3538add2f4ba7f",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : 76 personnes interpellées lors du rassemblement à Montpellier",
+   "summary": "Au moins 76 personnes ont été interpellées samedi 19 décembre à Montpellier dans le cadre de la mobilisation contre la vie chère. Des appels à manifester avaient été lancés un peu partout dans la ville. Des rassemblements interdits par la préfecture de l'Hérault.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-du-19-decembre-une-douzaine-de-personnes-interpellees-des-le-milieu-de-matinee-a-montpellier-8056478?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-19T17:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "73f36ddac6f05c2f",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le point sur les rassemblements à Paris et en régions pour la mobilisation du 19 décembre",
+   "summary": "La nouvelle journée de mobilisation contre la vie chère a débuté samedi. Les autorités ont mobilisé 70 000 policiers et gendarmes sur l'ensemble du territoire.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/le-point-sur-les-rassemblements-a-paris-et-en-regions-pour-la-mobilisation-du-19-decembre_8336592.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T17:14",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "86dc547ed3137a35",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Presidio contro il caro vita, circa 100 persone all'Arco della Pace a Milano",
+   "summary": "Convocato da Milano in Piazza, alla Decathlon protesta dei lavoratori",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/19/presidio-contro-il-caro-vita-circa-100-persone-allarco-della-pace_ba711e26-4a17-4188-9849-71edc64e1084.html",
+   "published": "2026-12-19T16:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "6d188ebd58166b35",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Un polo logistico al posto del bosco: la protesta degli attivisti contro la cancellazione di 10mila metri quadrati di verde nel Veneziano",
+   "summary": "È braccio di ferro ad Arino , frazione del comune veneziano di Dolo, dove dal 15 dicembre gli attivisti aderenti al Coordinamento Stop Polo Logistico stanno protestando contro il taglio del bosco del Cainello . Il bosco, con querce, aceri, faggi e carpini e una avifauna importante, si estende su ci…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/19/polo-logistico-arino-bosco-cainello-notizie/8608050/",
+   "published": "2026-12-19T16:12",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "89674a065eea2e07",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "EN DIRECT, mobilisations du 19 décembre : 73 000 personnes ont manifesté en France, dont 5 500 à Paris, selon le ministère de l’intérieur",
+   "summary": "« On est au moment où c’est la tombée de la nuit et où effectivement on est un peu inquiets pour la fin de la soirée », a affirmé Ariel Weil, maire (Parti socialiste) de Paris Centre, soulignant que les forces de l’ordre étaient « très présentes ». Selon la préfecture de police, 44 interpellations…",
+   "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-de-nombreuses-interpellations-place-de-la-republique-a-paris-des-corteges-sauvages-a-marseille_6823412_823448.html",
+   "published": "2026-12-19T16:09",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "c28ed7480f32af31",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Canon français à Valenciennes : 150 manifestants réunis à Anzin pour un \"contre banquet\"",
+   "summary": "150 manifestants ont défilé dans les rues d'Anzin ce samedi, pour s'opposer au banquet du canon français, organisé à Valenciennes ce week-end. La manifestation s'est déroulée dans le calme. Les forces de l'ordre étaient présentes en nombre pour éviter tout débordement.",
+   "link": "https://www.ici.fr/hauts-de-france/nord-59/anzin/cannon-francais-a-valenciennes-150-manifestants-reunis-a-anzin-pour-un-contre-banquet-5164530?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-19T16:07",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T18:48",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
    "id": "0be39036d7473e69",
    "zone": "fr_national",
    "affects": [],
@@ -1770,24 +2022,6 @@
    "last_seen": "2026-12-19T14:38"
   },
   {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-19T14:38",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-19T14:38"
-  },
-  {
    "id": "47c41f1b7cef91f0",
    "zone": "fr_national",
    "affects": [],
@@ -1803,7 +2037,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "3eb359242ed7639d",
@@ -1824,24 +2058,6 @@
    "last_seen": "2026-12-19T14:38"
   },
   {
-   "id": "6fbd19ac987bf8f5",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 19 décembre : une douzaine de personnes interpellées dès le milieu de matinée à Montpellier",
-   "summary": "Une douzaine de personnes ont été interpellées samedi 19 décembre matin à Montpellier pour attroupement. Des appels à manifester ont été lancés un peu partout dans la ville. Des rassemblements interdits par la préfecture de l'Hérault",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-du-19-decembre-une-douzaine-de-personnes-interpellees-des-le-milieu-de-matinee-a-montpellier-8056478?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-19T12:15",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-19T14:38"
-  },
-  {
    "id": "30ae0566acb34044",
    "zone": "fr_national",
    "affects": [],
@@ -1855,6 +2071,24 @@
    "published": "2026-12-19T12:15",
    "dates": "",
    "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T14:38",
+   "last_seen": "2026-12-19T18:48"
+  },
+  {
+   "id": "6fbd19ac987bf8f5",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation du 19 décembre : une douzaine de personnes interpellées dès le milieu de matinée à Montpellier",
+   "summary": "Une douzaine de personnes ont été interpellées samedi 19 décembre matin à Montpellier pour attroupement. Des appels à manifester ont été lancés un peu partout dans la ville. Des rassemblements interdits par la préfecture de l'Hérault",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/mobilisation-du-19-decembre-une-douzaine-de-personnes-interpellees-des-le-milieu-de-matinee-a-montpellier-8056478?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-19T12:15",
+   "dates": "",
+   "national": false,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
    "last_seen": "2026-12-19T14:38"
@@ -1893,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "1f1a243a3101ff78",
@@ -1929,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "381a2b8a6999db69",
@@ -1965,7 +2199,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "bab7fdf7ef405b86",
@@ -1983,7 +2217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2001,7 +2235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2037,7 +2271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -2055,7 +2289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -2163,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "7c9a216b3ac4f36b",
@@ -2181,7 +2415,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "1bc5fe4029c42dc5",
@@ -2199,7 +2433,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2235,7 +2469,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "33e7dca8c52325a0",
@@ -2289,7 +2523,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -2523,7 +2757,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "50be89fa887cd70e",
@@ -2541,7 +2775,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -2559,7 +2793,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "aaca9480fc17477a",
@@ -2847,7 +3081,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -2865,7 +3099,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "250127e223f6497b",
@@ -2919,7 +3153,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T14:38"
+   "last_seen": "2026-12-19T18:48"
   },
   {
    "id": "47b150dc215c361a",
