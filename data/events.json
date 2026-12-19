@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:39",
+ "updated": "2026-12-19T02:39",
  "events": [
   {
    "id": "87908eb36b4b569e",
@@ -17,7 +17,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "caf474ea649b9914",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "54867d88d9177d1a",
@@ -71,7 +71,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "aa0e7f6d4da55adb",
@@ -89,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "f27e23752ca3c560",
@@ -179,7 +179,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -233,7 +233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "6c60c3e53d7a633b",
@@ -1698,6 +1698,42 @@
    "last_seen": "2026-11-28T02:56"
   },
   {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-19T02:39",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-19T02:39"
+  },
+  {
+   "id": "fd2c9816f0fffe93",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Perde il lavoro a 63 anni: “Niente pensione sociale”. Lui fa ricorso e lo vince",
+   "summary": "Firenze, 19 dicembre 2026 – Un lavoro precario dopo anni di disoccupazione , poi la speranza di arrivare alla pensione e un altro ostacolo, questa volta burocratico. Per un uomo di 63 anni, rimasto senza un’occupazione stabile per gran parte della sua vita lavorativa, anche l’accesso all’ Ape Socia…",
+   "link": "https://www.lanazione.it/firenze/cronaca/perde-lavoro-ricorso-pensione-sociale-nhce4pvb",
+   "published": "2026-12-19T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-19T02:39",
+   "last_seen": "2026-12-19T02:39"
+  },
+  {
    "id": "8b5780b7133e1be2",
    "zone": "fr_national",
    "affects": [],
@@ -1713,7 +1749,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "35fec45f6724d989",
@@ -1731,25 +1767,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-18T23:39"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-18T23:39",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "4d2991b2631f45b8",
@@ -1767,7 +1785,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "de412884669fe872",
@@ -1785,7 +1803,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "e53b65c167b46936",
@@ -1821,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "7c9a216b3ac4f36b",
@@ -1839,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "1bc5fe4029c42dc5",
@@ -1857,7 +1875,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "116aa3ca997caea9",
@@ -1893,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "b0ec2aeafdbb1a36",
@@ -1911,7 +1929,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "c3e02b58040d08b1",
@@ -1929,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -1965,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "40690485c191c35d",
@@ -2073,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "fe4e9124ddcea810",
@@ -2091,7 +2109,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "dcece3d9692c96a7",
@@ -2163,7 +2181,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "50be89fa887cd70e",
@@ -2181,7 +2199,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -2199,7 +2217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "aaca9480fc17477a",
@@ -2451,7 +2469,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "c8d692c244840b2d",
@@ -2487,7 +2505,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -2505,7 +2523,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "250127e223f6497b",
@@ -2523,7 +2541,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "0b068e7e5818e387",
@@ -2541,7 +2559,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "96e5d54a1023080a",
@@ -2559,7 +2577,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "47b150dc215c361a",
@@ -2757,7 +2775,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T22:26",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "c086b41e90b7d1b1",
@@ -2829,7 +2847,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "d0c5eafd5880dd95",
@@ -2883,7 +2901,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-16T14:45",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "8e8e57a48b98f19f",
@@ -4467,7 +4485,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-18T23:39"
+   "last_seen": "2026-12-19T02:39"
   },
   {
    "id": "07fb5dd47b54bdaf",
