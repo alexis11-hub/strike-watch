@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-20T15:59",
+ "updated": "2026-12-20T19:51",
  "events": [
+  {
+   "id": "3ddd8d74a9c5b99d",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Du gaz lacrymogène devant la boutique\" : le samedi noir des commerçants de la rue de la Loge, à Montpellier",
+   "summary": "Les commerçants de cette artère emblématique de Montpellier ont souffert lors de la manifestation du samedi 19 décembre. Témoignages.",
+   "link": "https://www.midilibre.fr/2026/12/20/du-gaz-lacrymogene-devant-la-boutique-le-samedi-noir-des-commercants-de-la-rue-de-la-loge-a-montpellier-13713153.php",
+   "published": "2026-12-20T20:28",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
+  },
+  {
+   "id": "49469cad960844fe",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Rassemblement interdit, route bloquée : nouveaux incidents en Bretagne après le placement d'un enfant de la communauté des gens du voyage",
+   "summary": "Le préfet du Morbihan a dénoncé \"des troubles inacceptables\", tandis que la procureure de la République de Lorient a précisé que l'enfant placé par la justice a dénoncé des violences physiques et sexuelles \"dans le milieu intrafamilial\".",
+   "link": "https://www.franceinfo.fr/faits-divers/rassemblement-interdit-route-bloquee-nouveaux-incidents-en-bretagne-apres-le-placement-d-un-enfant-de-la-communaute-des-gens-du-voyage_8337846.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-20T20:18",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
+  },
   {
    "id": "599c183ca85729bd",
    "zone": "it_national",
@@ -17,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T15:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "bd33d222ad5bb4d1",
@@ -35,7 +71,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T15:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "d88736150a90ae26",
@@ -71,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "9b048a127dd6f271",
@@ -89,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "a854ef62ee52a655",
@@ -125,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "d7dc5054a09a531c",
@@ -305,7 +341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "71923dc768d90981",
@@ -395,7 +431,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "7eebe43081575e8d",
@@ -413,7 +449,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "87908eb36b4b569e",
@@ -449,7 +485,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "54867d88d9177d1a",
@@ -521,7 +557,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "f27e23752ca3c560",
@@ -593,7 +629,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1642,24 +1678,6 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
-   "id": "c9467b18038550e6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Manifestation contre les violences faites aux femmes : le collectif Nous vivrons, qui combat l’antisémitisme, porte plainte contre le service d’ordre de la CGT",
-   "summary": "Le syndicat, qui avait appelé à manifester, samedi, à Paris avec le collectif d’associations Grève féministe, s’est dit « scandalisé » de l’attitude de Nous vivrons, dont des membres ont voulu intégrer le cortège avant de le quitter après quelques tensions, entourés de forces de l’ordre.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/29/manifestation-contre-les-violences-faites-aux-femmes-le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt_6816357_3224.html",
-   "published": "2026-11-29T16:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
-  },
-  {
    "id": "e9aabe6179370ed3",
    "zone": "it_national",
    "affects": [],
@@ -1788,6 +1806,24 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
+   "id": "401c11ade601e3f9",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+   "summary": "L'armée a annoncé avoir arrêté l'auteur des tirs, qui ont eu lieu en marge de ce mouvement de contestation contre les autorités libanaises.",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-20T19:50",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
+  },
+  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1798,12 +1834,66 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-20T15:59",
+   "published": "2026-12-20T19:50",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
+  },
+  {
+   "id": "74db7075043fb4d0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Manifestations : \"Bien joué\"… Après la diffusion des vidéos du tir de LBD qui a éborgné Maël, lycéen de 16 ans, Laurent Nuñez défend les policiers",
+   "summary": "Au lendemain de la diffusion par Libération des vidéos de l’intervention policière au cours de laquelle un lycéen a perdu un œil à Tours, le ministre de l’Intérieur a réagi ce dimanche 20 décembre 2026, rejetant...",
+   "link": "https://www.midilibre.fr/2026/12/20/manifestations-bien-joue-apres-la-diffusion-des-videos-du-tir-de-lbd-qui-a-eborgne-mael-lyceen-de-16-ans-laurent-nunez-defend-les-policiers-13713201.php",
+   "published": "2026-12-20T18:43",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
+  },
+  {
+   "id": "d8a06b3b6804e42d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Tramvia, i nuovi convogli di Firenze: presentazione alla città, svelati i mezzi con l’evento in piazza",
+   "summary": "Firenze, 20 dicembre 2026 – Sarà esposto fino al 10 gennaio 2027 sui binari della fermata Beccaria, lungo la futura linea tranviaria 3.2.1 Libertà-Bagno a Ripoli, un modello del nuovo tram Hitachi Rail a doppia alimentazione, sia da linea aerea sia con batterie agli ioni di litio, che si ricaricano…",
+   "link": "https://www.lanazione.it/firenze/cronaca/presentazione-tramvia-pqnax7vl",
+   "published": "2026-12-20T17:47",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
+  },
+  {
+   "id": "b382f5887fa35ed6",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Beirut, 150mila persone in piazza contro il disarmo di Hezbollah. Spari dopo la manifestazione: almeno un morto",
+   "summary": "Una persona è state uccisa al termine della grande manifestazione che oggi ha portato decine di migliaia di sostenitori di Hezbollah in piazza a Beirut . Un uomo che stava rientrando dall’evento è stato colpito da un arma da fuoco in un quartiere a maggioranza sunnita. Nella sparatoria sono rimaste…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/20/beirut-sparatoria-hezbollah-libano-notizie/8608812/",
+   "published": "2026-12-20T16:45",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "92a418f540a877da",
@@ -1911,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "6fff3dec5009b369",
@@ -1947,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -1965,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "2f38fd73b303586c",
@@ -1983,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2001,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2127,7 +2217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2145,7 +2235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2199,7 +2289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "6d188ebd58166b35",
@@ -2433,7 +2523,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2487,7 +2577,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2505,7 +2595,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2541,7 +2631,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -2559,7 +2649,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -2703,7 +2793,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2739,7 +2829,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T15:59"
+   "last_seen": "2026-12-20T19:50"
   },
   {
    "id": "33e7dca8c52325a0",
@@ -8698,24 +8788,6 @@
    "soon": false,
    "first_seen": "2026-11-29T16:42",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "797c5a053071e254",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Douze personnes interpellées samedi aux abords de la convention des jeunes du Rassemblement national avec Marine Le Pen",
-   "summary": "Au cours de l'intervention, un policier a été \"blessé à la mâchoire\" et deux membres du service de sécurité du RN ont été \"légèrement blessés\", selon la préfecture de police de Paris.",
-   "link": "https://www.franceinfo.fr/faits-divers/police/douze-personnes-ont-ete-interpellees-samedi-en-marge-du-meeting-de-marine-le-pen_8305590.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-29T11:51",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-29T16:42"
   },
   {
    "id": "2b76ab0e66dcb0db",
