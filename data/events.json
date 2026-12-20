@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-20T00:18",
+ "updated": "2026-12-20T05:26",
  "events": [
+  {
+   "id": "d7dc5054a09a531c",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Disordini a Tel Aviv, 45 manifestanti arrestati e 43 agenti feriti",
+   "summary": "L'autostrada Ayalon riaperta al traffico sei ore dopo la chiusura",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/20/disordini-a-tel-aviv-45-manifestanti-arrestati-e-43-agenti-feriti_13dbe2a8-048a-4e85-b0db-0d6cfd556500.html",
+   "published": "2026-12-20T03:56",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T05:26",
+   "last_seen": "2026-12-20T05:26"
+  },
   {
    "id": "b876e79dbdbb43e7",
    "zone": "fr_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "4c991b687235646a",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "cbc44224c0b144ce",
@@ -71,7 +89,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "db0f60b567fbfcb3",
@@ -107,7 +125,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "fdc425a778971243",
@@ -161,7 +179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "71923dc768d90981",
@@ -251,7 +269,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "7eebe43081575e8d",
@@ -269,7 +287,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "87908eb36b4b569e",
@@ -305,7 +323,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "54867d88d9177d1a",
@@ -359,7 +377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -377,7 +395,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "f27e23752ca3c560",
@@ -449,7 +467,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1660,24 +1678,6 @@
    "last_seen": "2026-11-29T07:56"
   },
   {
-   "id": "c40e0ca52c498050",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Violences faites aux femmes : à Paris, plusieurs milliers de manifestants pour réclamer la loi intégrale",
-   "summary": "Deux manifestations féministes se sont tenues samedi 28 novembre à Paris, rassemblant 12 500 personnes, selon la préfecture de police.",
-   "link": "https://www.lemonde.fr/societe/article/2026/11/28/a-paris-plusieurs-milliers-de-manifestants-pour-reclamer-la-loi-integrale-contre-les-violences-faites-aux-femmes_6816141_3224.html",
-   "published": "2026-11-28T19:48",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
    "id": "31f59d1da7fbcb29",
    "zone": "milano",
    "affects": [
@@ -1752,42 +1752,6 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
-   "id": "63f2c00d6c7c824c",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Albania, migliaia di persone ancora in piazza contro il governo: scontri tra polizia e manifestanti a Tirana",
-   "summary": "Scontri a Tirana fra polizia e attivisti dopo che migliaia di persone, molte delle quali arrivate da fuori, dal resto del Paese ma anche dall’estero, si sono ritrovate sulla piazza Skanderbeg per una nuova protesta contro il governo e con la richiesta di dimissioni del premier, Edi Rama . Otto pers…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/28/proteste-albania-scontri-tirana-notizie/8586862/",
-   "published": "2026-11-28T16:04",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
-   "id": "8d56e9826945a48a",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "“Albero del Dono” invece di albero di Natale in piazza Duomo a Milano. È scontro, Sala: “Polemica meschina”",
-   "summary": "A Milano anche l’ albero di Natale diventa terreno di scontro politico . A far discutere è il nome scelto per l’abete che dal 4 dicembre illuminerà piazza Duomo: non il tradizionale “Albero di Natale”, ma “ Albero del Dono ”. Una denominazione che ha acceso il dibattito sui social e provocato le re…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/28/albero-dono-milano-polemica-notizie/8586750/",
-   "published": "2026-11-28T15:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
    "id": "2563a468eb365ada",
    "zone": "montpellier",
    "affects": [],
@@ -1824,6 +1788,78 @@
    "last_seen": "2026-11-29T07:56"
   },
   {
+   "id": "6fff3dec5009b369",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "« Une expropriation déguisée » : à Vias, dans l’Hérault, la colère des habitants contre le nouveau tracé du trait de côte",
+   "summary": "Certains propriétaires critiquent les mesures réalisées par la préfecture pour déterminer la nouvelle limite du rivage, dans cette zone menacée par la montée du niveau de la mer et l’érosion. Une dizaine de maisons et 200 emplacements de campings pourraient passer dans le domaine public maritime, s…",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/20/une-expropriation-deguisee-a-vias-dans-l-herault-la-colere-des-habitants-contre-le-nouveau-trace-du-trait-de-cote_6823686_3244.html",
+   "published": "2026-12-20T06:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T05:26",
+   "last_seen": "2026-12-20T05:26"
+  },
+  {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-20T05:26",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-20T05:26"
+  },
+  {
+   "id": "2f38fd73b303586c",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Alberi a rischio in piazza Vittorio. Il Comitato contesta il progetto: \"Considerati elementi di disturbo\"",
+   "summary": "SESTO Non sono gli alberi a doversi adattare ai progetti ma sono i progetti a dover rispettare il patrimonio naturale esistente. Parte da questo assunto il J’accuse del Comitato Tutela Alberi di Sesto Fiorentino, appoggiato anche da Italia Nostra e Onda (Organismo nazionale difesa alberi) contro la…",
+   "link": "https://www.lanazione.it/firenze/cronaca/alberi-a-rischio-in-piazza-2ef0d35a",
+   "published": "2026-12-20T05:03",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-20T05:26",
+   "last_seen": "2026-12-20T05:26"
+  },
+  {
+   "id": "53460ee43a37bbe7",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Farmapiana, governance e futuro. Il campo largo è preoccupato: \"Mancano sufficienti garanzie\"",
+   "summary": "CAMPI Il campo largo campigiano (formato da Pd, M5S, Europa Verde – Avs, Italia Viva e Nucciotti Sindaco) non nasconde la propria preoccupazione sul futuro di Farmapiana . \"Una preoccupazione – spiegano – che la commissione consiliare straordinaria ha confermato. Dietro le rassicurazioni dell’ammin…",
+   "link": "https://www.lanazione.it/firenze/cronaca/farmapiana-governance-e-futuro-il-ef33a7f0",
+   "published": "2026-12-20T05:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-20T05:26",
+   "last_seen": "2026-12-20T05:26"
+  },
+  {
    "id": "4f2eb48a59537246",
    "zone": "fr_national",
    "affects": [],
@@ -1839,25 +1875,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T00:18",
-   "last_seen": "2026-12-20T00:18"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-20T00:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "f4d0302799feef3d",
@@ -1893,7 +1911,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "1628931b2073ccb3",
@@ -1911,7 +1929,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "a6594b1692544687",
@@ -1929,7 +1947,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "57d563f7ab669a1a",
@@ -1947,7 +1965,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "66042b7f81093cee",
@@ -1965,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -1983,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "73f36ddac6f05c2f",
@@ -2019,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "6d188ebd58166b35",
@@ -2037,7 +2055,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "89674a065eea2e07",
@@ -2073,7 +2091,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "0be39036d7473e69",
@@ -2127,7 +2145,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "3eb359242ed7639d",
@@ -2217,7 +2235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "1f1a243a3101ff78",
@@ -2253,7 +2271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2289,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "bab7fdf7ef405b86",
@@ -2307,7 +2325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2325,7 +2343,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2361,7 +2379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -2379,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -2487,7 +2505,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "7c9a216b3ac4f36b",
@@ -2505,7 +2523,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "1bc5fe4029c42dc5",
@@ -2523,7 +2541,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2559,7 +2577,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "33e7dca8c52325a0",
@@ -2613,7 +2631,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -2847,7 +2865,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "50be89fa887cd70e",
@@ -2865,7 +2883,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -3171,7 +3189,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -3189,7 +3207,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-20T00:18"
+   "last_seen": "2026-12-20T05:26"
   },
   {
    "id": "250127e223f6497b",
@@ -9042,24 +9060,6 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
-   "id": "16b0c3ebbfb0fe3f",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Miss France 2027 : elle va marquer l’histoire du concours… Mandy Goudal, 38 ans et mère de deux enfants, représentera le Poitou-Charentes",
-   "summary": "Cette année, un profil singulier se distingue parmi les 31 candidates à l’élection Miss France. Il s’agit de Mandy Goudal, 38 ans et mère de deux enfants. Désignée Miss Poitou-Charente le 4 septembre, elle défilera le...",
-   "link": "https://www.midilibre.fr/2026/11/27/miss-france-2027-elle-va-marquer-lhistoire-du-concours-mandy-goudal-38-ans-et-mere-de-deux-enfants-representera-le-poitou-charentes-13672746.php",
-   "published": "2026-11-27T06:29",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
    "id": "01109e165d178554",
    "zone": "rimini",
    "affects": [],
@@ -9078,24 +9078,6 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
-   "id": "1b53e303013c6546",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Salviamo la Rsa Le Civette\". Fiaccolata il 4 dicembre",
-   "summary": "Non si ferma la mobilitazione per il futuro della Rsa Le Civette di San Salvi . Venerdì 4 dicembre, alle 16, si terrà un presidio con fiaccolata davanti alla struttura dell’Asl Toscana centro. All’iniziativa, promossa dal comitato Salviamo la rsa Le Civette’, si è subito aggiunta l’adesione ufficia…",
-   "link": "https://www.lanazione.it/firenze/cronaca/salviamo-la-rsa-le-civette-2054130a",
-   "published": "2026-11-27T05:33",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
    "id": "bcb3cb49ed81fc48",
    "zone": "rimini",
    "affects": [],
@@ -9112,42 +9094,6 @@
    "soon": false,
    "first_seen": "2026-11-27T11:55",
    "last_seen": "2026-11-30T03:51"
-  },
-  {
-   "id": "0af35072fc113297",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Negozi a rischio. Un piano nazionale per salvare le attività",
-   "summary": "Ogni negozio che abbassa definitivamente la saracinesca lascia un vuoto che non è soltanto economico, ma anche sociale. Lo sa bene Confesercenti, che ieri ha illustrato alla Camera la proposta di legge di iniziativa popolare per la rigenerazione urbana del commercio e dei servizi di prossimità , so…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/negozi-a-rischio-un-piano-5b94a721",
-   "published": "2026-11-26T05:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-29T00:33"
-  },
-  {
-   "id": "a86678d2d6ab967a",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il paese rivede la luce: \"Nuovi negozi, locali e b&b . La crisi è alle spalle, merito anche del turismo\"",
-   "summary": "La crisi dei negozi non risparmia la Valmarecchia. Ma da Sant’Agata Feltria arrivano segnali incoraggiante. Sono diverse le nuove attività che hanno aperto in paese negli ultimi mesi, tra commercio, ristorazione e ospitalità. L’ultima arrivata è Rocca tech : il negozio di elettrodomestici, servizi…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-paese-rivede-la-luce-a227e381",
-   "published": "2026-11-26T04:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-26T11:28",
-   "last_seen": "2026-11-29T00:33"
   },
   {
    "id": "00e5746565d0c667",
