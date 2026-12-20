@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-19T21:47",
+ "updated": "2026-12-20T00:18",
  "events": [
+  {
+   "id": "b876e79dbdbb43e7",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
+   "summary": "Le ministre de l'Intérieur a déclaré lors d'un point presse que 662 personnes ont été interpellées samedi en marge des manifestations dans toute la France contre la vie chère.",
+   "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-19T23:03",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-19T21:47",
+   "last_seen": "2026-12-20T00:18"
+  },
   {
    "id": "4c991b687235646a",
    "zone": "montpellier",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "cbc44224c0b144ce",
@@ -53,7 +71,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "db0f60b567fbfcb3",
@@ -67,24 +85,6 @@
    "summary": "Cela a été « extrêmement compliqué » mais « on a évité les débordements, les pillages, les exactions », s’est félicité le ministre de l’intérieur, lors d’une conférence de presse en début de soirée. Au total, 662 interpellations ont eu lieu dans toute la France, a-t-il précisé.",
    "link": "https://www.lemonde.fr/politique/live/2026/12/19/en-direct-mobilisations-du-19-decembre-laurent-nunez-estime-que-les-forces-de-securite-ont-rempli-leur-mission-et-maintient-la-vigilance-toute-la-soiree-et-la-nuit_6823412_823448.html",
    "published": "2026-12-19T20:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-19T21:47"
-  },
-  {
-   "id": "b876e79dbdbb43e7",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Mobilisation du 19 décembre : \"Ça a été extrêmement compliqué\" pour les forces de l'ordre, estime Laurent Nuñez, mais \"le dispositif a parfaitement fonctionné\"",
-   "summary": "Le ministre de l'Intérieur a déclaré lors d'un point presse que 662 personnes ont été interpellées samedi en marge des manifestations dans toute la France contre la vie chère.",
-   "link": "https://www.franceinfo.fr/societe/manifestations/direct-mobilisation-du-19-decembre-des-appels-a-manifester-dans-de-nombreuses-villes-70-000-policiers-et-gendarmes-deployes-en-france_8334879.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-19T20:03",
    "dates": "",
    "national": true,
    "soon": false,
@@ -107,7 +107,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "fdc425a778971243",
@@ -161,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "71923dc768d90981",
@@ -251,7 +251,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "7eebe43081575e8d",
@@ -269,7 +269,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "87908eb36b4b569e",
@@ -305,7 +305,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "54867d88d9177d1a",
@@ -359,7 +359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -377,7 +377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "f27e23752ca3c560",
@@ -449,7 +449,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1824,6 +1824,24 @@
    "last_seen": "2026-11-29T07:56"
   },
   {
+   "id": "4f2eb48a59537246",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisations du 19 décembre : partout en France, des manifestations empêchées et éclatées en cortèges spontanés",
+   "summary": "Alors que les autorités avaient alerté sur le risque d’un nouveau 17 octobre, la journée s’est déroulée dans l’ensemble sans incident majeur, samedi, à Paris, Lyon ou Marseille. Dans la capitale, l’injonction à une manifestation statique cour de Vincennes a découragé une partie des manifestants et…",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/20/mobilisations-du-19-decembre-partout-en-france-des-manifestations-empechees-et-eclatees-en-corteges-spontanes_6823480_823448.html",
+   "published": "2026-12-20T00:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T00:18",
+   "last_seen": "2026-12-20T00:18"
+  },
+  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1834,12 +1852,30 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-19T21:47",
+   "published": "2026-12-20T00:18",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
+  },
+  {
+   "id": "f4d0302799feef3d",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Israël : violents heurts entre manifestants et policiers à Tel-Aviv lors d’une mobilisation lancée par Nétanyahou contre le gouvernement Eisenkot",
+   "summary": "Des manifestants ont bloqué, samedi soir, l’un des principaux axes routiers de la métropole de Tel-Aviv. La police a annoncé l’interpellation de plus de 20 personnes et un bilan de 29 policiers blessés.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/19/israel-des-milliers-de-manifestants-defilent-a-tel-aviv-a-l-appel-de-netanyahou-contre-le-gouvernement-eisenkot_6823447_3210.html",
+   "published": "2026-12-19T21:05",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T00:18",
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "3b6b03e90b8b84ae",
@@ -1857,7 +1893,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "1628931b2073ccb3",
@@ -1875,7 +1911,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T21:47",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "a6594b1692544687",
@@ -1893,7 +1929,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "57d563f7ab669a1a",
@@ -1911,7 +1947,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "66042b7f81093cee",
@@ -1929,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -1947,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "73f36ddac6f05c2f",
@@ -1983,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "6d188ebd58166b35",
@@ -2001,7 +2037,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "89674a065eea2e07",
@@ -2037,7 +2073,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "0be39036d7473e69",
@@ -2091,7 +2127,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "3eb359242ed7639d",
@@ -2181,7 +2217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T14:38",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "1f1a243a3101ff78",
@@ -2217,7 +2253,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2253,7 +2289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "bab7fdf7ef405b86",
@@ -2271,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2289,7 +2325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2325,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -2343,7 +2379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -2451,7 +2487,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "7c9a216b3ac4f36b",
@@ -2469,7 +2505,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "1bc5fe4029c42dc5",
@@ -2487,7 +2523,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2523,7 +2559,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "33e7dca8c52325a0",
@@ -2577,7 +2613,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "1f31234d8f8a85e4",
@@ -2811,7 +2847,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "50be89fa887cd70e",
@@ -2829,7 +2865,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "f487b3e5e73b5395",
@@ -2847,7 +2883,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T08:45",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "aaca9480fc17477a",
@@ -3135,7 +3171,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T15:31",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "c3d1222a1d0826c1",
@@ -3153,7 +3189,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "250127e223f6497b",
@@ -3207,7 +3243,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-17T08:52",
-   "last_seen": "2026-12-19T21:47"
+   "last_seen": "2026-12-20T00:18"
   },
   {
    "id": "47b150dc215c361a",

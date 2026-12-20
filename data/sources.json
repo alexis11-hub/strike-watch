@@ -5,16 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 447,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 12,
-  "ms": 772,
+  "ms": 498,
   "error": ""
  },
  {
@@ -23,7 +14,16 @@
   "ok": true,
   "items": 40,
   "kept": 2,
-  "ms": 349,
+  "ms": 475,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 12,
+  "ms": 1093,
   "error": ""
  },
  {
@@ -32,7 +32,7 @@
   "ok": true,
   "items": 49,
   "kept": 1,
-  "ms": 853,
+  "ms": 1218,
   "error": ""
  },
  {
@@ -41,7 +41,7 @@
   "ok": true,
   "items": 34,
   "kept": 0,
-  "ms": 868,
+  "ms": 1231,
   "error": ""
  },
  {
@@ -50,43 +50,7 @@
   "ok": true,
   "items": 17,
   "kept": 0,
-  "ms": 870,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 93,
-  "kept": 4,
-  "ms": 915,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 2,
-  "ms": 178,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 43,
-  "kept": 3,
-  "ms": 209,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 28,
-  "kept": 6,
-  "ms": 245,
+  "ms": 1236,
   "error": ""
  },
  {
@@ -95,7 +59,43 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 1115,
+  "ms": 1353,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 43,
+  "kept": 3,
+  "ms": 239,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 2,
+  "ms": 257,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 93,
+  "kept": 4,
+  "ms": 1615,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 28,
+  "kept": 6,
+  "ms": 448,
   "error": ""
  },
  {
@@ -104,16 +104,7 @@
   "ok": true,
   "items": 25,
   "kept": 2,
-  "ms": 211,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 515,
+  "ms": 248,
   "error": ""
  },
  {
@@ -122,7 +113,16 @@
   "ok": true,
   "items": 100,
   "kept": 7,
-  "ms": 721,
+  "ms": 1180,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 806,
   "error": ""
  },
  {
@@ -131,7 +131,7 @@
   "ok": true,
   "items": 113,
   "kept": 3,
-  "ms": 468,
+  "ms": 853,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1042,
+  "ms": 1828,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 9508,
+  "ms": 10233,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
