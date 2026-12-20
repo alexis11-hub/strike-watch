@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:51",
+ "updated": "2026-12-20T22:58",
  "events": [
   {
    "id": "3ddd8d74a9c5b99d",
@@ -12,12 +12,12 @@
    "title": "\"Du gaz lacrymogène devant la boutique\" : le samedi noir des commerçants de la rue de la Loge, à Montpellier",
    "summary": "Les commerçants de cette artère emblématique de Montpellier ont souffert lors de la manifestation du samedi 19 décembre. Témoignages.",
    "link": "https://www.midilibre.fr/2026/12/20/du-gaz-lacrymogene-devant-la-boutique-le-samedi-noir-des-commercants-de-la-rue-de-la-loge-a-montpellier-13713153.php",
-   "published": "2026-12-20T20:28",
+   "published": "2026-12-20T20:58",
    "dates": "",
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "49469cad960844fe",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "599c183ca85729bd",
@@ -53,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T15:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "bd33d222ad5bb4d1",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "9b048a127dd6f271",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "a854ef62ee52a655",
@@ -161,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "d7dc5054a09a531c",
@@ -341,7 +341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "71923dc768d90981",
@@ -431,7 +431,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "7eebe43081575e8d",
@@ -449,7 +449,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "87908eb36b4b569e",
@@ -485,7 +485,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "54867d88d9177d1a",
@@ -557,7 +557,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "f27e23752ca3c560",
@@ -629,7 +629,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1806,6 +1806,24 @@
    "last_seen": "2026-11-30T03:51"
   },
   {
+   "id": "62c9f742fd2f6bf3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Grève victorieuse pour les agent·es du Louvre !",
+   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
+   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
+   "published": "2026-12-20T22:58",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-09T13:40",
+   "last_seen": "2026-12-20T22:58"
+  },
+  {
    "id": "401c11ade601e3f9",
    "zone": "fr_national",
    "affects": [],
@@ -1821,25 +1839,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
-  },
-  {
-   "id": "62c9f742fd2f6bf3",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève victorieuse pour les agent·es du Louvre !",
-   "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
-   "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-20T19:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1857,7 +1857,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "d8a06b3b6804e42d",
@@ -1875,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -1893,7 +1893,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "92a418f540a877da",
@@ -2001,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2037,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2055,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2073,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2091,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2217,7 +2217,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2235,7 +2235,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2289,7 +2289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "6d188ebd58166b35",
@@ -2523,7 +2523,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2577,7 +2577,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2595,7 +2595,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2631,7 +2631,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "fd2c9816f0fffe93",
@@ -2649,7 +2649,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T02:39",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "8b5780b7133e1be2",
@@ -2793,7 +2793,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2829,7 +2829,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-20T19:50"
+   "last_seen": "2026-12-20T22:58"
   },
   {
    "id": "33e7dca8c52325a0",
