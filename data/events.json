@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:52",
+ "updated": "2026-12-21T08:10",
  "events": [
   {
    "id": "3ddd8d74a9c5b99d",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "49469cad960844fe",
@@ -35,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "599c183ca85729bd",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "9b048a127dd6f271",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "a854ef62ee52a655",
@@ -341,7 +341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "71923dc768d90981",
@@ -431,7 +431,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "7eebe43081575e8d",
@@ -449,7 +449,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "87908eb36b4b569e",
@@ -485,7 +485,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "54867d88d9177d1a",
@@ -557,7 +557,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "f27e23752ca3c560",
@@ -629,7 +629,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T15:30",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "df8511927ee7f0dc",
@@ -1660,42 +1660,6 @@
    "last_seen": "2026-11-30T14:44"
   },
   {
-   "id": "c40366e4d731981f",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Le collectif Nous vivrons porte plainte contre le service d'ordre de la CGT après des heurts lors d'une manifestation féministe",
-   "summary": "Le collectif de lutte contre l'antisémitisme souhaitait participer au rassemblement contre les violences faites aux femmes, samedi, à Paris, malgré l'opposition des organisateurs.",
-   "link": "https://www.franceinfo.fr/societe/le-collectif-nous-vivrons-porte-plainte-contre-le-service-d-ordre-de-la-cgt-apres-des-heurts-en-manifestation_8305887.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-29T16:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
-   "id": "e9aabe6179370ed3",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Proteste a Tirana, deputato dell’opposizione colpito da un proiettile di gomma: il video",
-   "summary": "Il deputato del Partito democratico Kliti Hoti è stato colpito da un proiettile di gomma sparato da agenti di polizia a Tirana mentre erano in corso nuove proteste anti-governative. Lo riportano i media locali. Le immagini dell’accaduto sono state postate in Rete dove il video è diventato virale. L…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/29/proteste-albania-deputato-colpito-tirana-notizie/8587536/",
-   "published": "2026-11-29T15:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
    "id": "1af7a16578e29c01",
    "zone": "montpellier",
    "affects": [],
@@ -1712,24 +1676,6 @@
    "soon": false,
    "first_seen": "2026-11-29T16:42",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "470485764b8c8031",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Violents affrontements, sept policiers blessés, une enquête ouverte... Ce que l'on sait de la manifestation contre le banquet du Canon français à Biarritz",
-   "summary": "La manifestation contre le banquet du Canon français a dégénéré en affrontements avec les forces de l'ordre, samedi à Biarritz.",
-   "link": "https://www.franceinfo.fr/politique/violents-affrontements-sept-policiers-blesses-une-enquete-ouverte-ce-que-l-on-sait-de-la-manifestation-contre-le-banquet-du-canon-francais-a-biarritz_8305512.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-29T12:24",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
   },
   {
    "id": "c7720915f27b9a08",
@@ -1788,24 +1734,6 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
-   "id": "e8abadff8a9de23f",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Tirs de mortiers, gaz lacrymogènes, policiers blessés… Un banquet du Canon français tourne à l’affrontement",
-   "summary": "Des affrontements ont éclaté ce samedi 28 novembre 2026 à Biarritz entre des manifestants antifascistes, des participants à un banquet du Canon français et les forces de l’ordre. Malgré les violences, qui ont...",
-   "link": "https://www.midilibre.fr/2026/11/28/tirs-de-mortiers-gaz-lacrymogenes-policiers-blesses-un-banquet-du-canon-francais-tourne-a-laffrontement-13676065.php",
-   "published": "2026-11-28T16:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1816,12 +1744,48 @@
    "title": "Grève victorieuse pour les agent·es du Louvre !",
    "summary": "Une grève historique Manque de moyens mis en lumière par le cambriolage du 19 octobre 2025, manque d’effectifs (près de 200 ETP en moins en dix ans), hausse de la charge de travail , défaillances techniques et locaux vétustes , dégradation des conditions de travail , perte de sens … Après de nombre…",
    "link": "https://www.cgt.fr/actualites/ile-de-france/mobilisation-culture/greve-victorieuse-pour-les-agentes-du-louvre",
-   "published": "2026-12-21T01:52",
+   "published": "2026-12-21T08:09",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
+  },
+  {
+   "id": "401c11ade601e3f9",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
+   "summary": "L'armée a annoncé avoir arrêté l'auteur des tirs, qui ont eu lieu en marge de ce mouvement de contestation contre les autorités libanaises.",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-21T07:30",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-20T19:50",
+   "last_seen": "2026-12-21T08:09"
+  },
+  {
+   "id": "4d9cac7d3e0869fd",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Livorno, la preside minaccia sospensioni dopo l’occupazione. Il sindaco difende gli studenti, le associazioni: “Non è educare, è punire per dare un esempio”",
+   "summary": "La scuola minaccia sospensioni superiori a quindici giorni e possibili denunce per i ragazzi che hanno preso parte all’occupazione ma sindaco, giunta, Anpi, Anppia (Associazione nazionale perseguitati politici italiani antifascisti), Arci, Cgil, Istoreco (Istituto per la storia della Resistenza e d…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/21/occupazione-scolastica-livorno-sospensioni-notizie/8608814/",
+   "published": "2026-12-21T07:04",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T08:09",
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "740133dae7c5622c",
@@ -1839,25 +1803,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-21T01:51"
-  },
-  {
-   "id": "401c11ade601e3f9",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Plus de 150 000 partisans du Hezbollah ont manifesté au Liban, une personne tuée par balle en marge du cortège",
-   "summary": "L'armée a annoncé avoir arrêté l'auteur des tirs, qui ont eu lieu en marge de ce mouvement de contestation contre les autorités libanaises.",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/plus-de-150-000-partisans-du-hezbollah-manifestent-au-liban_8337654.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-20T19:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1875,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "d8a06b3b6804e42d",
@@ -1893,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -1911,7 +1857,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "92a418f540a877da",
@@ -2019,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2055,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2073,7 +2019,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2091,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2109,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2235,7 +2181,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2253,7 +2199,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2307,7 +2253,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "6d188ebd58166b35",
@@ -2541,7 +2487,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2595,7 +2541,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2613,7 +2559,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2811,7 +2757,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T01:51"
+   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "116aa3ca997caea9",
@@ -8754,24 +8700,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "d8d43b09e27e4a1f",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La mobilisation sociale du 1er décembre n'aura \"pas d'impact\" sur les transports, selon la SNCF et la RATP",
-   "summary": "Une journée de manifestations de fonctionnaires et de salariés est prévue pour réclamer de meilleurs salaires.",
-   "link": "https://www.franceinfo.fr/economie/greve/la-mobilisation-sociale-du-1er-decembre-n-aura-pas-d-impact-sur-les-transports-selon-la-sncf-et-la-ratp_8305848.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-29T16:15",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
    "id": "80ec280adf8214e9",
    "zone": "montpellier",
    "affects": [],
@@ -8952,24 +8880,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "d0945d82a83cd3ad",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Chants, danses, orchestre… un millier de manifestants rassemblés sur la place de la Comédie pourtant interdite",
-   "summary": "À Montpellier, plusieurs cortèges de manifestants ont convergé samedi place de la Comédie dès 16 h 15, bravant l’interdiction de rassemblement décidée par la préfète de l’Hérault Chantal Mauchet.",
-   "link": "https://www.midilibre.fr/2026/11/28/mobilisation-du-28-novembre-un-millier-de-manifestants-rassembles-sur-la-place-de-la-comedie-a-montpellier-13676139.php",
-   "published": "2026-11-28T18:58",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
    "id": "41b087bfa1aa0563",
    "zone": "it_national",
    "affects": [],
@@ -8986,60 +8896,6 @@
    "soon": false,
    "first_seen": "2026-11-28T19:01",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "e8653db83b176b32",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Enarque, pianiste, stratège... Qui est Ambroise de Rancourt, soupçonné d’être le principal destinataire des fuites au profit du Rassemblement national ?",
-   "summary": "L'ancien directeur de cabinet de Marine Le Pen a été chargé de coordonner le programme présidentiel du parti d'extrême droite pour 2027. Il est suspecté d'avoir été le destinataire d'informations confidentielles via le ministère de l'Intérieur.",
-   "link": "https://www.franceinfo.fr/politique/front-national/enarque-pianiste-stratege-qui-est-ambroise-de-rancourt-soupconne-d-etre-le-principal-destinataire-des-fuites-au-profit-du-rassemblement-national_8304378.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-28T15:34",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
-   "id": "c280ea871a7b06cf",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Des centaines de personnes se mobilisent pour tenter de déplacer des monuments : l’étrange tendance qui secoue les réseaux",
-   "summary": "Depuis le 8 novembre, des rassemblements insolites se multiplient aux États-Unis, où des centaines de personnes tentent de déplacer des monuments emblématiques comme le Cloud Gate à Chicago ou le Gateway Arch au...",
-   "link": "https://www.midilibre.fr/2026/11/28/des-centaines-de-personnes-se-mobilisent-pour-tenter-de-deplacer-des-monuments-letrange-tendance-qui-secoue-les-reseaux-13675808.php",
-   "published": "2026-11-28T11:50",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
-   "id": "e71013a22fd37526",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Ma première préoccupation, c'est que Sánchez s'en aille\" : en Espagne, le rejet du gouvernement profite au parti d'extrême droite Vox",
-   "summary": "À Madrid, les électeurs de Vox dénoncent l’immigration et le manque de réponses à leurs difficultés quotidiennes. Un discours nationaliste que le parti de Santiago Abascal nourrit aussi de chiffres trompeurs.",
-   "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-ma-premiere-preoccupation-c-est-que-sanchez-s-en-aille-en-espagne-le-rejet-du-gouvernement-profite-au-parti-d-extreme-droite-vox_8281901.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-28T10:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T03:51"
   },
   {
    "id": "34e9e914cb1ed02a",
@@ -9202,42 +9058,6 @@
    "soon": false,
    "first_seen": "2026-11-27T11:55",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "01109e165d178554",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il Natale in piazzale Boscovich. Apre il Rimini Ice Village, 6 artisti per il presepe di sabbia",
-   "summary": "Il Natale arriva al porto. Da domani al 10 gennaio piazzale Boscovich ospiterà il Rimini Ice Village , il villaggio delle feste a pochi metri dal mare, con la pista di pattinaggio sul ghiaccio, i mercatini, i punti ristoro e il tradizionale Presepe di Sabbia . L’apertura sarà accompagnata, dalle 16…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-natale-in-piazzale-boscovich-47e9f7c9",
-   "published": "2026-11-27T05:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-30T03:51"
-  },
-  {
-   "id": "bcb3cb49ed81fc48",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gara a due per i concerti in piazzale Roma. Il Comune di Riccione: \"Nessun contributo pubblico\"",
-   "summary": "Due milioni di euro per i concerti in piazzale Roma nel 2027 e 2028. Sono già due i soggetti che hanno manifestato il loro interesse a partecipare all’avviso pubblico del Comune. Gli uffici hanno avviato la procedura negoziata per affidare gli spazi di piazzale Roma all’organizzazione di grandi con…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/gara-a-due-per-i-ba4e9bb7",
-   "published": "2026-11-27T05:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-11-30T03:51"
   },
   {
    "id": "00e5746565d0c667",
