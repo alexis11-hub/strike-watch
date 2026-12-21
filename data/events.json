@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:52",
+ "updated": "2026-12-21T23:56",
  "events": [
   {
    "id": "c942fb0159857aa2",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "3ddd8d74a9c5b99d",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "49469cad960844fe",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "9b048a127dd6f271",
@@ -359,7 +359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "71923dc768d90981",
@@ -449,7 +449,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "7eebe43081575e8d",
@@ -1716,6 +1716,42 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
+   "id": "e41364234774b349",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Lille et à Roubaix, désarroi et colère contre le trafic de drogue après la mort par balles de trois personnes en deux jours",
+   "summary": "Deux enquêtes ont été confiées à la police après les fusillades survenues vendredi 18 décembre au Cul-de-Four, à Roubaix, et le lendemain à Lille-Sud. Sur place, l’abattement domine, malgré les programmes de rénovation urbaine engagés dans ces quartiers.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/21/a-lille-et-a-roubaix-desarroi-et-colere-contre-le-trafic-de-drogue-apres-la-mort-par-balles-de-trois-personnes-en-deux-jours_6824135_3224.html",
+   "published": "2026-12-21T21:14",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T23:55",
+   "last_seen": "2026-12-21T23:55"
+  },
+  {
+   "id": "02cae639536251c1",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation sociale : les soldes d'hiver prolongés d'une semaine en soutien aux commerçants, annonce le gouvernement",
+   "summary": "Alors que plusieurs représentants des commerçantes et commerçants déplorent des pertes financières à cause des journées de mobilisations sociales, le Premier ministre affirme ce lundi que les soldes d'hiver, prévue du 6 janvier au 2 février, seront prolongés d'une semaine.",
+   "link": "https://www.ici.fr/infos/economie-social/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-le-gouvernement-2879792?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-21T19:41",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T23:55",
+   "last_seen": "2026-12-21T23:55"
+  },
+  {
    "id": "562c6370ec467038",
    "zone": "fr_national",
    "affects": [],
@@ -1731,7 +1767,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "c11af9dc1061bdf6",
@@ -1749,7 +1785,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "826f8ab9cd1a1741",
@@ -1760,14 +1796,14 @@
    "kind": "protest",
    "severity": "medium",
    "title": "Roma, Centocelle scende in piazza dopo 3 bombe in due giorni. Libera: “Serrande esplose o negozi a fuoco quasi ogni notte”",
-   "summary": "Altre 3 bombe esplose a Roma in due giorni, 19 ordigni detonati dal 3 ottobre , quasi tutti a nella periferia est . “Ma la politica non ne parla, per destare le istituzioni dal torpore deve scapparci il morto?”, dice Alberto Campailla , presidente dell’associazione di solidarietà e mutuo soccorso N…",
+   "summary": "Altre 3 bombe esplose a Roma in due giorni, 19 ordigni detonati dal 3 ottobre , quasi tutti nella periferia est . “Ma la politica non ne parla, per destare le istituzioni dal torpore deve scapparci il morto?”, dice a ilfattoquotidiano.it Alberto Campailla , presidente dell’associazione di solidarie…",
    "link": "https://www.ilfattoquotidiano.it/2026/12/21/bombe-roma-centocelle-clan-notizie/8609833/",
    "published": "2026-12-21T17:27",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "fbe8d959d14a9bb4",
@@ -1785,7 +1821,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1857,7 +1893,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "498b062dd4f5112c",
@@ -1875,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1893,7 +1929,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "d8a06b3b6804e42d",
@@ -1911,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2019,7 +2055,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-20T10:59"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "35ad5ff1e4a82ffa",
@@ -2037,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2073,7 +2109,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2091,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2109,7 +2145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2127,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2253,7 +2289,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2271,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2559,7 +2595,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2613,7 +2649,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2631,7 +2667,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2919,7 +2955,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T17:52"
+   "last_seen": "2026-12-21T23:55"
   },
   {
    "id": "c3e02b58040d08b1",

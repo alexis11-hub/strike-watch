@@ -5,7 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 544,
+  "ms": 555,
   "error": ""
  },
  {
@@ -14,34 +14,34 @@
   "ok": true,
   "items": 100,
   "kept": 13,
-  "ms": 622,
+  "ms": 768,
   "error": ""
  },
  {
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 61,
+  "items": 62,
   "kept": 1,
-  "ms": 854,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 3,
-  "ms": 397,
+  "ms": 1034,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 20,
+  "items": 21,
   "kept": 0,
-  "ms": 1034,
+  "ms": 1036,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 41,
+  "kept": 1,
+  "ms": 1041,
   "error": ""
  },
  {
@@ -50,16 +50,7 @@
   "ok": true,
   "items": 18,
   "kept": 0,
-  "ms": 1047,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 44,
-  "kept": 1,
-  "ms": 1052,
+  "ms": 1042,
   "error": ""
  },
  {
@@ -67,8 +58,8 @@
   "name": "Le Monde",
   "ok": true,
   "items": 16,
-  "kept": 1,
-  "ms": 77,
+  "kept": 2,
+  "ms": 126,
   "error": ""
  },
  {
@@ -77,25 +68,34 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 1128,
+  "ms": 1198,
   "error": ""
  },
  {
-  "id": "ici_nat",
-  "name": "ICI 全国",
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
   "ok": true,
-  "items": 43,
-  "kept": 1,
-  "ms": 184,
+  "items": 40,
+  "kept": 3,
+  "ms": 728,
   "error": ""
  },
  {
   "id": "franceinfo",
   "name": "franceinfo",
   "ok": true,
-  "items": 31,
-  "kept": 0,
-  "ms": 288,
+  "items": 32,
+  "kept": 1,
+  "ms": 446,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 44,
+  "kept": 2,
+  "ms": 566,
   "error": ""
  },
  {
@@ -104,16 +104,7 @@
   "ok": true,
   "items": 25,
   "kept": 1,
-  "ms": 249,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 119,
-  "kept": 2,
-  "ms": 475,
+  "ms": 394,
   "error": ""
  },
  {
@@ -122,16 +113,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 537,
-  "error": ""
- },
- {
-  "id": "cgt",
-  "name": "CGT 全国工会",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 1187,
+  "ms": 665,
   "error": ""
  },
  {
@@ -140,7 +122,25 @@
   "ok": true,
   "items": 100,
   "kept": 3,
-  "ms": 1495,
+  "ms": 1129,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 113,
+  "kept": 0,
+  "ms": 736,
+  "error": ""
+ },
+ {
+  "id": "cgt",
+  "name": "CGT 全国工会",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 1402,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 9595,
+  "ms": 10429,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
