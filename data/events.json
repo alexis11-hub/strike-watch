@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-21T08:10",
+ "updated": "2026-12-21T17:52",
  "events": [
+  {
+   "id": "c942fb0159857aa2",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Routes bloquées, automobilistes pris à partie : que se passe-t-il dans le Morbihan depuis le placement d’un enfant appartenant à la communauté des gens du voya…",
+   "summary": "De nouveaux incidents ont éclaté dimanche dans le Morbihan, après trois nuits de violences. Des gens du voyage protestent contre le placement d’un enfant de neuf ans. Quelque 140 personnes se sont rassemblées à...",
+   "link": "https://www.midilibre.fr/2026/12/21/routes-bloquees-automobilistes-pris-a-partie-que-se-passe-t-il-dans-le-morbihan-depuis-le-placement-dun-enfant-appartenant-a-la-communaute-des-gens-du-13714051.php",
+   "published": "2026-12-21T09:46",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
+  },
   {
    "id": "3ddd8d74a9c5b99d",
    "zone": "montpellier",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "49469cad960844fe",
@@ -107,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "9b048a127dd6f271",
@@ -341,7 +359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "71923dc768d90981",
@@ -431,7 +449,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "7eebe43081575e8d",
@@ -485,7 +503,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T23:39",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "54867d88d9177d1a",
@@ -540,24 +558,6 @@
    "soon": false,
    "first_seen": "2026-12-18T20:01",
    "last_seen": "2026-12-20T05:26"
-  },
-  {
-   "id": "64494c99f41ae0d1",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "high",
-   "title": "À quelques jours de Noël, les commerçants de l'Écusson à Montpellier redoutent la nouvelle journée de mobilisation",
-   "summary": "Bien que les manifestations soient interdites dans les centres-villes, les commerçants de l'Écusson à Montpellier appréhendent et redoutent les débordements et les pillages.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/a-quelques-jours-de-noel-les-commercants-de-l-ecusson-de-montpellier-redoutent-la-nouvelle-journee-de-mobilisation-1434632?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-18T17:30",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T08:09"
   },
   {
    "id": "f27e23752ca3c560",
@@ -1642,24 +1642,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "095f20f5ad26aa13",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale del 4 dicembre: a rischio treni, aerei, bus e metro. Coinvolte anche scuola e sanità. Gli orari e le fasce di garanzia",
-   "summary": "Venerdì 4 dicembre sarà una giornata di sciopero generale per i lavoratori del settore pubblico e privato, con disagi per chi deve spostarsi e possibili ricadute anche su scuola, con eventuali ripercussioni sul regolare svolgimento delle lezioni, e sanità, per la quale saranno assicurati in ogni ca…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/30/sciopero-generale-4-dicembre-trasporti-notizie/8588119/",
-   "published": "2026-11-30T12:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
    "id": "1af7a16578e29c01",
    "zone": "montpellier",
    "affects": [],
@@ -1734,6 +1716,78 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
+   "id": "562c6370ec467038",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Cuisine, politique et déconnade… Les « occupations » étudiantes, fragile laboratoire d’une jeunesse qui ne veut pas plier",
+   "summary": "« A l’intérieur des facs occupées » (2/2). « Le Monde » s’est rendu sur plusieurs campus universitaires, comme Jussieu ou Paris-VIII, où se tenaient des mobilisations créatives, blagueuses et autogérées. Malgré cet élan, et après de nombreuses semaines de lutte, plusieurs sites ont cédé face aux CR…",
+   "link": "https://www.lemonde.fr/campus/article/2026/12/21/cuisine-politique-et-deconnade-les-occupations-etudiantes-fragile-laboratoire-d-une-jeunesse-qui-ne-veut-pas-plier_6824116_4401467.html",
+   "published": "2026-12-21T18:07",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
+  },
+  {
+   "id": "c11af9dc1061bdf6",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nord-Isère : le maire de Charvieu-Chavagneux installe une crèche de Noël à l'entrée de l'hôtel de ville, la LDH proteste",
+   "summary": "Gérard Dézempte, le maire de Charvieu-Chavagneux en Isère a fait installer une crèche de Noël par des agents communaux à l'entrée de l'hôtel de ville. Dans un message sur les réseaux sociaux, il s'en félicite. Mais la Ligue des droits de l'Homme (LDH) du Nord-Isère dénonce une provocation.",
+   "link": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/charvieu-chavagneux/nord-isere-le-maire-de-charvieu-chavagneux-installe-une-creche-de-noel-a-l-entree-de-l-hotel-de-ville-la-ldh-proteste-8018522?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-21T17:42",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
+  },
+  {
+   "id": "826f8ab9cd1a1741",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Roma, Centocelle scende in piazza dopo 3 bombe in due giorni. Libera: “Serrande esplose o negozi a fuoco quasi ogni notte”",
+   "summary": "Altre 3 bombe esplose a Roma in due giorni, 19 ordigni detonati dal 3 ottobre , quasi tutti a nella periferia est . “Ma la politica non ne parla, per destare le istituzioni dal torpore deve scapparci il morto?”, dice Alberto Campailla , presidente dell’associazione di solidarietà e mutuo soccorso N…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/21/bombe-roma-centocelle-clan-notizie/8609833/",
+   "published": "2026-12-21T17:27",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
+  },
+  {
+   "id": "fbe8d959d14a9bb4",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il concerto di Radio Italia torna in piazza Duomo a Milano il 12 maggio",
+   "summary": "Annuncio alla radio del sindaco Giuseppe Sala e di Mario Volanti",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/21/il-concerto-di-radio-italia-torna-in-piazza-duomo-a-milano-il-12-maggio_7b6dfb61-1db8-4d40-a137-d117e72940b2.html",
+   "published": "2026-12-21T14:21",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
+  },
+  {
    "id": "62c9f742fd2f6bf3",
    "zone": "fr_national",
    "affects": [],
@@ -1803,7 +1857,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
+  },
+  {
+   "id": "498b062dd4f5112c",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Si j'étais présidente, je donnerais des vacances à tout le monde le jour de mon anniversaire\"",
+   "summary": "Les enfants ont des choses à nous dire. Écoutons les ! Quand les enfants racontent leurs vies, leurs préoccupations, leurs visions du monde. C'est la chronique À hauteur d'enfants de Ici Hérault.",
+   "link": "https://www.ici.fr/emissions/a-hauteur-d-enfant/si-j-etais-presidente-je-donnerais-des-vacances-a-tout-le-monde-le-jour-de-mon-anniversaire-3462677?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-21T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1821,7 +1893,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "d8a06b3b6804e42d",
@@ -1839,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -1965,7 +2037,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2001,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2019,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2037,7 +2109,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2055,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2181,7 +2253,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2199,7 +2271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2487,7 +2559,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "381a2b8a6999db69",
@@ -2541,7 +2613,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "2b1d84207ec54811",
@@ -2559,7 +2631,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T08:34",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "3d1644a1a91e4c2d",
@@ -2757,7 +2829,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T08:09"
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "116aa3ca997caea9",
@@ -2830,6 +2902,24 @@
    "soon": false,
    "first_seen": "2026-12-18T20:01",
    "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "64494c99f41ae0d1",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "À quelques jours de Noël, les commerçants de l'Écusson à Montpellier redoutent la nouvelle journée de mobilisation",
+   "summary": "Bien que les manifestations soient interdites dans les centres-villes, les commerçants de l'Écusson à Montpellier appréhendent et redoutent les débordements et les pillages.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/a-quelques-jours-de-noel-les-commercants-de-l-ecusson-de-montpellier-redoutent-la-nouvelle-journee-de-mobilisation-1434632?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-18T17:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-18T20:01",
+   "last_seen": "2026-12-21T17:52"
   },
   {
    "id": "c3e02b58040d08b1",
@@ -8592,42 +8682,6 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
-   "id": "feabc2036e45c5ff",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation lycéenne : des tirs de mortiers dans une salle de classe à Grenoble",
-   "summary": "La rentrée en cours ce lundi matin a encore été mouvementée dans certains lycées de l'agglomération de Grenoble. Des mortiers d'artifice ont été tirés dans une salle de classe du lycée Vaucanson. Des tirs de mortiers ont aussi eu lieu au lycée Mounier.",
-   "link": "https://www.ici.fr/auvergne-rhone-alpes/isere-38/grenoble/mobilisation-lyceenne-des-tirs-de-mortiers-dans-une-salle-de-classe-a-grenoble-2533973?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-30T15:33",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
-   "id": "700eb615c1f14683",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Après quarante-trois jours de grève, les agents des finances publiques encaissent de nouveau les chèques au Trésor",
-   "summary": "Le travail a repris, lundi 30 novembre, dans le dernier centre d’encaissement des chèques au Trésor, à Rennes. Le personnel menacé par la fermeture a obtenu quelques garanties. Les centaines de milliers de chèques en souffrance devraient être traités d’ici à la fin de l’année.",
-   "link": "https://www.lemonde.fr/politique/article/2026/11/30/apres-43-jours-de-greve-les-agents-des-finances-publiques-encaissent-de-nouveau-les-cheques-au-tresor_6816628_823448.html",
-   "published": "2026-11-30T12:33",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
    "id": "d7cfbd0b51914037",
    "zone": "milano",
    "affects": [],
@@ -8752,24 +8806,6 @@
    "soon": false,
    "first_seen": "2026-11-29T00:33",
    "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "e363d2838bac0764",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Une jeunesse qui se lève, une profession qui renoue avec sa mission première\", le regard de l’enseignant Jordan Homps sur le mouvement lycéen",
-   "summary": "Que signifie la mobilisation des lycéens et étudiants ? Jordan Homps, enseignant de physique-chimie en collège, voit dans ce mouvement la confortation de son rôle de professeur comme \"passeur de flambeau\".",
-   "link": "https://www.midilibre.fr/2026/11/29/une-jeunesse-qui-se-leve-une-profession-qui-renoue-avec-sa-mission-premiere-le-regard-de-lenseignant-jordan-homps-sur-le-mouvement-lyceen-13671362.php",
-   "published": "2026-11-29T09:33",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "00bf7e602a3e212d",
@@ -8898,60 +8934,6 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
-   "id": "34e9e914cb1ed02a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Branco di cinghiali tra le case in viale Pieraccini, paura tra i residenti",
-   "summary": "Firenze, 28 novembre 2026 – Cinghiali a pochi passi dalle abitazioni, nel buio della sera. Succede in viale Pieraccini , proprio nei pressi dell'ospedale, dove la presenza degli ungulati sta destando crescente preoccupazione tra i residenti. Il video, girato alcuni giorni fa da un abitante della zo…",
-   "link": "https://www.lanazione.it/firenze/branco-di-cinghiali-tra-le-case-in-viale-pieraccini-paura-tra-i-residenti-a3f85eaf",
-   "published": "2026-11-28T09:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
-   "id": "4af4a893b0a9dfb6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Verrazzano verso lo sblocco. A gennaio il primo cantiere. Poi il progetto esecutivo",
-   "summary": "Ponte da Verrazzano , si parte dai sottoservizi. I lavori della tramvia verso Bagno a Ripoli entreranno nel vivo tra fine dicembre e inizio gennaio, quando scatterà il primo intervento propedeutico al cantiere di messa in sicurezza e adeguamento del ponte. È questo il risultato del confronto che, n…",
-   "link": "https://www.lanazione.it/firenze/cronaca/verrazzano-verso-lo-sblocco-a-422eb5cd",
-   "published": "2026-11-28T06:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
-   "id": "a1ee86429b5f9c69",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Via Mariti, sale la protesta. La ‘barriera’ fa infuriare residenti e commercianti: \"A rischio la sicurezza\"",
-   "summary": "FIRENZE Hanno un diavolo per capello, residenti e commercianti del tratto di via Mariti tra il Manzoni e il sottopasso ferroviario per il nuovo new jersey e il cordolo alberato che separano la corsia centrale delle ambulanze. Innanzitutto, sono costretti a un giro anche di mezz’ora per accedere ai…",
-   "link": "https://www.lanazione.it/firenze/cronaca/via-mariti-sale-la-protesta-6c56ca03",
-   "published": "2026-11-28T06:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
    "id": "37c02320062e4269",
    "zone": "rimini",
    "affects": [],
@@ -8986,42 +8968,6 @@
    "soon": false,
    "first_seen": "2026-11-28T11:19",
    "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "5004a460dd31471b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Altre spaccate alle auto in sosta in San Jacopino",
-   "summary": "Non si arresta la raffica di finestrini spaccati e auto saccheggiate nella zona di San Jacopino. Anche ieri mattina sono state ritrovate altre due vetture danneggiate dai ladri, una in via Ponte alle Mosse e una in via delle Carra. Nel pomeriggio di giovedì altri due episodi in via di San Jacopino.…",
-   "link": "https://www.lanazione.it/firenze/cronaca/altre-spaccate-alle-auto-in-4ff3b29d",
-   "published": "2026-11-28T05:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T14:44"
-  },
-  {
-   "id": "0d1a0e1d075115c9",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Aspettando il Natale. Un mese di eventi per tutti. Piste sul ghiaccio e luminarie",
-   "summary": "FIGLINE E INCISA Ci sarà anche una pista di pattinaggio sul ghiaccio a celebrare il Natale nel territorio comunale: aperta dal 5 dicembre fino al 10 gennaio, avrà una superficie di 200 metri quadrati e sarà allestita in piazza Marsilio Ficino, proprio nel cuore di Figline. Per i bambini, poco dista…",
-   "link": "https://www.lanazione.it/firenze/cronaca/aspettando-il-natale-un-mese-4b13a247",
-   "published": "2026-11-28T04:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-11-30T14:44"
   },
   {
    "id": "b9a54953284eae27",
