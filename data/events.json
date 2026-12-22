@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:09",
+ "updated": "2026-12-22T12:38",
  "events": [
   {
    "id": "c942fb0159857aa2",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "3ddd8d74a9c5b99d",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "9b048a127dd6f271",
@@ -1642,24 +1642,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "1af7a16578e29c01",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Banquet du Canon à Biarritz : 4 personnes placées en garde à vue, ports d’armes prohibées, utilisation d’un drone et rébellion",
-   "summary": "Quatre personnes ont été placées en garde à vue après les violences survenues samedi à Biarritz, lors d’une manifestation contre un banquet du Canon français, a indiqué dimanche le parquet. Sept policiers ont été...",
-   "link": "https://www.midilibre.fr/2026/11/29/banquet-du-canon-a-biarritz-4-personnes-placees-en-garde-a-vue-ports-darmes-prohibees-utilisation-dun-drone-et-rebellion-13677153.php",
-   "published": "2026-11-29T13:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
    "id": "c7720915f27b9a08",
    "zone": "firenze",
    "affects": [],
@@ -1696,24 +1678,112 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "31f59d1da7fbcb29",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
+   "id": "cd2904e019dcce7f",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
    "kind": "strike",
-   "severity": "high",
-   "title": "Sindacati base proclamano sciopero generale il 4 dicembre",
-   "summary": "Cortei a Milano Bergamo Torino Genova Bologna Trento Firenze Roma Napoli Catania Palermo",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/sindacati-base-proclamano-sciopero-generale-il-4-dicembre_f7dd3b14-00b9-4139-a5c7-4b9ec1853f0d.html",
-   "published": "2026-11-28T18:35",
+   "severity": "medium",
+   "title": "Grève à l'Opéra de Paris : une partie du personnel mobilisée, des représentations perturbées",
+   "summary": "Onze représentations ont été annulées et quatre réadaptées pour subvenir à la programmation artistique de fin d'année.",
+   "link": "https://www.franceinfo.fr/culture/musique/opera/greve-a-l-opera-de-paris-une-partie-du-personnel-mobilisee-des-representations-perturbees_8339723.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-22T10:18",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-12-01T05:10"
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
+  },
+  {
+   "id": "ed263f4e56da6537",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La police a-t-elle utilisé des chiens pour repousser les manifestants du 19 décembre ?",
+   "summary": "Plusieurs utilisateurs des réseaux sociaux partagent une vidéo des manifestations parisiennes de samedi 19 décembre, sur laquelle on voit des chiens attaquer des manifestants. Cette vidéo est vraie, mais les chiens étaient tenus en laisse et muselés.",
+   "link": "https://www.franceinfo.fr/replay-radio/le-vrai-du-faux/vrai-ou-faux-la-police-a-t-elle-utilise-des-chiens-pour-repousser-les-manifestants-du-19-decembre_8314710.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-22T09:32",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
+  },
+  {
+   "id": "7d9557f77d2baf15",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Qui est Alban Desoutter ? Ce militant politique et figure contestataire d’extrême-gauche en première ligne du mouvement social montpelliérain",
+   "summary": "Militant politique davantage que syndicaliste, Alban Desoutter s’est pourtant illustré, ces dernières semaines, par son action pour contester les décisions d’interdiction de manifestation prise en préfecture lors du...",
+   "link": "https://www.midilibre.fr/2026/12/22/qui-est-alban-desoutter-ce-militant-politique-et-figure-contestataire-dextreme-gauche-en-premiere-ligne-du-mouvement-social-montpellierain-13694471.php",
+   "published": "2026-12-22T09:05",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
+  },
+  {
+   "id": "02cae639536251c1",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation sociale : les soldes d'hiver prolongés d'une semaine en soutien aux commerçants, annonce le gouvernement",
+   "summary": "Alors que plusieurs représentants des commerçantes et commerçants déplorent des pertes financières à cause des journées de mobilisations sociales, le Premier ministre affirme ce lundi que les soldes d'hiver, prévue du 6 janvier au 2 février, seront prolongés d'une semaine.",
+   "link": "https://www.ici.fr/infos/economie-social/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-le-gouvernement-2879792?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-22T08:49",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-21T23:55",
+   "last_seen": "2026-12-22T12:38"
+  },
+  {
+   "id": "cc11df278e290ef0",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’appello per l’ex caserma Ferrucci: \"Riunire il complesso in S. Spirito\"",
+   "summary": "Oltre 10.600 firme, più di tre anni di mobilitazione e una partita ancora aperta. Torna alla ribalta la battaglia per la riunificazione del complesso monumentale di Santo Spirito . A rilanciare in questi giorni la petizione su Change.org, avviata il 13 settembre 2023, è Claudio Tirinnanzi, a nome d…",
+   "link": "https://www.lanazione.it/firenze/cronaca/lappello-per-lex-caserma-ferrucci-8a0aee33",
+   "published": "2026-12-22T06:04",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
+  },
+  {
+   "id": "1e8f93874ea8bc6e",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rifiuti in strada, la protesta dei residenti: \"L’immondizia non viene ritirata, perché?\"",
+   "summary": "Vigilia di Natale turbolenta nella raccolta rifiuti . Da giorni registriamo un aumento delle segnalazioni di disagi e mancati passaggi nella raccolta differenziata nella città di Rimini. In via Ferrari, traversa di via Chiabrera, ormai la protesta prosegue da giorni con i rifiuti che rimangono in s…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/rifiuti-in-strada-la-protesta-e5d62d24",
+   "published": "2026-12-22T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "d092dd5d68908796",
@@ -1731,7 +1801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "e41364234774b349",
@@ -1745,24 +1815,6 @@
    "summary": "Deux enquêtes ont été confiées à la police après les fusillades survenues vendredi 18 décembre au Cul-de-Four, à Roubaix, et le lendemain à Lille-Sud. Sur place, l’abattement domine, malgré les programmes de rénovation urbaine engagés dans ces quartiers.",
    "link": "https://www.lemonde.fr/societe/article/2026/12/21/a-lille-et-a-roubaix-desarroi-et-colere-contre-le-trafic-de-drogue-apres-la-mort-par-balles-de-trois-personnes-en-deux-jours_6824135_3224.html",
    "published": "2026-12-21T21:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-21T23:55",
-   "last_seen": "2026-12-22T05:09"
-  },
-  {
-   "id": "02cae639536251c1",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation sociale : les soldes d'hiver prolongés d'une semaine en soutien aux commerçants, annonce le gouvernement",
-   "summary": "Alors que plusieurs représentants des commerçantes et commerçants déplorent des pertes financières à cause des journées de mobilisations sociales, le Premier ministre affirme ce lundi que les soldes d'hiver, prévue du 6 janvier au 2 février, seront prolongés d'une semaine.",
-   "link": "https://www.ici.fr/infos/economie-social/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-le-gouvernement-2879792?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-21T19:41",
    "dates": "",
    "national": true,
    "soon": false,
@@ -1839,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1911,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "498b062dd4f5112c",
@@ -1929,7 +1981,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1965,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2091,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2127,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2145,7 +2197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2163,7 +2215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2181,7 +2233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2325,7 +2377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T05:09"
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2956,6 +3008,24 @@
    "soon": false,
    "first_seen": "2026-12-18T20:01",
    "last_seen": "2026-12-19T08:34"
+  },
+  {
+   "id": "04bba89b6dbc363a",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "À quelques jours de Noël, les commerçants de l'Écusson de Montpellier redoutent la nouvelle journée de mobilisation",
+   "summary": "Bien que les manifestations soient interdites dans les centres-villes, les commerçants de l'Écusson à Montpellier appréhendent et redoutent les débordements et les pillages.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/a-quelques-jours-de-noel-les-commercants-de-l-ecusson-de-montpellier-redoutent-la-nouvelle-journee-de-mobilisation-1434632?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-18T17:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T12:38",
+   "last_seen": "2026-12-22T12:38"
   },
   {
    "id": "64494c99f41ae0d1",
@@ -8556,24 +8626,6 @@
    "last_seen": "2026-12-03T20:14"
   },
   {
-   "id": "7a0605e904e7ef6c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "EN DIRECT, grève du 1ᵉʳ décembre : nouvelle journée de mobilisation dans la fonction publique à l’appel de l’intersyndicale",
-   "summary": "Porté en particulier par la CGT et la CFDT, cet appel à la mobilisation « pour la revalorisation des grilles indiciaires et du point d’indice », est le quatrième depuis la rentrée, après le 29 septembre, le 5 novembre et le 17 novembre.",
-   "link": "https://www.lemonde.fr/societe/live/2026/12/01/en-direct-greve-du-1-decembre-nouvelle-journee-de-mobilisation-dans-la-fonction-publique-a-l-appel-de-l-intersyndicale_6816914_3224.html",
-   "published": "2026-12-01T05:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
    "id": "13e799f05d113796",
    "zone": "firenze",
    "affects": [],
@@ -8628,24 +8680,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "33ed19e76e824bc6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Programmes perturbés en raison d'un mouvement de grève le 1er décembre 2026",
-   "summary": "Nous ne sommes pas en mesure de diffuser tous les programmes de ICI.",
-   "link": "https://www.ici.fr/emissions/les-infos-d-ici/programmes-perturbes-en-raison-d-un-mouvement-de-greve-le-1er-decembre-2026-1041888?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-01T00:01",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
    "id": "c5396b8c6055f10c",
    "zone": "montpellier",
    "affects": [],
@@ -8662,78 +8696,6 @@
    "soon": false,
    "first_seen": "2026-12-01T05:10",
    "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "4cd45319b2e6d6bf",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation sociale : un nouvel appel à la grève dans la fonction publique ce mardi",
-   "summary": "Les syndicats représentants les salariés de la fonction publique ont lancé un appel pour une nouvelle journée de grève, mardi 1er décembre. Un mouvement destiné à réclamer des hausses de salaires.",
-   "link": "https://www.ici.fr/infos/economie-social/nouvel-appel-a-la-greve-dans-la-fonction-publique-pour-le-mardi-1er-decembre-7436080?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-11-30T18:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "3abe4a09d6b0063a",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Marelli, rinviato al 9 l’incontro al ministero sul piano industriale. Alta adesione allo sciopero di Venaria",
-   "summary": "Un rinvio improvviso , arrivato a meno di 24 ore dal faccia a faccia ministeriale che sarebbe dovuto servire a illustrare il piano industriale . Che evidentemente ancora non c’è, e non potrebbe essere altrimenti. Perché il negoziato tra Marelli e Stellantis sulla compravendita del ramo sospensioni…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/30/marelli-stellantis-accordo-fabbriche-notizie/8588283/",
-   "published": "2026-11-30T16:51",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "6f533173076f7c1b",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Manifestations, transports, écoles… A quoi faut-il s'attendre pour la mobilisation du mardi 1er décembre ?",
-   "summary": "Syndicats de la fonction publique et du privé appellent à une nouvelle journée de grève pour demander de meilleurs salaires.",
-   "link": "https://www.franceinfo.fr/economie/pouvoir-achat/manifestations-transports-ecoles-a-quoi-faut-il-s-attendre-pour-la-mobilisation-du-mardi-1er-decembre_8306931.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-11-30T16:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "5d7fd7ccada55dba",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gli agricoltori pugliesi riaccendono la protesta e lasciano le olive sugli alberi: “In tv solo promesse, non abbiamo visto un euro di aiuti”",
-   "summary": "“È venuta a mancare l’agricoltura meridionale”. Il manifesto funebre è appeso tra i tricolori, davanti a una folla di agricoltori arrivati da tutta la Puglia . C’è chi viene dal Gargano , chi dalla provincia di Foggia, dalla Murgia e dal Salento . Sono almeno duemila quelli che si sono ritrovati a…",
-   "link": "https://www.ilfattoquotidiano.it/2026/11/30/protesta-agricoltori-puglia-olivicoltura-crisi-notizie/8588744/",
-   "published": "2026-11-30T15:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T05:10"
   },
   {
    "id": "d7cfbd0b51914037",
@@ -8772,24 +8734,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "4752c970729f14bb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Une usine à 18 M€ en projet, un rassemblement contre l’expulsion du syndicat et des associations, un tableau mythique de retour, l’essentiel de l’actu",
-   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité en région sur midilibre.fr.",
-   "link": "https://www.midilibre.fr/2026/11/29/une-usine-a-18-meur-en-projet-un-rassemblement-contre-lexpulsion-du-syndicat-et-des-associations-un-tableau-mythique-de-retour-lessentiel-de-lactu-13677430.php",
-   "published": "2026-11-29T20:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T22:54",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
    "id": "0e6a692888707eca",
    "zone": "montpellier",
    "affects": [],
@@ -8806,42 +8750,6 @@
    "soon": false,
    "first_seen": "2026-11-29T22:54",
    "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "80ec280adf8214e9",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"C’est un sujet lourd\" : comment les ports d’Occitanie font face au danger du narcobanditisme",
-   "summary": "Les arrivées massives de drogue en Europe via les ports inquiètent le ministère des transports comme celui de la justice, qui en font une de leur priorité de lutte. Au port régional de Sète, c’est la mobilisation avec...",
-   "link": "https://www.midilibre.fr/2026/11/29/cest-un-sujet-lourd-comment-les-ports-doccitanie-font-face-au-danger-du-narcobanditisme-13672959.php",
-   "published": "2026-11-29T14:28",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "7a2d46d45b151c92",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Manifestation du 1er décembre : 5,8 millions d’agents publics appelés à se mobiliser, la CGT et la CFDT veulent entraîner le privé dans la bataille",
-   "summary": "Les 5,8 millions d’agents publics sont appelés à faire grève ce mardi 1er décembre pour de meilleurs salaires. Deux des principaux syndicats appellent les salariés du privé à les rejoindre et dénoncent la lenteur des...",
-   "link": "https://www.midilibre.fr/2026/11/29/manifestation-du-1er-decembre-58-millions-dagents-publics-appeles-a-se-mobiliser-la-cgt-et-la-cfdt-veulent-entrainer-le-prive-dans-la-bataille-13677136.php",
-   "published": "2026-11-29T12:23",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-12-01T05:10"
   },
   {
    "id": "2b76ab0e66dcb0db",
@@ -8862,24 +8770,6 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
-   "id": "00bf7e602a3e212d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Ex Officine Galileo: il 2027 è l’anno della svolta. Centro giovani, ludoteca e 50 appartamenti Ers",
-   "summary": "FIRENZE Per l’ex Meccanotessile il 2027 si preannuncia come l’anno della svolta dopo anni di varianti, progetti naufragati e occupazioni. Nel complesso che ospitò le Officine Galileo, le bonifiche sono concluse e i cantieri procedono rispettando il cronoprogramma. Entro l’estate 2027 dovrebbero chi…",
-   "link": "https://www.lanazione.it/firenze/cronaca/ex-officine-galileo-il-2027-bd0febf5",
-   "published": "2026-11-29T06:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
    "id": "76345782ab50fa61",
    "zone": "rimini",
    "affects": [],
@@ -8896,24 +8786,6 @@
    "soon": false,
    "first_seen": "2026-11-29T07:56",
    "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "de13b9d73333721d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A bordo di uno scuolabus fino a Capo Nord: \"Navigatore vietato, un viaggio unico\"",
-   "summary": "FIRENZE Il clacson del ‘Giallone’ si è fatto sentire alle 10,30 in piazza Duomo, con mezzora di ritardo sulla tabella di marcia. Ma gliel’hanno ben perdonata i fan – una cinquantina in piazza, 168mila sui social – di Lorenzo Raugi e Roberto Failli, in arte i ‘Du Toscani’ , pronti a festeggiare il r…",
-   "link": "https://www.lanazione.it/firenze/cronaca/a-bordo-di-uno-scuolabus-ce41da32",
-   "published": "2026-11-29T05:55",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T05:10"
   },
   {
    "id": "0231b37c28bd46e4",
@@ -8968,96 +8840,6 @@
    "soon": false,
    "first_seen": "2026-11-28T19:01",
    "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "41b087bfa1aa0563",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo a Torino, occupata ex bocciofila sul fiume Po",
-   "summary": "Nuova occupazione a quasi un anno dallo sgombero di Askatasuna",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/28/corteo-a-torino-occupata-ex-bocciofila-sul-fiume-po_ebe8226b-9c60-455c-99cb-e5fc0807e0f8.html",
-   "published": "2026-11-28T18:24",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "37c02320062e4269",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Il nostro mercato del pesce vale il 40% di tutta la regione\"",
-   "summary": "Il Mercato ittico rappresenta \"un’infrastruttura fondamentale per la marineria riminese e tutta la filiera della pesca\". A ribadirlo ieri al teatro Galli, che ha ospitato gli Stati generali della pesca in Emilia-Romagna, ci ha pensato l’assessora alla blue economy Anna Montini. E il Comune andrà av…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/il-nostro-mercato-del-pesce-3578b3f5",
-   "published": "2026-11-28T05:24",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "4fcf463e9e522c1d",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Si accende la magia del Natale a Riccione: luminarie, pista di pattinaggio e la ruota panoramica",
-   "summary": "Alla vigilia dell’Avvento, sulle note di una marching band, Riccione dà il via al villaggio natalizio che accompagnerà turisti e residenti per tutte le festività. In programma oggi l’apertura ufficiale della pista di pattinaggio su ghiaccio , che anche con il nuovo impianto esteso su 1.650 metri qu…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/si-accende-la-magia-del-c6238263",
-   "published": "2026-11-28T05:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T11:19",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "b9a54953284eae27",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 28 novembre : à quoi faut-il s'attendre dans l'Hérault ?",
-   "summary": "Une nouvelle journée de mobilisation est annoncée samedi 28 novembre à Montpellier avec trois départs de cortège. La préfecture de l'Hérault a, comme les semaines précédentes, interdit les rassemblements dans le centre-ville.",
-   "link": "https://www.ici.fr/occitanie/herault-34/manifestation-du-28-novembre-a-quoi-faut-il-s-attendre-dans-l-herault-1310652?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-27T17:15",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T20:32",
-   "last_seen": "2026-12-01T05:10"
-  },
-  {
-   "id": "f5f360ddc2dc29ac",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Nous méritons une reconnaissance financière \", Bruno Mengibar du syndicat de police Un1té FO dans l'Hérault",
-   "summary": "Une journée de mobilisation nationale dans la police, ce jeudi, il y a eu des rassemblements devant les commissariats, dont Montpellier, pour demander une hausse de la prime de risque.",
-   "link": "https://www.ici.fr/emissions/l-invite-d-ici-matin-ici-herault/bruno-mengibar-du-syndicat-de-police-un1te-fo-dans-l-herault-3563450?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-27T07:45",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-27T11:55",
-   "last_seen": "2026-12-01T05:10"
   },
   {
    "id": "00e5746565d0c667",
