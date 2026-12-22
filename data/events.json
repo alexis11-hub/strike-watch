@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:38",
+ "updated": "2026-12-22T23:57",
  "events": [
   {
    "id": "46d94538fd8e78b4",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "876da777398b7dc6",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "c942fb0159857aa2",
@@ -161,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "9b048a127dd6f271",
@@ -1606,24 +1606,6 @@
    "last_seen": "2026-12-03T20:14"
   },
   {
-   "id": "1442f178c9f03a55",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Grandi navi e sgomberi, riesplode la protesta a Fiumicino. Scontro in consiglio comunale su responsabilità e assistenza agli sfollati",
-   "summary": "Lo sgombero dei sette Bilancioni nella zona del vecchio Faro di Fiumicino , avvenuto lo scorso 12 novembre , ha riacceso il dibattito sul futuro della foce del Tevere e sul progetto del porto turistico-crocieristico promosso dal Comune insieme a Fiumicino Waterfront , società riconducibile al grupp…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/01/sgombero-bilancioni-fiumicino-porto-crocieristico-notizie/8589968/",
-   "published": "2026-12-01T17:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
    "id": "e1f00d95e1de68c9",
    "zone": "milano",
    "affects": [],
@@ -1642,78 +1624,6 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
-   "id": "71652a6e6d0820db",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Parcheggio ex Stianti nel degrado. Bivacchi, atti vandalici e incendio. Esplode la rabbia dei residenti",
-   "summary": "San Casciano Dopo l’incendio in una stanza sopra il parcheggio ex Stianti in via Terracini spento dai vigili del fuoco di San Casciano Val di Pesa domenica scorsa, dove erano state accumulate una serie di masserizie, c’è molta preoccupazione nella comunità sancascianese, in particolare per chi abit…",
-   "link": "https://www.lanazione.it/firenze/cronaca/parcheggio-ex-stianti-nel-degrado-1c34e8c4",
-   "published": "2026-12-01T04:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "959dca024f1b7e7d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_tos",
-   "source": "ANSA 托斯卡纳",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scontri tra tifosi in A1, denunciati nove ultras per rissa e blocco stradale",
-   "summary": "Questura di Firenze ne identifica 40, c'è ipotesi di attentato ai trasporti",
-   "link": "https://www.ansa.it/toscana/notizie/2026/11/30/scontri-tra-tifosi-in-a1-denunciati-nove-ultras-per-rissa-e-blocco-stradale_a15f54b4-6dd6-4403-8a66-c9c960d380fe.html",
-   "published": "2026-11-30T21:51",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "c7720915f27b9a08",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Uomini in marcia per dire: “Basta violenza sulle donne”. Il corteo attraversa la Valdisieve dietro un unico striscione: “Cambia uomo cambia”",
-   "summary": "Firenze, 29 novembre 2026 – “Non ci sono scuse: cambia uomo cambia!”. Non solo parole, non uno slogan vuoto: dietro allo striscione in testa al corteo che ieri ha sfilato per le strade della Valdisieve c’erano uomini e donne in cammino contro la violenza, contro i femminicidi. Una terra che sanguin…",
-   "link": "https://www.lanazione.it/firenze/cronaca/uomini-in-marcia-per-dire-basta-violenza-sulle-donne-il-corteo-attraversa-la-valdisieve-dietro-un-unico-striscione-cambia-uomo-cambia-dxkivoco",
-   "published": "2026-11-29T09:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T16:42",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "0d3ef61716309ee3",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Villa Maria, scontro sui tempi di vestizione dei dipendenti. I sindacati: \"Pronti a mobilitarci\"",
-   "summary": "Quattordici minuti a turno per indossare e togliere la divisa da lavoro. Un tempo che, secondo i sindacati, si traduce in oltre 60-70 ore all’anno per ciascun dipendente, a fronte delle 15 che l’azienda sarebbe disposta a riconoscere. È scontro tra la direzione della casa di cura Villa Maria di Rim…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/villa-maria-scontro-sui-tempi-cd84efb3",
-   "published": "2026-11-29T05:29",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
    "id": "db87b4d42b2f49b1",
    "zone": "it_national",
    "affects": [],
@@ -1729,7 +1639,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "8a7f75d12816f834",
@@ -1765,7 +1675,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "86c816e4cfbf4d84",
@@ -1783,7 +1693,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "f75cea06c278d4fd",
@@ -1801,7 +1711,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "cd2904e019dcce7f",
@@ -1855,7 +1765,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "02cae639536251c1",
@@ -1891,7 +1801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -1909,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "d092dd5d68908796",
@@ -1927,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "e41364234774b349",
@@ -2017,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -2089,7 +1999,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "740133dae7c5622c",
@@ -2107,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "74db7075043fb4d0",
@@ -2143,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2269,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2305,7 +2215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2323,7 +2233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2503,7 +2413,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T19:38"
+   "last_seen": "2026-12-22T23:57"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -8410,42 +8320,6 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
-   "id": "7ca24bd59dc64a02",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation du 1er décembre : 48 000 personnes ont manifesté en France, selon le ministère de l'Intérieur, la CGT en revendique 100 000",
-   "summary": "Ces chiffres de participation sont en baisse. Lors de la précédente journée de mobilisation sociale, le 21 novembre, 82 500 personnes avaient manifesté en France, dont 21 500 à Paris, selon les autorités.",
-   "link": "https://www.franceinfo.fr/economie/greve/direct-greve-du-1er-decembre-des-mobilisations-prevues-dans-plus-de-150-villes-de-france-a-l-appel-notamment-de-la-cgt-et-de-la-cfdt_8308092.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-02T00:05",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "c35f8ce7e2457277",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "1er décembre : nos salaires n'augmenteront qu'avec la grève et la mobilisation",
-   "summary": "1er décembre : la mobilisation impose de parler des salaires et fait bouger les lignes ! Grâce à la mobilisation, plus personne ne remet en cause que nos salaires ne sont pas suffisants pour vivre, et le Smic en premier lieu. Grâce à la mobilisation, avec, en cumul, plus de 5 millions de manifestan…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-salaires/1er-decembre-nos-salaires-naugmenteront-quavec-la-greve-et-la-mobilisation",
-   "published": "2026-12-01T23:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-20T18:01",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
    "id": "0f8b15db90116627",
    "zone": "montpellier",
    "affects": [],
@@ -8464,24 +8338,6 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
-   "id": "feaaa6ab00370842",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestations du 1ᵉʳ décembre : entre épuisement et espoir de rebond, des cortèges gagnés par l’essoufflement",
-   "summary": "Mardi 1ᵉʳ décembre, la mobilisation à l’appel de l’intersyndicale de la fonction publique, rejointe par les salariés du privé, a rassemblé 48 000 personnes, selon le ministère de l’intérieur, plus de 100 000, selon la CGT. La participation s’effondre depuis le pic du 5 novembre, lorsque de 575 000…",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/01/mobilisations-sociales-entre-epuisement-et-espoir-de-rebond-des-corteges-gagnes-par-l-essoufflement_6817282_823448.html",
-   "published": "2026-12-01T20:32",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
    "id": "b5e3600e6d8a83d1",
    "zone": "montpellier",
    "affects": [],
@@ -8498,114 +8354,6 @@
    "soon": false,
    "first_seen": "2026-12-01T23:49",
    "last_seen": "2026-12-02T19:23"
-  },
-  {
-   "id": "71d465aed67f47ad",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Mobilisation du 1er décembre : 48.000 manifestants en France selon le gouvernement, 100.000 personnes pour la CGT",
-   "summary": "Au total, 48.000 personnes ont manifesté ce mardi en France, dont 6.000 à Paris, dans le cadre d’une journée de grève pour réclamer de meilleurs salaires dans la fonction publique et le secteur privé, selon les chiffres du ministère de l’Intérieur. La CGT de son côté revendique 100.000 manfistants.",
-   "link": "https://www.ici.fr/infos/economie-social/mobilisation-du-1er-decembre-2-56-d-enseignants-en-greve-ce-mardi-selon-le-gouvernement-1765118?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-01T20:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "3097fd50e47785bd",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il consigliere di Fdi bolla come “antisemite” le proteste verso il contro-documentario Naza in Regione Lombardia",
-   "summary": "Non si fermano le polemiche dopo la proiezione di lunedì sera in Regione del contro documentario “Naza – the real story” realizzato da riservisti dell’esercito israeliano. Nella seduta del consiglio regionale di oggi, il consigliere regionale di Fratelli d’Italia Marco Bestetti ha etichettato come…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/01/il-consigliere-di-fdi-bolla-come-antisemite-le-proteste-verso-il-contro-documentario-naza-in-regione-lombardia/8589824/",
-   "published": "2026-12-01T18:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "e36343ea75e44479",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Ad Atreju Fratelli d’Italia riunisce il blocco delle destre, da Le Pen ad Abascal. “Vannacci escluso? Chi cambia casacca non ci interessa”",
-   "summary": "Nell’ultima edizione prima delle Politiche, Giorgia Meloni tira fuori gli assi della destra sovranista europea (e non solo). Ad Atreju, la tradizionale kermesse di Fratelli d’Italia divenuta negli anni l’evento politico principale dei meloniani, ci saranno Marine Le Pen e il leader di Vox Santiago…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/01/atreju-fratelli-italia-destra-mondiale-notizie/8590073/",
-   "published": "2026-12-01T18:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "8fae8a5659f0bcbd",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "“Ci ascolti, abbiamo bisogno di più alloggi”: il corteo degli studenti della Sapienza per l’insediamento del nuovo rettore",
-   "summary": "A distanza di una settimana dalla morte di Alessandro Ingusci , lo studente di fisica deceduto mentre era in protesta in tenda all’interno dell’ università La Sapienza per chiedere un posto alloggio e nel giorno in cui il nuovo rettore Antonio Carcaterra si è insediato in ateneo, gli studenti hanno…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/01/corteo-studenti-sapienza-roma-rettore-emergenza-alloggi-video-notizie/8590153/",
-   "published": "2026-12-01T18:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "94a37e04e5206207",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Meloni apre Atreju, poi la sfilata di ministri e leader di maggioranza e opposizione",
-   "summary": "Le Pen e Abascal tra gli ospiti internazionali.Ci sono La Russa e Fontana.Escluso Vannacci",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/01/meloni-apre-atreju-poi-la-sfilata-di-ministri-e-leader-di-maggioranza-e-opposizione_b70a406f-2da6-4192-8053-b51bd3484273.html",
-   "published": "2026-12-01T18:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "0b2d847f98202774",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Cnr, rinviato il prelievo sui progetti dei ricercatori dopo le proteste. Accordo sulle prime assunzioni, ma l’occupazione continua",
-   "summary": "“Il governo taglia, il Cda preleva e la ricerca paga”. Alla sede centrale del Cnr , il Consiglio nazionale delle ricerche a Roma, lo slogan è risuonato tra bandiere e richieste di chiarimenti . Alla fine, dopo oltre due ore di Cda, è arrivata la prima buona notizia: il prelievo sui fondi dei ricerc…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/01/cnr-prelievo-fondi-assunzioni-notizie/8588780/",
-   "published": "2026-12-01T17:43",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
   },
   {
    "id": "e2da3e2157382af9",
@@ -8698,42 +8446,6 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
-   "id": "e4cdb43ebed2f55b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il no dei sindacati al People mover: \"Meglio un tapis roulant coperto\"",
-   "summary": "I sindacati frenano sul People mover: \"È meno costoso e più ragionevole realizzare un tapis roulant in sede coperta e protetta\". Dopo le garanzie chieste dalla sindaca Sara Funaro a Ferrovie dello Stato sul collegamento tra la nuova stazione dell’Alta velocità di Belfiore e Santa Maria Novella, sul…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-no-dei-sindacati-al-79d95ecd",
-   "published": "2026-12-01T05:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "b11a22190671939a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Biblioteca Nazionale. La protesta dei lettori: \"Senza risorse chiusure pomeridiane\"",
-   "summary": "Le firme stanno crescendo di ora in ora. Vengono apposte all’appello da docenti universitari, delle superiori, lettori che alla Biblioteca Nazionale trovano uno spazio per approfondire, recuperare libri, analizzare. Salvatore Cingari, professore di Storia del pensiero politico è uno dei firmatari,…",
-   "link": "https://www.lanazione.it/firenze/cronaca/biblioteca-nazionale-la-protesta-dei-ad546c97",
-   "published": "2026-12-01T05:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
    "id": "86b3fc81434094d1",
    "zone": "rimini",
    "affects": [],
@@ -8750,222 +8462,6 @@
    "soon": false,
    "first_seen": "2026-12-01T23:49",
    "last_seen": "2026-12-03T20:14"
-  },
-  {
-   "id": "13e799f05d113796",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Privato convenzionato. Pochi fondi, è allarme: \"Prestazioni a rischio\"",
-   "summary": "FIRENZE \"I fondi sono stati stanziati dalla Regione, ma sono difficili da utilizzare a causa delle nuove regole sui budget. Le prestazioni sanitarie di dicembre sono a rischio\". Secondo Aiop Toscana, l’associazione delle strutture sanitarie private accreditate, le migliaia di visite, esami e interv…",
-   "link": "https://www.lanazione.it/firenze/cronaca/privato-convenzionato-pochi-fondi-e-2bb13416",
-   "published": "2026-12-01T04:28",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "7329091a12ef4029",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Quarant’anni di musica e vita. Aleandro Baldi si racconta in un film",
-   "summary": "Firenze Da ‘E la nave va’ a ‘Non amarmi’ e ‘Passerà’, fino ai nuovi progetti discografici e alla ricerca di giovani talenti. Quarant’anni di musica e di vita di Aleandro Baldi diventano un documentario che sarà presentato in anteprima domani alle 15,30 nella Sala della Musica della Fondazione Franc…",
-   "link": "https://www.lanazione.it/firenze/cronaca/quarantanni-di-musica-e-vita-7d1f142e",
-   "published": "2026-12-01T04:27",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "9ec97e519ed13b86",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Giovani e lavoro: nelle Marche nasce un nuovo hub del Progetto Rete",
-   "summary": "Inaugurato a Corridonia dal Ministro Abodi il nono centro in Italia. Formazione, occupazione e sostegno all'imprenditorialità per rilanciare l'entroterra marchigiano. Servizio gratuito per ragazzi dai 16 ai 35 anni",
-   "link": "https://www.sanmarinortv.sm/news/economia-c5/giovani-e-lavoro-nelle-marche-nasce-un-nuovo-hub-del-progetto-rete-a299291",
-   "published": "2026-12-01T01:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "c5396b8c6055f10c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Manifestations du 1er décembre : jeunesse dans la rue, transports perturbés, cantines fermées… À quoi faut-il s’attendre ce mardi ?",
-   "summary": "Les agents publics, soutenus par deux syndicats majeurs, appellent à la grève le 1er décembre pour exiger de meilleurs salaires. Cette mobilisation, qui inclut aussi le secteur privé, intervient après une hausse du...",
-   "link": "https://www.midilibre.fr/2026/11/30/manifestations-du-1er-decembre-jeunesse-dans-la-rue-transports-perturbes-cantines-fermees-a-quoi-faut-il-sattendre-ce-mardi-13679258.php",
-   "published": "2026-11-30T20:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T05:10",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "d7cfbd0b51914037",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo studentesco a Milano, 'Valditara dimissioni'",
-   "summary": "Cori contro il ministro e il governo Meloni, 'tetti per le scuole non sugli studenti'",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/11/30/corteo-studentesco-a-milano-valditara-dimissioni_8c3449b6-9918-4b41-83fd-b18d74217cf3.html",
-   "published": "2026-11-30T11:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "c0a03c407f2b7a0b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "People mover alla Foster. Blitz di Funaro da Ferrovie: \"Subito il nuovo progetto\"",
-   "summary": "Una preoccupazione lunga un chilometro, da viale Belfiore fino a Santa Maria Novella. Nessuno è più disposto a metterci la mano sul fuoco, ma il tempo scorre veloce quanto i lavori per la realizzazione della stazione ‘Foster’ : maggio 2029, per chi si occupa di questioni strategiche com’è l’alta ve…",
-   "link": "https://www.lanazione.it/firenze/cronaca/people-mover-alla-foster-blitz-4ff4e1c9",
-   "published": "2026-11-30T04:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-30T14:44",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "0e6a692888707eca",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Gardois blessé à Montpellier le 17 octobre : la femme qui a reconnu avoir tiré va-t-elle sortir de prison ?",
-   "summary": "La femme de 53 ans, incarcérée après avoir reconnu être à l'origine du tir qui a blessé Killian, un jeune Gardois de 21 ans, en marge de la mobilisation du 17 octobre à Montpellier, comparaitra mardi. La justice doit se prononcer sur son maintien en détention provisoire.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/gardois-blesse-a-montpellier-le-17-octobre-la-femme-qui-a-reconnu-avoir-tire-va-t-elle-sortir-de-prison-8541182?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-29T20:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T22:54",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "2b76ab0e66dcb0db",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Frasi shock su marito di Roccella, è bufera sul corteo femminista",
-   "summary": "Meloni, Vergogna. La condanna di ministri FdI e da esponenti Pd in commissione femminicidi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/11/29/frasi-shock-su-marito-di-roccella-e-bufera-sul-corteo-femminista_545a55d2-603f-4aa4-bef5-baed169341da.html",
-   "published": "2026-11-29T09:38",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-11-29T00:33",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "76345782ab50fa61",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Aiuto, abbiamo i ladri in casa\". Anziani lanciato l’allarme nella chat. I vicini mettono in fuga i malviventi",
-   "summary": "\"Aiuto, ci sono i ladri in casa nostra\". Poche parole scritte nella chat di quartiere, mentre i malviventi stavano rovistando nella camera da letto. È la richiesta di soccorso lanciata da due anziani riminesi di circa 85 anni, vittime l’altra sera di un tentato furto nella loro abitazione di via Sa…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/aiuto-abbiamo-i-ladri-in-6ea15c9a",
-   "published": "2026-11-29T06:08",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "0231b37c28bd46e4",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Scatta la magia del Bim Christmas. Oggi si accendono le luminarie",
-   "summary": "Il Natale comincia oggi, sotto le Vele dell’Isola dei Platani. Bellaria Igea Marina accende le luminarie e inaugura un calendario di appuntamenti che accompagnerà la città fino al 10 gennaio. Il primo ritrovo è alle 16 in piazzetta Fellini: a dare voce all’attesa saranno una sessantina di ragazzi d…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/scatta-la-magia-del-bim-c02b858c",
-   "published": "2026-11-29T05:07",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "a59415f358ddf2ae",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Torniamo in piazza\"",
-   "summary": "Le stelle tornano a brillare a Santarcangelo. Assente alle urne per due volte di fila, prima alle elezioni comunali del 2019 e poi a quelle del 2024, il M5s è riuscito a creare negli ultimi tempi un nuovo gruppo di attivisti. Una rinascita dopo anni di assenza. Nel 2019 il gruppo dei pentastellati…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/torniamo-in-piazza-19ae1f26",
-   "published": "2026-11-29T04:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-29T07:56",
-   "last_seen": "2026-12-01T23:49"
-  },
-  {
-   "id": "0f3f182c48202d0c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 28 novembre : des manifestants alertent sur les effets du gaz lacrymogène sur leur santé",
-   "summary": "Environ 2.000 personnes sont à nouveau descendues dans les rues de Montpellier samedi 28 novembre. Depuis le début de la mobilisation lycéenne et étudiante, de nombreux manifestants disent avoir des effets secondaires dû à l'utilisation des gaz lacrymogènes par les forces de l'ordre.",
-   "link": "https://www.ici.fr/occitanie/herault-34/manifestation-du-28-novembre-des-manifestants-alertent-sur-les-effets-du-gaz-lacrymogene-sur-leur-sante-1218138?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-28T19:24",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-28T19:01",
-   "last_seen": "2026-12-01T23:49"
   },
   {
    "id": "00e5746565d0c667",
