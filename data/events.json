@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:56",
+ "updated": "2026-12-22T05:09",
  "events": [
   {
    "id": "c942fb0159857aa2",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "3ddd8d74a9c5b99d",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "49469cad960844fe",
@@ -125,7 +125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "9b048a127dd6f271",
@@ -359,7 +359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "71923dc768d90981",
@@ -1716,6 +1716,24 @@
    "last_seen": "2026-12-01T05:10"
   },
   {
+   "id": "d092dd5d68908796",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’ex sindaco di Borgo San Lorenzo sulla Faentina: “Stessi disagi di 20 anni fa, verso il funerale della linea”",
+   "summary": "Borgo San Lorenzo, 22 dicembre 2026 – “La Faentina tra le dieci peggiori ferrovie d’Italia e non è una sorpresa. Basta parlare con chi lavora a Firenze o ha un figlio che studia a Firenze. E la cosa più grave è che ci sembra ormai normale”. Lo nota l’ex-sindaco di Borgo San Lorenzo, Paolo Omoboni ,…",
+   "link": "https://www.lanazione.it/firenze/cronaca/ex-sindaco-borgo-san-lorenzo-faentina-m5niq8g4",
+   "published": "2026-12-22T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T05:09",
+   "last_seen": "2026-12-22T05:09"
+  },
+  {
    "id": "e41364234774b349",
    "zone": "fr_national",
    "affects": [],
@@ -1731,7 +1749,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T23:55",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "02cae639536251c1",
@@ -1749,7 +1767,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T23:55",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "562c6370ec467038",
@@ -1767,7 +1785,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "c11af9dc1061bdf6",
@@ -1785,7 +1803,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "826f8ab9cd1a1741",
@@ -1803,7 +1821,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "fbe8d959d14a9bb4",
@@ -1821,7 +1839,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1893,7 +1911,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "498b062dd4f5112c",
@@ -1911,7 +1929,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "74db7075043fb4d0",
@@ -1929,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "d8a06b3b6804e42d",
@@ -1947,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2073,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2109,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2127,7 +2145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2145,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "53460ee43a37bbe7",
@@ -2163,7 +2181,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T05:26",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "64c1ece344bdadaa",
@@ -2289,7 +2307,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-19T18:48",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "d1a6d721da8b2686",
@@ -2307,7 +2325,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "ad3538add2f4ba7f",
@@ -2955,7 +2973,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-18T20:01",
-   "last_seen": "2026-12-21T23:55"
+   "last_seen": "2026-12-22T05:09"
   },
   {
    "id": "c3e02b58040d08b1",
