@@ -5,25 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 538,
-  "error": ""
- },
- {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 0,
-  "ms": 679,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 10,
-  "ms": 789,
+  "ms": 648,
   "error": ""
  },
  {
@@ -31,8 +13,17 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 3,
-  "ms": 255,
+  "kept": 2,
+  "ms": 151,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 8,
+  "ms": 956,
   "error": ""
  },
  {
@@ -41,25 +32,34 @@
   "ok": true,
   "items": 56,
   "kept": 1,
-  "ms": 1020,
+  "ms": 999,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 21,
+  "kept": 1,
+  "ms": 1031,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 21,
-  "kept": 0,
-  "ms": 1099,
+  "items": 23,
+  "kept": 1,
+  "ms": 1072,
   "error": ""
  },
  {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
+  "id": "libertas",
+  "name": "Libertas.sm",
   "ok": true,
-  "items": 45,
-  "kept": 1,
-  "ms": 1116,
+  "items": 100,
+  "kept": 0,
+  "ms": 1066,
   "error": ""
  },
  {
@@ -67,17 +67,17 @@
   "name": "franceinfo",
   "ok": true,
   "items": 28,
-  "kept": 2,
-  "ms": 336,
+  "kept": 0,
+  "ms": 142,
   "error": ""
  },
  {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 19,
-  "kept": 0,
-  "ms": 1144,
+  "items": 50,
+  "kept": 2,
+  "ms": 1176,
   "error": ""
  },
  {
@@ -85,8 +85,8 @@
   "name": "Le Monde",
   "ok": true,
   "items": 16,
-  "kept": 0,
-  "ms": 154,
+  "kept": 1,
+  "ms": 162,
   "error": ""
  },
  {
@@ -94,8 +94,8 @@
   "name": "ICI 全国",
   "ok": true,
   "items": 43,
-  "kept": 1,
-  "ms": 252,
+  "kept": 0,
+  "ms": 142,
   "error": ""
  },
  {
@@ -103,8 +103,8 @@
   "name": "Il Fatto Quotidiano",
   "ok": true,
   "items": 25,
-  "kept": 0,
-  "ms": 372,
+  "kept": 1,
+  "ms": 192,
   "error": ""
  },
  {
@@ -113,25 +113,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 467,
+  "ms": 402,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 115,
-  "kept": 0,
-  "ms": 562,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 2,
-  "ms": 1048,
+  "items": 104,
+  "kept": 1,
+  "ms": 380,
   "error": ""
  },
  {
@@ -140,7 +131,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 1415,
+  "ms": 1095,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 2,
+  "ms": 1265,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 9704,
+  "ms": 9156,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]

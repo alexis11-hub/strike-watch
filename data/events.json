@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-22T12:38",
+ "updated": "2026-12-22T19:38",
  "events": [
+  {
+   "id": "46d94538fd8e78b4",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_tos",
+   "source": "ANSA 托斯卡纳",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Scontri a corteo studenti a Firenze, rimesso in libertà ventenne",
+   "summary": "Derubricata accusa, misura domiciliari sostituita obbligo dimora e firma",
+   "link": "https://www.ansa.it/toscana/notizie/2026/12/22/scontri-a-corteo-studenti-a-firenze-rimesso-in-liberta-ventenne_89f2942d-8d01-4af7-9ed8-cc550743dca2.html",
+   "published": "2026-12-22T19:46",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "876da777398b7dc6",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Joyeux Hunger Games à tous\" : l’influenceur Lemasqué13 arrêté après ses vidéos sur TikTok, il conteste tout appel au pillage",
+   "summary": "L’influenceur toulousain \"Lemasqué13\" a été interpellé le 19 décembre 2026 après des vidéos TikTok sur la mobilisation lycéenne. Il conteste avoir incité au pillage et sera jugé le 27 janvier. D’autres influenceurs...",
+   "link": "https://www.midilibre.fr/2026/12/22/joyeux-hunger-games-a-tous-linfluenceur-lemasque13-arrete-apres-ses-videos-sur-tiktok-il-conteste-tout-appel-au-pillage-13715759.php",
+   "published": "2026-12-22T18:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
   {
    "id": "c942fb0159857aa2",
    "zone": "montpellier",
@@ -125,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "9b048a127dd6f271",
@@ -1678,6 +1714,96 @@
    "last_seen": "2026-12-01T23:49"
   },
   {
+   "id": "db87b4d42b2f49b1",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "'In manovra i rimborsi degli iPhone', virale la protesta della deputata siciliana",
+   "summary": "Chinnici in assemblea regionale: \"Vivete a Versailles? Fuori c'è gente normale\"",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/22/in-manovra-i-rimborsi-degli-iphone-virale-la-protesta-della-deputata-siciliana_6ddc9e13-f9ea-4373-b642-2330a277563f.html",
+   "published": "2026-12-22T19:05",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "8a7f75d12816f834",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Dans les data centers d’OVHcloud, la grève pour les salaires et de meilleures conditions de travail se prolonge",
+   "summary": "Dénonçant le manque de reconnaissance de la pénibilité de leurs conditions de travail, notamment pendant l’été caniculaire de 2026, les salariés d’OVHcloud ont entamé leur 13ᵉ jour de grève, mardi, alors qu’un protocole de fin de conflit est en discussion avec la direction.",
+   "link": "https://www.lemonde.fr/economie/article/2026/12/22/dans-les-data-centers-d-ovhcloud-la-greve-pour-les-salaires-s-etend-a-la-contestation-des-conditions-de-travail-degradees_6824522_3234.html",
+   "published": "2026-12-22T16:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "c15f701dfb37f8ca",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "In Regione Toscana la crisi rientra: nono assessore solo per Renzi. Pd, M5s e Avs protestano",
+   "summary": "Si allontana, almeno per il momento, il rischio di una crisi politica nella maggioranza di centrosinistra che governa la Toscana . Dopo le tensioni dei giorni scorsi e le prese di posizione di Italia viva, con Matteo Renzi che ha lasciato intendere che il suo partito sarebbe uscito dalla coalizione…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/22/crisi-regione-toscana-giani-nono-assessore-notizie/8610824/",
+   "published": "2026-12-22T16:17",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "86c816e4cfbf4d84",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Controlli rafforzati a Milano per Natale e per il concerto in piazza Duomo",
+   "summary": "Particolare attenzione a centri storici, luoghi di culto e aree turistiche e commerciali",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/22/controlli-rafforzati-a-milano-per-natale-e-per-il-concerto-in-piazza-duomo_35d0b038-6373-4e8f-9bcb-c9069b91cb51.html",
+   "published": "2026-12-22T15:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "f75cea06c278d4fd",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "ansa_er",
+   "source": "ANSA 艾米利亚-罗马涅",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Rimini torna restaurata Fellinia, grande macchina fotografica accanto al Grand Hotel",
+   "summary": "In Piazzale Fellini, è diventata uno dei simboli turistici della città",
+   "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/22/a-rimini-torna-restaurata-fellinia-grande-macchina-fotografica-accanto-al-grand-hotel_8fd57d97-52c9-4775-a8a5-f491e916493a.html",
+   "published": "2026-12-22T14:09",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-22T19:38",
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
    "id": "cd2904e019dcce7f",
    "zone": "fr_national",
    "affects": [],
@@ -1729,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "02cae639536251c1",
@@ -1765,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -1783,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "d092dd5d68908796",
@@ -1801,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "e41364234774b349",
@@ -1891,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1948,24 +2074,6 @@
    "last_seen": "2026-12-21T08:09"
   },
   {
-   "id": "740133dae7c5622c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sedili in plastica, batterie al litio e giglio rosso sul muso: svelato il tram della nuova linea. Il primo viaggio (forse) in estate",
-   "summary": "Firenze, 21 dicembre 2026 – Pomeriggio assai malconcio: pioggia a intermittenza, umido nelle ossa, Fiorentina in modalità sprofondo rosso. Non la skyline panoramico-emotiva più congeniale per un taglio del nastro, eppure verso le cinque quando il cielo è già bruno e il telo verde se ne va, il nuovo…",
-   "link": "https://www.lanazione.it/firenze/cronaca/presentato-nuovo-tram-ufc4r48m",
-   "published": "2026-12-21T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-22T12:38"
-  },
-  {
    "id": "498b062dd4f5112c",
    "zone": "montpellier",
    "affects": [],
@@ -1981,7 +2089,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
+  },
+  {
+   "id": "740133dae7c5622c",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sedili in plastica, batterie al litio e giglio rosso sul muso: svelato il tram della nuova linea. Il primo viaggio (forse) in estate",
+   "summary": "Firenze, 21 dicembre 2026 – Pomeriggio assai malconcio: pioggia a intermittenza, umido nelle ossa, Fiorentina in modalità sprofondo rosso. Non la skyline panoramico-emotiva più congeniale per un taglio del nastro, eppure verso le cinque quando il cielo è già bruno e il telo verde se ne va, il nuovo…",
+   "link": "https://www.lanazione.it/firenze/cronaca/presentato-nuovo-tram-ufc4r48m",
+   "published": "2026-12-21T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T01:51",
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "74db7075043fb4d0",
@@ -2017,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2143,7 +2269,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "6fff3dec5009b369",
@@ -2179,7 +2305,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "5fa07ebe7fbe5f33",
@@ -2197,7 +2323,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "2f38fd73b303586c",
@@ -2377,7 +2503,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T12:38"
+   "last_seen": "2026-12-22T19:38"
   },
   {
    "id": "ad3538add2f4ba7f",
