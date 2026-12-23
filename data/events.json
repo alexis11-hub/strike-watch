@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:56",
+ "updated": "2026-12-23T18:33",
  "events": [
   {
    "id": "e7d7a3cd2ff264cd",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "46d94538fd8e78b4",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "876da777398b7dc6",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "c942fb0159857aa2",
@@ -1642,6 +1642,96 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
+   "id": "3ab8d9d8d40ad2c5",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+   "summary": "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place.",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+   "published": "2026-12-23T19:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T18:33",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-23T18:33",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
+   "id": "98c7e6eca586ebf0",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Présidentielle 2027 : \"insupportable\", \"mieux vaut tard que jamais\", le changement de dates fait réagir les candidats",
+   "summary": "L'Elysée a annoncé ce mercredi que l'élection présidentielle aura lieu les 11 et 25 avril 2027, une semaine avant les dates initialement prévues, pour éviter un second tour au lendemain des défilés très politiques du 1er-Mai. Un changement qui n'a pas manqué de faire réagir la classe politique.",
+   "link": "https://www.ici.fr/infos/elections/presidentielle-2027-insupportable-mieux-vaut-tard-que-jamais-le-changement-de-dates-fait-reagir-les-candidats-1030023?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-23T18:07",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T18:33",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
+   "id": "888a8c61971578b3",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Budget 2027 : ces textes adoptés à l’Assemblée et au Sénat que le RN espère faire annuler en saisissant le Conseil constitutionnel ?",
+   "summary": "Le Rassemblement national a saisi le Conseil constitutionnel sur les budgets de l’État et de la Sécurité sociale pour 2027 votés et adoptés récemment. Le parti conteste plusieurs mesures. Explications",
+   "link": "https://www.midilibre.fr/2026/12/23/budget-2027-ces-textes-adoptes-a-lassemblee-et-au-senat-que-le-rn-espere-faire-annuler-en-saisissant-le-conseil-constitutionnel-13717574.php",
+   "published": "2026-12-23T15:33",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T18:33",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
+   "id": "96fc4ad325f4b239",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Interdiction de vente des huîtres de Thau : \"La profession se sent trahie\"… Le comité régional des conchyliculteurs exprime \"sa colère et son incompréhension\"",
+   "summary": "Le Comité régional conchylicole de Méditerranée (CRCM) exprime sa colère après la décision de l’État, le 22 décembre, d’interdire la commercialisation des huîtres de l’étang de Thau malgré des analyses favorables...",
+   "link": "https://www.midilibre.fr/2026/12/23/la-profession-conchylicole-se-sent-trahie-apres-la-decision-prefectorale-dinterdire-la-vente-des-huitres-de-thau-le-comite-regional-des-13717198.php",
+   "published": "2026-12-23T13:36",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T18:33",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
    "id": "275102bcec8eec01",
    "zone": "firenze",
    "affects": [],
@@ -1657,25 +1747,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-23T11:56",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "bd6b7eac48aa6ba2",
@@ -1693,7 +1765,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "b3fcd6f60a2dd474",
@@ -1747,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "a517cd265efd4e5d",
@@ -1765,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "a2c1b60bdc2d0ad0",
@@ -1783,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "4862b1bcdd546cb5",
@@ -1801,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "a76b48f1bdeb47e4",
@@ -1819,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "60164a15b41f2810",
@@ -1837,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "7c128a6e057b34d9",
@@ -1855,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "08d461a61b65eaca",
@@ -1873,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -1891,7 +1963,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "8a7f75d12816f834",
@@ -1945,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "f75cea06c278d4fd",
@@ -1963,7 +2035,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "cd2904e019dcce7f",
@@ -2038,6 +2110,24 @@
    "last_seen": "2026-12-22T12:38"
   },
   {
+   "id": "5c820142c8b1d9f8",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisations à Montpellier : des commerçants pénalisés et des manifestants qui dénoncent des restrictions",
+   "summary": "Les rassemblements récents à Montpellier mettent en lumière les difficultés des commerçants et les tensions persistantes autour du maintien de l'ordre. Les stratégies déployées font aussi l'objet de vives contestations de la part des manifestants et des associations de défense des droits.",
+   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/mobilisations-a-montpellier-des-commercants-penalises-et-des-manifestants-qui-denoncent-des-restrictions-4541780?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-22T06:32",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T18:33",
+   "last_seen": "2026-12-23T18:33"
+  },
+  {
    "id": "cc11df278e290ef0",
    "zone": "firenze",
    "affects": [],
@@ -2053,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -2071,7 +2161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "d092dd5d68908796",
@@ -2089,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "e41364234774b349",
@@ -2251,7 +2341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-23T11:56"
+   "last_seen": "2026-12-23T18:33"
   },
   {
    "id": "740133dae7c5622c",
