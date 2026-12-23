@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:57",
+ "updated": "2026-12-23T04:46",
  "events": [
   {
    "id": "46d94538fd8e78b4",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "876da777398b7dc6",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "c942fb0159857aa2",
@@ -161,7 +161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "9b048a127dd6f271",
@@ -1624,6 +1624,24 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
+   "id": "08d461a61b65eaca",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Da Bellaria a New York. Il sogno di Zamagni: \"Folgorato da Van Gogh\"",
+   "summary": "A quindici anni scopre la pittura, a 26 porta i suoi quadri a New York. In mezzo, gli studi di design, un blocco creativo e le lacrime davanti a Van Gogh. Il bellariese Mattia Zamagni espone nella collettiva Held in Tension , curata da Jonathan Vecchini, alla Sofy Gallery fino al primo dell’anno. C…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/da-bellaria-a-new-york-3027a0b1",
+   "published": "2026-12-23T04:36",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T04:46",
+   "last_seen": "2026-12-23T04:46"
+  },
+  {
    "id": "db87b4d42b2f49b1",
    "zone": "it_national",
    "affects": [],
@@ -1639,7 +1657,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "8a7f75d12816f834",
@@ -1675,7 +1693,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "86c816e4cfbf4d84",
@@ -1693,7 +1711,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "f75cea06c278d4fd",
@@ -1711,7 +1729,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "cd2904e019dcce7f",
@@ -1765,7 +1783,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "02cae639536251c1",
@@ -1801,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -1819,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "d092dd5d68908796",
@@ -1837,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "e41364234774b349",
@@ -1927,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -1984,24 +2002,6 @@
    "last_seen": "2026-12-21T08:09"
   },
   {
-   "id": "498b062dd4f5112c",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Si j'étais présidente, je donnerais des vacances à tout le monde le jour de mon anniversaire\"",
-   "summary": "Les enfants ont des choses à nous dire. Écoutons les ! Quand les enfants racontent leurs vies, leurs préoccupations, leurs visions du monde. C'est la chronique À hauteur d'enfants de Ici Hérault.",
-   "link": "https://www.ici.fr/emissions/a-hauteur-d-enfant/si-j-etais-presidente-je-donnerais-des-vacances-a-tout-le-monde-le-jour-de-mon-anniversaire-3462677?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-21T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-22T23:57"
-  },
-  {
    "id": "740133dae7c5622c",
    "zone": "firenze",
    "affects": [],
@@ -2017,7 +2017,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
+  },
+  {
+   "id": "498b062dd4f5112c",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Si j'étais présidente, je donnerais des vacances à tout le monde le jour de mon anniversaire\"",
+   "summary": "Les enfants ont des choses à nous dire. Écoutons les ! Quand les enfants racontent leurs vies, leurs préoccupations, leurs visions du monde. C'est la chronique À hauteur d'enfants de Ici Hérault.",
+   "link": "https://www.ici.fr/emissions/a-hauteur-d-enfant/si-j-etais-presidente-je-donnerais-des-vacances-a-tout-le-monde-le-jour-de-mon-anniversaire-3462677?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-21T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "74db7075043fb4d0",
@@ -2053,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T19:50",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "b382f5887fa35ed6",
@@ -2413,7 +2431,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-22T23:57"
+   "last_seen": "2026-12-23T04:46"
   },
   {
    "id": "ad3538add2f4ba7f",
