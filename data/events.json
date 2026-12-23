@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-23T04:46",
+ "updated": "2026-12-23T11:56",
  "events": [
+  {
+   "id": "e7d7a3cd2ff264cd",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Sanità, la rivolta dei 280 interinali: \"A Natale prorogateci i contratti\"",
+   "summary": "Sotto l’albero (senza fiocco) ci sono 280 posti di lavoro ‘in somministrazione’ – di fatto gli interinali – a rischio nella sanità pubblica dell’area fiorentina. Natale con le palpitazioni dunque perché la scadenza dei contratti è fissata al 31 del mese. Un centinaio sono lavoratori nell’Azienda US…",
+   "link": "https://www.lanazione.it/firenze/cronaca/sanita-la-rivolta-dei-280-303c20ad",
+   "published": "2026-12-23T06:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
   {
    "id": "46d94538fd8e78b4",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "876da777398b7dc6",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "c942fb0159857aa2",
@@ -1624,6 +1642,222 @@
    "last_seen": "2026-12-02T19:23"
   },
   {
+   "id": "275102bcec8eec01",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_tos",
+   "source": "ANSA 托斯卡纳",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fiorentina; tifo Curva Fiesole annuncia protesta a Capodanno",
+   "summary": "Manifestazione davanti al Viola park",
+   "link": "https://www.ansa.it/toscana/notizie/2026/12/22/fiorentina-tifo-curva-fiesole-annuncia-protesta-a-capodanno_75a4222e-8696-4b5b-a9f7-e62dc637e9c5.html",
+   "published": "2026-12-23T12:41",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-23T11:56",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "bd6b7eac48aa6ba2",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "ansa_er",
+   "source": "ANSA 艾米利亚-罗马涅",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "In Emilia-Romagna Pil +0,9%, volano export e occupazione",
+   "summary": "Rapporto Unioncamere, perse 27mila imprese in 10 anni. Frenata nel 2027",
+   "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/23/in-emilia-romagna-pil-09-volano-export-e-occupazione_d3474696-294f-44bf-8b62-e1b96df6fcb7.html",
+   "published": "2026-12-23T10:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "b3fcd6f60a2dd474",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Protesta ex Ilva di Taranto, sit-in contro Arvedi di fronte al Comune: “Basta acciaio, vogliamo le bonifiche”",
+   "summary": "“Io soffro di fibromialgia , allergie e intolleranza all’inquinamento. Ho perso la mia bambina a tre mesi per atresia biliare. Ma non sono sicura sia stato per quello. Però so cosa vuol dire. Ho perso anche tanti amici all’ Italsider , proprio uno quindici giorni fa. Siamo stanchi. Siamo stanchi”.…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/23/ex-ilva-taranto-protesta-arvedi-notizie/8611401/",
+   "published": "2026-12-23T09:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "f12d0c387f6d98c0",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Edouard Philippe, rattrapé par un conflit social au Havre, tente de reprendre la main",
+   "summary": "Le candidat Horizons à l’élection présidentielle avait confié à ses équipes la gestion de la grève des fonctionnaires territoriaux, qui réclament une augmentation des salaires depuis plus d’un mois et ont cessé la collecte des ordures pendant dix jours. Il a finalement rencontré les syndicats vendr…",
+   "link": "https://www.lemonde.fr/politique/article/2026/12/23/edouard-philippe-rattrappe-par-un-conflit-social-au-havre-tente-de-reprendre-la-main_6824851_823448.html",
+   "published": "2026-12-23T09:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "7e31446415c93852",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Interpellé lors d’une manifestation contre la vie chère, un sans domicile fixe montpelliérain écope de trois mois de prison ferme",
+   "summary": "Lors de l’acte IX de la mobilisation contre la vie chère à Montpellier, samedi 12 décembre, un manifestant de 26 ans a été interpellé pour avoir jeté une bouteille en verre sur un commissaire. Jugé en comparution...",
+   "link": "https://www.midilibre.fr/2026/12/23/interpelle-lors-dune-manifestation-contre-la-vie-chere-un-sans-domicile-fixe-montpellierain-ecope-de-trois-mois-de-prison-ferme-13716017.php",
+   "published": "2026-12-23T06:01",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "a517cd265efd4e5d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Manca una prospettiva, l’industria soffre. La Toscana non diventi una colonia estera\"",
+   "summary": "Un anno difficile sul fronte del lavoro. Paolo Fantappiè, segretario generale Uil Toscana, può tracciare un bilancio parlando di sviluppo e occupazione? \"Quello che registro è soprattutto una diffusa mancanza di prospettiva. Nessuno dei vari stakeholders — sia del mondo imprenditoriale, che politic…",
+   "link": "https://www.lanazione.it/firenze/cronaca/manca-una-prospettiva-lindustria-soffre-a104539a",
+   "published": "2026-12-23T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "a2c1b60bdc2d0ad0",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Il camper dei diritti : \"Ci avviciniamo alle donne che sono in difficoltà\"",
+   "summary": "firenze Non aspettare che siano le vittime a chiedere aiuto, ma andare loro incontro. Così l’informazione e la tutela dei diritti si mettono in moto su quattro ruote, raggiungendo piazze, mercati e luoghi della vita quotidiana. È questa la sfida del \"Camper dei diritti delle donne\" , un progetto in…",
+   "link": "https://www.lanazione.it/firenze/cronaca/il-camper-dei-diritti-5eb39d8c",
+   "published": "2026-12-23T05:43",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "4862b1bcdd546cb5",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sale la ‘febbre’ di Capodanno negli hotel: \"Già prenotato il 70 per cento delle camere\"",
+   "summary": "Il conto alla rovescia è cominciato. E per gli hotel e le altre strutture ricettive di Rimini aperte a Capodanno, l’anno chiuderà con numeri più che positivi. Le prenotazioni continuano ad arrivare. Molti turisti si fermeranno in città almeno 2 notti. Secondo l’osservatorio di Visit Rimini, che sta…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/sale-la-febbre-di-capodanno-1d650c18",
+   "published": "2026-12-23T05:33",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "a76b48f1bdeb47e4",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Mostra bagnata e ancora senza catalogo\"",
+   "summary": "firenze \"Una mostra bellissima, ma con il rischio d’infradiciarsi sotto la pioggia per recuperare ombrello e zaino al guardaroba. E senza il catalogo da comprare\". È la protesta inviata alla nostra redazione da una lettrice, Elisabetta Ranieri, dopo aver visitato l’esposizione sulla collezione del…",
+   "link": "https://www.lanazione.it/firenze/cronaca/mostra-bagnata-e-ancora-senza-ae530cd6",
+   "published": "2026-12-23T05:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "60164a15b41f2810",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Più moderni e accessibili . Ecco i 27 nuovi autobus : \"Sono anche meno inquinanti\"",
+   "summary": "scandicci Più moderni, accessibili e meno inquinanti. Sono i 27 nuovi autobus di Autolinee Toscane destinati al trasporto pubblico nell’area di Scandicci. Sette circolano già sulle linee del territorio comunale, gli altri arriveranno entro gennaio. Quattro sono stati presentati ieri mattina in piaz…",
+   "link": "https://www.lanazione.it/firenze/cronaca/piu-moderni-e-accessibili-3ca02294",
+   "published": "2026-12-23T05:20",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "7c128a6e057b34d9",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Abbattimento degli alberi. Raccolte oltre mille firme: \"Non sono pericolosi\"",
+   "summary": "sesto fiorentino Viaggia abbondantemente sopra le mille firme la petizione lanciata online sulla piattaforma ‘change.org’ contro il previsto abbattimento di 22 alberi in piazza Vittorio Veneto nell’ambito del progetto di riqualificazione del centro cittadino. La polemica prosegue mentre l’inizio de…",
+   "link": "https://www.lanazione.it/firenze/cronaca/abbattimento-degli-alberi-raccolte-oltre-2577cae7",
+   "published": "2026-12-23T05:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
    "id": "08d461a61b65eaca",
    "zone": "rimini",
    "affects": [],
@@ -1639,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -1657,7 +1891,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "8a7f75d12816f834",
@@ -1711,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "f75cea06c278d4fd",
@@ -1729,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "cd2904e019dcce7f",
@@ -1783,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "02cae639536251c1",
@@ -1819,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -1837,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "d092dd5d68908796",
@@ -1855,7 +2089,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T05:09",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "e41364234774b349",
@@ -1945,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "62c9f742fd2f6bf3",
@@ -2002,24 +2236,6 @@
    "last_seen": "2026-12-21T08:09"
   },
   {
-   "id": "740133dae7c5622c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sedili in plastica, batterie al litio e giglio rosso sul muso: svelato il tram della nuova linea. Il primo viaggio (forse) in estate",
-   "summary": "Firenze, 21 dicembre 2026 – Pomeriggio assai malconcio: pioggia a intermittenza, umido nelle ossa, Fiorentina in modalità sprofondo rosso. Non la skyline panoramico-emotiva più congeniale per un taglio del nastro, eppure verso le cinque quando il cielo è già bruno e il telo verde se ne va, il nuovo…",
-   "link": "https://www.lanazione.it/firenze/cronaca/presentato-nuovo-tram-ufc4r48m",
-   "published": "2026-12-21T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-21T01:51",
-   "last_seen": "2026-12-23T04:46"
-  },
-  {
    "id": "498b062dd4f5112c",
    "zone": "montpellier",
    "affects": [],
@@ -2035,6 +2251,24 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
+   "last_seen": "2026-12-23T11:56"
+  },
+  {
+   "id": "740133dae7c5622c",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sedili in plastica, batterie al litio e giglio rosso sul muso: svelato il tram della nuova linea. Il primo viaggio (forse) in estate",
+   "summary": "Firenze, 21 dicembre 2026 – Pomeriggio assai malconcio: pioggia a intermittenza, umido nelle ossa, Fiorentina in modalità sprofondo rosso. Non la skyline panoramico-emotiva più congeniale per un taglio del nastro, eppure verso le cinque quando il cielo è già bruno e il telo verde se ne va, il nuovo…",
+   "link": "https://www.lanazione.it/firenze/cronaca/presentato-nuovo-tram-ufc4r48m",
+   "published": "2026-12-21T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-21T01:51",
    "last_seen": "2026-12-23T04:46"
   },
   {
@@ -2431,7 +2665,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-20T10:59",
-   "last_seen": "2026-12-23T04:46"
+   "last_seen": "2026-12-23T11:56"
   },
   {
    "id": "ad3538add2f4ba7f",
