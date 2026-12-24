@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-24T03:42",
+ "updated": "2026-12-24T10:56",
  "events": [
+  {
+   "id": "93175ba484d51b2e",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Ce n’est pas parce qu’on est au milieu d’une foule qu’on ne sera pas identifié\" : la police fait le bilan des interpellations et poursuites après les débordem…",
+   "summary": "Pillages, dégradations, violences contre les forces de l’ordre : les débordements liés aux manifestations contre la vie chère et au mouvement des lycéens à Montpellier ont fait l’objet d’un important travail d’enquête...",
+   "link": "https://www.midilibre.fr/2026/12/24/ce-nest-pas-parce-quon-est-au-milieu-dune-foule-quon-ne-sera-pas-identifie-la-police-fait-le-bilan-des-interpellations-et-poursuites-apres-les-13717547.php",
+   "published": "2026-12-24T07:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
   {
    "id": "e7d7a3cd2ff264cd",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "46d94538fd8e78b4",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "876da777398b7dc6",
@@ -1634,12 +1652,212 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-24T03:42",
+   "published": "2026-12-24T10:56",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "14e9a63a288c5681",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Paura per il cedimento di un pilastro in piazza a Figline: evacuate 4 famiglie",
+   "summary": "Figline Valdarno (Firenze), 24 dicembre 2026 – Attimi di apprensione questa mattina, 24 dicembre, nel cuore di Figline Valdarno , dove il cedimento improvviso di una centina di cerchiatura di un pilastro in piazza Marsilio Ficino ha reso necessario un intervento urgente di messa in sicurezza. L’all…",
+   "link": "https://www.lanazione.it/firenze/cronaca/paura-per-il-cedimento-di-un-pilastro-in-piazza-evacuate-4-famiglie-7a5bbf3d",
+   "published": "2026-12-24T10:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "bf6cc53496035a3a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Au Liban, le Hezbollah annonce la suspension des manifestations pour Noël",
+   "summary": "Le mouvement a toutefois averti que la mobilisation \"reprendra après cette fête\".",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/au-liban-le-hezbollah-annonce-la-suspension-des-manifestations-pour-noel_8342612.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-24T10:15",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "a914cacbfcc4d70c",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Les ostréiculteurs de Marseillan entre dépit et colère après le maintien de l'interdiction de vente des huîtres",
+   "summary": "À la veille de Noël, il aurait dû y avoir de l'agitation à Marseillan,sur le bord de l'étang de Thau (Hérault). Mais les ostréiculteurs n'ont finalement toujours pas le droit de vendre leurs huîtres et l'ambiance est morose.",
+   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/les-ostreiculteurs-de-marseillan-entre-depit-et-colere-apres-le-maintien-de-l-interdiction-de-vente-des-huitres-2899013?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-24T10:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "531d1c4bda62244c",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"C'est une grosse colère avant Noël\" : des factures d'eau de 100 à 1.300 euros pour des habitants de Fleury-les-Aubrais",
+   "summary": "Des centaines d'habitants de Fleury-les-Aubrais, dans l'agglomération d'Orléans, ont eu une très mauvaise surprise quelques jours avant les fêtes : ils ont reçu des factures de régularisation de la part du service des eaux de la métropole. Certaines dépassent les 1.000 euros.",
+   "link": "https://www.ici.fr/centre-val-de-loire/loiret-45/fleury-les-aubrais/c-est-une-grosse-colere-avant-noel-des-factures-d-eau-de-100-a-1-300-euros-pour-des-habitants-de-fleury-les-aubrais-3714462?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-24T09:20",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "9908ed0e84b8324b",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sarà un Capodanno sotto scorta: \"Controlli a tappeto nei locali dopo la strage di Crans-Montana\"",
+   "summary": "Arrivano i nostri. Il ministero dell’Interno invierà rinforzi in Riviera per Capodanno . Quanti carabinieri e agenti della polizia di Stato arriveranno \"ancora non lo sappiamo. Noi abbiamo chiesto un numero adeguato di uomini – premette il prefetto, Giuseppina Cassone – per rafforzare il presidio d…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/sara-un-capodanno-sotto-scorta-5092c926",
+   "published": "2026-12-24T06:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "3a779e66bd7e2f43",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Banca Ifis spezzetta il business : \"Vogliamo garanzie per i 307 lavoratori\"",
+   "summary": "FIRENZE Banca Ifis ha annunciato una riorganizzazione da un miliardo di euro per vendere e dividere il settore dei crediti deteriorati (Npl) , facendo scattare la preoccupazione per il futuro dei lavoratori. Il progetto prevede la cessione di circa il 75% del portafoglio a Hoist Finance e il passag…",
+   "link": "https://www.lanazione.it/firenze/cronaca/banca-ifis-spezzetta-il-business-dc3f1466",
+   "published": "2026-12-24T06:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "2dbcd135adf69724",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Gigli aperti a Santo Stefano: \"Rinunciate allo shopping\"",
+   "summary": "↪Il centro commerciale I Gigli sarà aperto regolarmente il 26 dicembre sulla scia di quanto accade, fra l’altro, nel Regno Unito con il Boxing Day. Una scelta diventata ormai una prassi che fa nuovamente infuriare i sindacati: per Santo stefano Filcams Cgil Firenze e Uiltucs Toscana hanno proclamat…",
+   "link": "https://www.lanazione.it/firenze/cronaca/gigli-aperti-a-santo-stefano-5a99247b",
+   "published": "2026-12-24T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "b7f5bc739e4184f7",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Musica, balli e djset per smaltire il pranzo. Da Rimini a Riccione il Natale si festeggia scatenandosi in pista",
+   "summary": "Addio alla tombolata in famiglia e alla solita passeggiata digestiva sul lungomare. Quest’anno il Natale riminese sarà decisamente più... movimentato. Per chi vuole smaltire il panettone a passo di danza, la Riviera mette sul piatto un ricco menù di feste, aperitivi e serate in discoteca. Archiviat…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/musica-balli-e-djset-per-c164137d",
+   "published": "2026-12-24T05:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "469434f41ab124b9",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Dalle occupazioni al confronto. Tagliaferri convoca gli studenti: \"Le proteste diventino proposte\"",
+   "summary": "FIRENZE \"Chiederò a tutti i collettivi che hanno organizzato le ultime occupazioni di farmi arrivare i loro documenti: sono disponibile ad accoglierli e ascoltarli. A gennaio metterò insieme tutte le istanze dei ragazzi, anche quelle espresse nel modo peggiore, per affrontare insieme i problemi\". M…",
+   "link": "https://www.lanazione.it/firenze/cronaca/dalle-occupazioni-al-confronto-tagliaferri-b6e24ae2",
+   "published": "2026-12-24T05:50",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "d6cc85926bf5b057",
+   "zone": "milano",
+   "affects": [
+    "rimini"
+   ],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sarà Clara a dare il via alle tre giornate di festa per celebrare il Capodanno",
+   "summary": "Sarà Clara a dare il la alla tre giorni della gran festa annunciata per il Capodanno di Riccione. La cantautrice, che lo scorso agosto aveva dovuto disdire il concerto in piazzale Roma per motivi di salute, recupererà la data mercoledì 30 dicembre esibendosi sul palco della Lungomare Music Arena .…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/sara-clara-a-dare-il-b0aafb00",
+   "published": "2026-12-24T04:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
+  },
+  {
+   "id": "2a1d3cfc4c5b47bd",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Due maestri nella stessa stanza. Picasso incontra Fellini con 69 opere da Antibes",
+   "summary": "Picasso non chiede mai il permesso per entrare in una stanza: spalanca la finestra e cambia la luce. Dal 4 febbraio e fino al 2 maggio lo farà ai Palazzi dell’Arte di Rimini con le 69 opere di ‘Picasso. Il segno e la forma. Dipinti, ceramiche e grafiche dal Musée Picasso di Antibes’. Curata da Jean…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/due-maestri-nella-stessa-stanza-4be76c0c",
+   "published": "2026-12-24T04:25",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-24T10:56",
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -1657,7 +1875,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "d4a802c60e096639",
@@ -1675,7 +1893,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "3ab8d9d8d40ad2c5",
@@ -1729,7 +1947,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T18:33",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "96fc4ad325f4b239",
@@ -1747,7 +1965,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T18:33",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "275102bcec8eec01",
@@ -1765,7 +1983,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "bd6b7eac48aa6ba2",
@@ -1783,7 +2001,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "b3fcd6f60a2dd474",
@@ -1837,7 +2055,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "a517cd265efd4e5d",
@@ -1855,7 +2073,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "a2c1b60bdc2d0ad0",
@@ -1873,7 +2091,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "4862b1bcdd546cb5",
@@ -1891,7 +2109,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "a76b48f1bdeb47e4",
@@ -1909,7 +2127,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "60164a15b41f2810",
@@ -1927,7 +2145,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "7c128a6e057b34d9",
@@ -1945,7 +2163,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "08d461a61b65eaca",
@@ -1963,7 +2181,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -1981,7 +2199,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "8a7f75d12816f834",
@@ -2035,7 +2253,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "f75cea06c278d4fd",
@@ -2053,7 +2271,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "cd2904e019dcce7f",
@@ -2143,7 +2361,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T18:33",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "cc11df278e290ef0",
@@ -2161,7 +2379,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -2179,7 +2397,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "d092dd5d68908796",
@@ -2359,7 +2577,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-24T03:42"
+   "last_seen": "2026-12-24T10:56"
   },
   {
    "id": "740133dae7c5622c",
