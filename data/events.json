@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T17:30",
+ "updated": "2026-12-24T22:11",
  "events": [
   {
    "id": "93175ba484d51b2e",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "e7d7a3cd2ff264cd",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "46d94538fd8e78b4",
@@ -1568,26 +1568,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "33b6825caf9f2c63",
-   "zone": "milano",
-   "affects": [
-    "firenze"
-   ],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale del 4 dicembre: chi si ferma, dove sono previsti cortei e quali sono le richieste dei sindacati",
-   "summary": "I sindacati di base e conflittuali uniti hanno proclamato uno sciopero generale per venerdì 4 dicembre . A scendere i piazza saranno i lavoratori del settore pubblico e privato e saranno coinvolte numerose categorie, dai trasporti alle scuole. La mobilitazione sarà accompagnata da cortei e manifest…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/03/sciopero-generale-4-dicembre-trasporti-notizie-2/8591840/",
-   "published": "2026-12-03T17:02",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
    "id": "53796f8ccc49e8f9",
    "zone": "rimini",
    "affects": [],
@@ -1606,42 +1586,6 @@
    "last_seen": "2026-12-06T00:42"
   },
   {
-   "id": "c38272aab5a0b5ef",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "La strage di Calenzano due anni dopo. Il ricordo delle vittime del deposito Eni e il docu-film su Luana d’Orazio",
-   "summary": "Calenzano (Firenze), 2 dicembre 2026 – Erano le 10.20 del 9 dicembre 2024 quando lo scoppio fu udito in tutta Firenze, a Prato, nell’Empolese. Un boato fortissimo, una colonna di fiamme e di fumo che si alza. Le finestre degli edifici vicini che si rompono, il silenzio e l’agitazione che si fanno o…",
-   "link": "https://www.lanazione.it/firenze/cronaca/strage-calenzano-deposito-eni-due-anni-dopo-iniziativa-rl1fq53e",
-   "published": "2026-12-02T12:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
-   "id": "98d596a567bf9004",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Caos organici nei musei. Sciopero il 18 dicembre: \"A rischio 300 famiglie\"",
-   "summary": "Meno di undicimila dipendenti effettivi in tutta Italia a fronte di una pianta organica da diciannovemila unità. Dietro l’apertura quotidiana dei musei e luoghi di cultura statali c’è un vuoto strutturale ormai cronico, colmato da anni dal personale di Ales , la società in house del Ministero della…",
-   "link": "https://www.lanazione.it/firenze/cronaca/caos-organici-nei-musei-sciopero-f45055e2",
-   "published": "2026-12-02T06:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1652,12 +1596,30 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-24T17:30",
+   "published": "2026-12-24T22:11",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
+  },
+  {
+   "id": "eab5261804220bf8",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Une gifle au pied du sapin pour les familles\" : colère des parents après l'annonce d'une remise en liberté d'un animateur du périscolaire",
+   "summary": "Un animateur du périscolaire parisien poursuivi notamment pour viols sur mineur de moins de 15 ans doit être remis en liberté. La cour d'appel de Paris a assorti sa décision d'une \"assignation à résidence sous surveillance électronique\", apprend-t-on ce jeudi 24 décembre.",
+   "link": "https://france3-regions.franceinfo.fr/paris-ile-de-france/paris/une-gifle-au-pied-du-sapin-pour-les-familles-colere-des-parents-apres-l-annonce-d-une-remise-en-liberte-d-un-animateur-du-periscolaire-3471356.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-24T18:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-24T22:11",
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "8f61ad09dc09e55c",
@@ -1693,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1729,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1765,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1783,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1801,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1819,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "469434f41ab124b9",
@@ -1837,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -1857,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -1875,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -1893,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "d4a802c60e096639",
@@ -1911,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "3ab8d9d8d40ad2c5",
@@ -1965,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T18:33",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "96fc4ad325f4b239",
@@ -2001,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "bd6b7eac48aa6ba2",
@@ -2019,7 +1981,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "b3fcd6f60a2dd474",
@@ -2091,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "a2c1b60bdc2d0ad0",
@@ -2109,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "4862b1bcdd546cb5",
@@ -2127,7 +2089,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "a76b48f1bdeb47e4",
@@ -2145,7 +2107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "60164a15b41f2810",
@@ -2163,7 +2125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "7c128a6e057b34d9",
@@ -2181,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "08d461a61b65eaca",
@@ -2199,7 +2161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -2217,7 +2179,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-22T19:38",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "8a7f75d12816f834",
@@ -2397,7 +2359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "1e8f93874ea8bc6e",
@@ -2415,7 +2377,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-22T12:38",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "d092dd5d68908796",
@@ -2595,7 +2557,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-24T17:30"
+   "last_seen": "2026-12-24T22:11"
   },
   {
    "id": "740133dae7c5622c",
@@ -8340,42 +8302,6 @@
    "last_seen": "2026-12-05T10:10"
   },
   {
-   "id": "675b004b560fdd4c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Guerre en Ukraine : une campagne de mobilisation pour sauver les milliers de civils ukrainiens détenus par la Russie",
-   "summary": "Des organisations ukrainiennes et françaises réunies mercredi, à Paris, ont appelé à créer une coalition internationale pour faire libérer les Ukrainiens des territoires occupés incarcérés illégalement par Moscou.",
-   "link": "https://www.lemonde.fr/international/article/2026/12/03/guerre-en-ukraine-une-campagne-de-mobilisation-pour-sauver-les-milliers-de-civils-ukrainiens-detenus-par-la-russie_6817924_3210.html",
-   "published": "2026-12-03T18:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
-   "id": "662f06ff2050ae82",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Au Sénégal, la colère après la disparition en mer de nombreux migrants : « Ils sont partis à 395, il y a 171 rescapés »",
-   "summary": "La mort de plusieurs dizaines de personnes parties à bord d’une pirogue le 19 novembre des environs de Dakar vers l’archipel espagnol des Canaries a provoqué une onde de choc dans le pays. Un nouvel épisode du drame migratoire qui trouve ses racines dans le chômage des jeunes et la perte d’espoir d…",
-   "link": "https://www.lemonde.fr/afrique/article/2026/12/03/au-senegal-la-colere-apres-la-disparition-en-mer-de-nombreux-migrants-ils-sont-partis-a-395-il-y-a-171-rescapes_6817920_3212.html",
-   "published": "2026-12-03T17:50",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
    "id": "a30d8347f3d415ef",
    "zone": "montpellier",
    "affects": [],
@@ -8536,24 +8462,6 @@
    "soon": false,
    "first_seen": "2026-12-03T20:14",
    "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "a8ccf6966620de08",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Rassemblement de vignerons à Montpellier et blocage de l’autoroute A9 : pourquoi plusieurs viticulteurs audois ont-ils été convoqués par la police ?",
-   "summary": "Dans l’Hérault, toute la journée de ce mardi 2 décembre a été perturbée par une mobilisation des viticulteurs, que ce soit à Montpellier ou sur l’autoroute A9, qui a été bloquée pendant plusieurs heures. En cause, la...",
-   "link": "https://www.midilibre.fr/2026/12/02/rassemblement-de-vignerons-a-montpellier-et-blocage-de-lautoroute-a9-pourquoi-plusieurs-viticulteurs-audois-ont-ils-ete-convoques-par-la-police-13683183.php",
-   "published": "2026-12-02T19:09",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-03T20:14"
   },
   {
    "id": "0b2497d3e5043510",
@@ -8718,24 +8626,6 @@
    "last_seen": "2026-12-05T01:57"
   },
   {
-   "id": "6126f4655774a0be",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Ponte Vespucci, la svolta . Via libera ai fondi per tiranti e sensori",
-   "summary": "Il Ponte Vespucci prova a lasciarsi alle spalle un’odissea lunga dieci anni. L’ultimo passo arriva da Palazzo Vecchio, dove la giunta ha approvato il progetto di fattibilità della seconda fase di riqualificazione della pila sinistra: 750mila euro per completare il risanamento dei tiranti, sistemare…",
-   "link": "https://www.lanazione.it/firenze/cronaca/ponte-vespucci-la-svolta-6388ac62",
-   "published": "2026-12-02T05:51",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
    "id": "8b8bca0ce114d0ef",
    "zone": "rimini",
    "affects": [],
@@ -8790,24 +8680,6 @@
    "last_seen": "2026-12-05T01:57"
   },
   {
-   "id": "e2da3e2157382af9",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Rupture du barrage du Salagou : les communes confrontées à l’urgence d’une évacuation",
-   "summary": "Le 1er décembre, un exercice de simulation a été organisé par la préfecture de l’Hérault en aval de l’ouvrage et jusqu’à Agde. Les autorités locales ont testé leurs procédures d’urgence, soulignant l’importance de la...",
-   "link": "https://www.midilibre.fr/2026/12/01/rupture-du-barrage-du-salagou-les-communes-confrontees-a-lurgence-dune-evacuation-13680728.php",
-   "published": "2026-12-01T17:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
    "id": "7b47aa744ee6df36",
    "zone": "sanmarino",
    "affects": [],
@@ -8824,42 +8696,6 @@
    "soon": false,
    "first_seen": "2026-12-01T23:49",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "36add25a82687d90",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "A Milano proseguono le occupazioni degli studenti, oggi altri tre licei",
-   "summary": "Il classico Virgilio, lo scientifico Pascal e il linguistico Verri. Nessuna tensione",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/a-milano-proseguono-le-occupazioni-degli-studenti-oggi-altri-tre-licei_cce5a6c0-7f85-456f-8c80-fc204834eb0e.html",
-   "published": "2026-12-01T09:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-03T20:14"
-  },
-  {
-   "id": "86b3fc81434094d1",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le serate in piazza del lupo solitario di San Lorenzo",
-   "summary": "Alla sera in piazza non c’è un cane. Resta solo il lupo. L’immagine di un lupo solo nella piazza di San Lorenzo a Riccione non poteva passare inosservata. Ma sui social non è scattata la paura. C’è chi ammette di vederlo dalla propria finestra, ed anche se la presenza non è rassicurante, non si alz…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/le-serate-in-piazza-d436bd82",
-   "published": "2026-12-01T05:33",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-03T20:14"
   },
   {
    "id": "00e5746565d0c667",
