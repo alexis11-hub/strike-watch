@@ -5,16 +5,43 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 529,
+  "ms": 527,
   "error": ""
  },
  {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 21,
-  "kept": 1,
-  "ms": 851,
+  "items": 48,
+  "kept": 6,
+  "ms": 749,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 95,
+  "kept": 10,
+  "ms": 879,
+  "error": ""
+ },
+ {
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
+  "ok": true,
+  "items": 40,
+  "kept": 3,
+  "ms": 427,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 1071,
   "error": ""
  },
  {
@@ -23,43 +50,16 @@
   "ok": true,
   "items": 33,
   "kept": 0,
-  "ms": 855,
+  "ms": 1107,
   "error": ""
  },
  {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 14,
+  "items": 21,
   "kept": 1,
-  "ms": 864,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 11,
-  "ms": 988,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 67,
-  "kept": 7,
-  "ms": 1000,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 0,
-  "ms": 79,
+  "ms": 1109,
   "error": ""
  },
  {
@@ -68,16 +68,34 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 1074,
+  "ms": 1175,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 43,
+  "kept": 0,
+  "ms": 151,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 211,
   "error": ""
  },
  {
   "id": "franceinfo",
   "name": "franceinfo",
   "ok": true,
-  "items": 29,
+  "items": 28,
   "kept": 1,
-  "ms": 392,
+  "ms": 471,
   "error": ""
  },
  {
@@ -86,25 +104,16 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 194,
+  "ms": 391,
   "error": ""
  },
  {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 40,
-  "kept": 2,
-  "ms": 953,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 44,
-  "kept": 0,
-  "ms": 494,
+  "items": 84,
+  "kept": 1,
+  "ms": 559,
   "error": ""
  },
  {
@@ -113,16 +122,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 523,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 86,
-  "kept": 1,
-  "ms": 512,
+  "ms": 636,
   "error": ""
  },
  {
@@ -130,8 +130,8 @@
   "name": "Midi Libre",
   "ok": true,
   "items": 100,
-  "kept": 4,
-  "ms": 844,
+  "kept": 3,
+  "ms": 1066,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1059,
+  "ms": 1254,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 10812,
+  "ms": 9683,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
