@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:29",
+ "updated": "2026-12-25T16:45",
  "events": [
   {
    "id": "93175ba484d51b2e",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "e7d7a3cd2ff264cd",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "46d94538fd8e78b4",
@@ -1496,24 +1496,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "9b5e2dd3d927df00",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale dei sindacati di base, disagi dalla scuola ai trasporti",
-   "summary": "Protesta anche nella sanità. Nel tpl assicurate le fasce di garanzia",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/04/sciopero-generale-dei-sindacati-di-base-disagi-dalla-scuola-ai-trasporti_7e13c490-a563-4d8e-8399-2c73351ca2a7.html",
-   "published": "2026-12-04T09:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
    "id": "277296019feeb460",
    "zone": "montpellier",
    "affects": [],
@@ -1530,24 +1512,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-05T10:10"
-  },
-  {
-   "id": "6ae0875c18072209",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Arrestati militanti del centro sociale Askatasuna: 14 misure cautelari nell’inchiesta sugli scontri al corteo dopo lo sgombero",
-   "summary": "Militanti di Askatasuna arrestati a Torino , per gli scontri durante la manifestazione di protesta del 20 dicembre 2025, seguita allo sgombero dello storico centro sociale di corso Regina Margherita, occupato dal 1996. Secondo il giudice delle indagini preliminari, contro gli agenti è stato condott…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/04/askatasuna-arrestati-militanti-scontri-notizie/8592755/",
-   "published": "2026-12-04T07:45",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "562fc4e45d7df4dc",
@@ -1596,12 +1560,66 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-25T09:29",
+   "published": "2026-12-25T16:45",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
+  },
+  {
+   "id": "e2b34c54feba3d94",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le prix d’achat de l’électricité photovoltaïque divisé par dix : colère des producteurs, le Conseil constitutionnel saisi",
+   "summary": "La loi de Finances 2027 prévoit de revenir sur le prix d’achat de l’électricité aux particuliers et industriels, de manière rétroactive. Ces contrats avaient été signés entre 2026 et 2010 pour une période de 20 ans.",
+   "link": "https://www.midilibre.fr/2026/12/25/le-prix-dachat-de-lelectricite-photovoltaique-divise-par-dix-colere-des-producteurs-le-conseil-constitutionnel-saisi-13717109.php",
+   "published": "2026-12-25T15:08",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-25T16:45",
+   "last_seen": "2026-12-25T16:45"
+  },
+  {
+   "id": "2bdff9b91b3639cd",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En Corée du Sud, le Parti démocrate au pouvoir fragilisé par une forte mobilisation étudiante",
+   "summary": "Le Parti démocrate, qui cherche à destituer le président de la Cour suprême, dresse contre lui universités et magistrature, qui dénoncent une attaque contre la séparation des pouvoirs.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/25/en-coree-du-sud-le-parti-democrate-au-pouvoir-fragilise-par-une-forte-mobilisation-etudiante_6825272_3210.html",
+   "published": "2026-12-25T15:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-25T16:45",
+   "last_seen": "2026-12-25T16:45"
+  },
+  {
+   "id": "b8a76d9d330b3368",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Des aînés de la maison de retraite protestante de Montpellier racontent leurs souvenirs de \"Noël d'autrefois\"",
+   "summary": "Comment célébrait-on Noël pendant la guerre ? Des aînés de la maison de retraite protestante de Montpellier racontent leurs souvenirs d'enfance, marqués par les privations, mais aussi par la magie des veillées d'hiver, les cadeaux dans les souliers et des traditions d'antan.",
+   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/des-aines-de-la-maison-de-retraite-protestante-de-montpellier-racontent-leurs-souvenirs-des-noel-d-autrefois-4344305?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-25T10:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-25T16:45",
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1691,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1727,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1763,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1781,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1799,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1817,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "469434f41ab124b9",
@@ -1835,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -1855,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -1873,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -1891,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "d4a802c60e096639",
@@ -1909,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T23:30",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "3ab8d9d8d40ad2c5",
@@ -2089,7 +2107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "a2c1b60bdc2d0ad0",
@@ -2107,7 +2125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "4862b1bcdd546cb5",
@@ -2125,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "a76b48f1bdeb47e4",
@@ -2143,7 +2161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "60164a15b41f2810",
@@ -2161,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "7c128a6e057b34d9",
@@ -2179,7 +2197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "08d461a61b65eaca",
@@ -2197,7 +2215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -2593,7 +2611,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-25T09:29"
+   "last_seen": "2026-12-25T16:45"
   },
   {
    "id": "740133dae7c5622c",
@@ -7888,114 +7906,6 @@
    "last_seen": "2026-12-04T19:18"
   },
   {
-   "id": "f3dc49cf459e420d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Budget 2027 : Sébastien Lecornu promet des « annonces importantes », lundi, pour répondre à la colère des lycéens et des étudiants",
-   "summary": "Afin de tenter d’apaiser la mobilisation, le gouvernement avait déjà annoncé fin octobre la création de 20 000 places dans l’enseignement supérieur, le remplacement de Parcoursup et des créations de postes dans le second degré.",
-   "link": "https://www.lemonde.fr/societe/article/2026/12/04/budget-2027-sebastien-lecornu-promet-des-annonces-importantes-lundi-pour-repondre-a-la-colere-des-lyceens-et-etudiants_6818206_3224.html",
-   "published": "2026-12-04T10:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "45904b984e52416a",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation de la jeunesse : le Premier ministre promet \"des annonces importantes\" lundi",
-   "summary": "Plus de deux mois après le début du mouvement, Sébastien Lecornu promet ce vendredi \"des annonces importantes concernant les lycéens et les étudiants, qui seront intégrées au budget 2027\".",
-   "link": "https://www.ici.fr/infos/education/mobilisation-de-la-jeunesse-le-premier-ministre-promet-des-annonces-importantes-lundi-1044006?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-04T09:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "7e76e07ba3be1edb",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les agriculteurs de la Coordination rurale lèvent le blocage de l'A20, mais promettent d'autres actions avant Noël",
-   "summary": "Après deux jours de mobilisation sur l'autoroute A20, les agriculteurs de la Coordination rurale du Lot ont levé leur barrage, jeudi 3 décembre 2026, à hauteur de Montfaucon. Si aucune avancée immédiate n'a été obtenue, le syndicat estime avoir réussi à faire entendre ses revendications. D'autres m…",
-   "link": "https://france3-regions.franceinfo.fr/occitanie/lot/cahors/autoroute-a20-rouverte-les-agriculteurs-de-la-coordination-rurale-levent-le-blocage-mais-promettent-d-autres-actions-avant-noel-3460598.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T09:23",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "cb74ebbfac297ca9",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : \"La vie politique est de plus en plus violente\", déplore le ministre des Comptes publics, après le blocage du convoi de Jordan Bardella",
-   "summary": "Quelques dizaines de militants ont chahuté le déplacement du président du Rassemblement national en Guadeloupe.",
-   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T08:30",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "9257d9f5b1a40d9d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "En \"colère\", les pompiers professionnels manifestent devant les préfectures",
-   "summary": "Les pompiers profitent de leur fête nationale, la Sainte-Barbe, pour se faire entendre ce vendredi 4 décembre. Ils sont invités par les syndicats à déposer leur casque devant les préfectures en signe de contestation, pour de meilleurs salaires et de meilleures conditions de travail.",
-   "link": "https://www.ici.fr/infos/societe/en-colere-les-pompiers-professionnels-manifestent-devant-les-prefectures-8553158?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-04T08:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "ceddca3c8322d28e",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Prima l’invasione di topi in piazza Duomo e poi la puzza di fogna in tutta la città: cosa sta succedendo a Milano",
-   "summary": "Un odore acre, pungente, del tutto simile a quello delle fognature , che ristagna nell’aria fredda e umida fino a rendere pesante il respiro; e, a terra, piccoli roditori che in pieno giorno scorrazzano, squittiscono e cercano cibo tra le aiuole, sotto gli occhi sbigottiti dei passanti e gli obiett…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/04/prima-linvasione-di-topi-in-piazza-duomo-e-poi-la-puzza-di-fogna-in-tutta-la-citta-cosa-sta-succedendo-a-milano/8592764/",
-   "published": "2026-12-04T08:22",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
    "id": "84bcb89aeee1ef06",
    "zone": "montpellier",
    "affects": [],
@@ -8120,24 +8030,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "0f75480bb6292625",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Jordan Bardella pris à partie par des manifestants en Guadeloupe",
-   "summary": "Près de 50 personnes, parmi lesquelles des militants de La France insoumise, ont encerclé, jeudi, les voitures du président du Rassemblement national et de son équipe, à Pointe-à-Pitre, alors qu’il se rendait au siège de la chaîne de télévision publique locale.",
-   "link": "https://www.lemonde.fr/outre-mer/article/2026/12/04/guadeloupe-des-manifestants-tentent-d-empecher-jordan-bardella-de-se-rendre-sur-un-plateau-de-television_6818178_1840826.html",
-   "published": "2026-12-04T05:41",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "8e80b366de3624ed",
@@ -8338,24 +8230,6 @@
    "last_seen": "2026-12-05T10:10"
   },
   {
-   "id": "a30d8347f3d415ef",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"19.12 les ténèbres avant Noël\" : les appels à manifester le 19 décembre prochain se multiplient, doit-on craindre un \"nouveau 17 octobre\" ?",
-   "summary": "Les appels à manifester le 19 décembre se multiplient sur les réseaux sociaux et dans les cortèges lycéens et étudiants, selon Franceinfo. Un site consacré aux Gilets jaunes recense plus de 1 000 points de...",
-   "link": "https://www.midilibre.fr/2026/12/03/1912-les-tenebres-avant-noel-les-appels-a-manifester-le-19-decembre-prochain-se-multiplient-doit-on-craindre-un-nouveau-17-octobre-13684510.php",
-   "published": "2026-12-03T14:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
    "id": "e091af0642b05cfc",
    "zone": "firenze",
    "affects": [],
@@ -8462,114 +8336,6 @@
    "soon": false,
    "first_seen": "2026-12-03T20:14",
    "last_seen": "2026-12-05T01:57"
-  },
-  {
-   "id": "73a15194a733990d",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Un Natale da intonare insieme. Note sacre e canti tradizionali ai Santi Michele e Gaetano",
-   "summary": "FIRENZE Firenze si prepara a vivere un fine settimana di musica sacra , tradizione e partecipazione collettiva nel cuore del centro storico. Sabato e domenica, nella cornice barocca della chiesa dei Santi Michele e Gaetano in piazza degli Antinori, torna il tradizionale doppio appuntamento natalizi…",
-   "link": "https://www.lanazione.it/firenze/cronaca/un-natale-da-intonare-insieme-ba983247",
-   "published": "2026-12-03T04:37",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "0ba2c7b68a4983f6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Campo di Marte, c’è chi dice no. “Noi come i ‘dannati’ di San Gallo: il nuovo Franchi ci toglie la luce”",
-   "summary": "Firenze, 3 dicembre 2026 – Il Franchi cresce, il cielo scompare. E per chi abita a Campo di Marte a ridosso dell’impianto del Nervi la nuova copertura dello stadio in fase di restyling è diventata un muro davanti alle finestre. Una parete d’acciaio che ha cambiato il paesaggio, cancellato scorci fa…",
-   "link": "https://www.lanazione.it/firenze/cronaca/campo-di-marte-ce-chi-dice-no-noi-come-i-dannati-di-san-gallo-il-nuovo-franchi-ci-toglie-la-luce-u2k9d79o",
-   "published": "2026-12-03T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "0b2497d3e5043510",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_tos",
-   "source": "ANSA 托斯卡纳",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Capodanno a Scandicci con Elio e le Storie Tese",
-   "summary": "Concerto in piazzale Resistenza la sera dell'ultimo dell'anno",
-   "link": "https://www.ansa.it/toscana/notizie/2026/12/02/capodanno-a-scandicci-con-elio-e-le-storie-tese_7ab4366b-bad8-4bec-9f2b-c8d29bc79260.html",
-   "published": "2026-12-02T17:05",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "a8a972a71056f2b5",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "ansa_er",
-   "source": "ANSA 艾米利亚-罗马涅",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Ires Emilia-Romagna, occupazione giovanile in calo e aumentano gli anziani",
-   "summary": "Studio su Demografia e Giovani, in regione gli stranieri sono il 13% dei residenti",
-   "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/02/ires-emilia-romagna-occupazione-giovanile-in-calo-e-aumentano-gli-anziani_fac449b8-87a9-4859-9328-8481215cb842.html",
-   "published": "2026-12-02T17:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "d0feb6631371e188",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Pro D2 - \"Grève des animations\" : un groupe de supporters de l'ASBH montrera son \"mécontentement\" face à Brive",
-   "summary": "\"Des actions symboliques pour exprimer le mécontentement\", dont \"une grève des animations\". Face aux défaites qui s'enchaînent et à l'avant-dernière place au classement, les supporters de l'ASBH du groupe Rugbiterre prévoient de hausser le ton lors de la venue de Brive, vendredi 4 décembre 2026.",
-   "link": "https://www.ici.fr/occitanie/herault-34/beziers/pro-d2-greve-des-animations-un-groupe-de-supporters-de-l-asbh-montrera-son-mecontentement-face-a-brive-1248625?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-02T16:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
-  },
-  {
-   "id": "b22711da5fe071d5",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "FdI Milano, 'topi in piazza Duomo, il Comune si occupi della città'",
-   "summary": "'Non occorrono progetti avveniristici per garantire igiene e decoro urbano'",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/02/fdi-milano-topi-in-piazza-duomo-il-comune-si-occupi-della-citta_a49b0a45-ab95-43cc-a43b-bc09ebaa9efe.html",
-   "published": "2026-12-02T15:01",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-04T10:16"
   },
   {
    "id": "59baa49cd34d5a5a",
