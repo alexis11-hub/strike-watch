@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:45",
+ "updated": "2026-12-25T21:46",
  "events": [
   {
    "id": "93175ba484d51b2e",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "e7d7a3cd2ff264cd",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "46d94538fd8e78b4",
@@ -1424,24 +1424,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "3cac8fc7a16831c1",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "high",
-   "title": "En grève jusqu'en février, les pompiers professionnels manifestent devant les préfectures",
-   "summary": "Ils réclament des améliorations de leurs conditions de travail et davantage de moyens, notamment un financement pérenne des services départementaux d'incendie et de secours (Sdis).",
-   "link": "https://www.franceinfo.fr/societe/mobilisation-des-pompiers/en-greve-jusqu-en-fevrier-les-pompiers-professionnels-manifestent-devant-les-prefectures_8314833.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T16:56",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
-  },
-  {
    "id": "289c8742902d0fea",
    "zone": "milano",
    "affects": [],
@@ -1560,12 +1542,48 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-25T16:45",
+   "published": "2026-12-25T21:46",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
+  },
+  {
+   "id": "50d668cd6266a987",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "I Gigli aperti a Santo Stefano, confermato lo sciopero dei lavoratori: “Non venite a fare shopping il 26 dicembre”",
+   "summary": "Firenze, 25 dicembre 2026 – Torna la polemica sulle aperture festive del commercio . Il centro commerciale I Gigli di Campi Bisenzio sarà regolarmente aperto il 26 dicembre, giorno di Santo Stefano , seguendo una consuetudine ormai consolidata che richiama quella britannica del Boxing Day . Una sce…",
+   "link": "https://www.lanazione.it/firenze/cronaca/i-gigli-aperti-a-santo-stefano-confermato-lo-sciopero-dei-lavoratori-non-venite-a-fare-shopping-il-26-dicembre-cdt7d0in",
+   "published": "2026-12-25T19:20",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-25T21:46",
+   "last_seen": "2026-12-25T21:46"
+  },
+  {
+   "id": "64a0483f218cd7c7",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Roma, salta il concerto del coro russo nella chiesa di Sant’Ignazio. Protesta Mosca, Zakharova: “Ennesimo atto ostile”",
+   "summary": "Un “ennesimo atto ostile nei confronti della Russia ” che va oltre la “cancel culture”. Alla vigilia di Natale è intervenuta anche la portavoce del ministero degli Esteri russo, Maria Zakharova, sul caso del concerto natalizio del coro del Monastero Sretenskij di Mosca, in programma il 20 dicembre…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/25/coro-russo-roma-concerto-spostato-notizie/8612942/",
+   "published": "2026-12-25T17:15",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-25T21:46",
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "e2b34c54feba3d94",
@@ -1583,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1619,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1709,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1745,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1781,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1799,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1817,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1835,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "469434f41ab124b9",
@@ -1853,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -1873,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -1891,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -2107,7 +2125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "a2c1b60bdc2d0ad0",
@@ -2125,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "4862b1bcdd546cb5",
@@ -2143,7 +2161,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "a76b48f1bdeb47e4",
@@ -2161,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "60164a15b41f2810",
@@ -2179,7 +2197,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "7c128a6e057b34d9",
@@ -2197,7 +2215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "08d461a61b65eaca",
@@ -2215,7 +2233,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-23T04:46",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "db87b4d42b2f49b1",
@@ -2611,7 +2629,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-25T16:45"
+   "last_seen": "2026-12-25T21:46"
   },
   {
    "id": "740133dae7c5622c",
@@ -7672,24 +7690,6 @@
    "last_seen": "2026-12-06T17:08"
   },
   {
-   "id": "9a6ad94a477846d6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : Marine Le Pen dénonce \"une stratégie de la tension de LFI\" après le blocage du convoi de Jordan Bardella en Guadeloupe",
-   "summary": "Quelques dizaines de militants ont chahuté le déplacement du président du Rassemblement national.",
-   "link": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-la-vie-politique-est-de-plus-en-plus-violente-deplore-le-ministre-des-comptes-publics-apres-le-blocage-du-convoi-de-jordan-bardella_8313810.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T18:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
-  },
-  {
    "id": "912de8e9fa0614cc",
    "zone": "milano",
    "affects": [],
@@ -7760,42 +7760,6 @@
    "soon": false,
    "first_seen": "2026-12-04T19:18",
    "last_seen": "2026-12-05T01:57"
-  },
-  {
-   "id": "1d5f87dc698a5f2e",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "“Stanchi di lavorare in condizioni precarie mentre si buttano soldi per i gettonisti”: 7mila in corteo a Genova e sale operatorie chiuse per lo sciopero della…",
-   "summary": "“Siamo stanchi di dover lavorare in condizioni precarie, vedendo risorse buttate a mare con i gettonisti, con i servizi esterni, con gli esami che non si possono fare”. Sono oltre 7mila , secondo Fp Cgil e Uil Fp, le persone scese in piazza a Genova per lo sciopero regionale della sanità . Medici,…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/04/sciopero-sanita-liguria-genova-corteo-notizie/8593225/",
-   "published": "2026-12-04T15:42",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
-  },
-  {
-   "id": "a19cb2e27b44088c",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Après des mois de blocage, les experts de l'ONU sur le climat arrachent un budget pour leurs travaux, mais toujours pas de calendrier pour leurs prochains rapp…",
-   "summary": "Les scientifiques du Giec étaient dans le flou depuis des mois quant au budget alloué par les gouvernements pour financer leurs futurs travaux.",
-   "link": "https://www.franceinfo.fr/environnement/crise-climatique/apres-des-mois-de-blocage-les-experts-de-l-onu-sur-le-climat-arrachent-un-budget-pour-leurs-travaux-mais-toujours-pas-de-calendrier-sur-leurs-prochains-rapports_8314368.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T14:52",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "bc705ef5fba204c9",
@@ -7886,24 +7850,6 @@
    "soon": false,
    "first_seen": "2026-12-04T19:18",
    "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "6b89cb47e2b455ab",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Il faut repartir au combat\" : atteint de leucémie, le petit Elio fait face à une rechute, six mois après une greffe de moelle osseuse grâce à une mobilisation…",
-   "summary": "Six mois après une greffe de moelle osseuse à l'hôpital de la Timone à Marseille, le petit garçon de 5 ans est victime d'une rechute. \"Un nouvel Everest à franchir\", écrivent les parents effondrés.",
-   "link": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/il-faut-repartir-au-combat-elio-le-petit-garcon-atteint-d-une-leucemie-fait-face-a-une-rechute-six-mois-apres-sa-greffe-3460658.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-04T10:55",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-04T19:18"
   },
   {
    "id": "84bcb89aeee1ef06",

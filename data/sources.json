@@ -5,7 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 842,
+  "ms": 514,
   "error": ""
  },
  {
@@ -14,7 +14,7 @@
   "ok": true,
   "items": 40,
   "kept": 3,
-  "ms": 366,
+  "ms": 332,
   "error": ""
  },
  {
@@ -23,43 +23,34 @@
   "ok": true,
   "items": 46,
   "kept": 6,
-  "ms": 1228,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 18,
-  "kept": 0,
-  "ms": 1308,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 11,
-  "kept": 0,
-  "ms": 1325,
+  "ms": 960,
   "error": ""
  },
  {
   "id": "ansa_tos",
   "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 11,
+  "items": 10,
   "kept": 0,
-  "ms": 1327,
+  "ms": 981,
   "error": ""
  },
  {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 97,
-  "kept": 10,
-  "ms": 1332,
+  "items": 19,
+  "kept": 0,
+  "ms": 1003,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 13,
+  "kept": 0,
+  "ms": 1018,
   "error": ""
  },
  {
@@ -68,16 +59,7 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 1349,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 29,
-  "kept": 0,
-  "ms": 309,
+  "ms": 1128,
   "error": ""
  },
  {
@@ -85,17 +67,53 @@
   "name": "Le Monde",
   "ok": true,
   "items": 16,
-  "kept": 1,
-  "ms": 342,
+  "kept": 0,
+  "ms": 147,
   "error": ""
  },
  {
   "id": "ici_nat",
   "name": "ICI 全国",
   "ok": true,
-  "items": 43,
+  "items": 44,
   "kept": 0,
-  "ms": 689,
+  "ms": 166,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 92,
+  "kept": 11,
+  "ms": 1382,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 28,
+  "kept": 0,
+  "ms": 514,
+  "error": ""
+ },
+ {
+  "id": "ilfatto",
+  "name": "Il Fatto Quotidiano",
+  "ok": true,
+  "items": 25,
+  "kept": 1,
+  "ms": 406,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 2,
+  "ms": 906,
   "error": ""
  },
  {
@@ -104,16 +122,7 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 754,
-  "error": ""
- },
- {
-  "id": "ilfatto",
-  "name": "Il Fatto Quotidiano",
-  "ok": true,
-  "items": 25,
-  "kept": 0,
-  "ms": 491,
+  "ms": 653,
   "error": ""
  },
  {
@@ -122,16 +131,7 @@
   "ok": true,
   "items": 72,
   "kept": 0,
-  "ms": 758,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 4,
-  "ms": 1202,
+  "ms": 645,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1582,
+  "ms": 1387,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 11075,
+  "ms": 10213,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
