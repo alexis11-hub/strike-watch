@@ -1,6 +1,42 @@
 {
- "updated": "2026-12-26T08:03",
+ "updated": "2026-12-26T14:52",
  "events": [
+  {
+   "id": "e07963d05458f4cd",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Israël : Benyamin Nétanyahou appelle à une nouvelle manifestation à Tel-Aviv contre son successeur, Gadi Eisenkot",
+   "summary": "La semaine précédente, la manifestation de plusieurs milliers de partisans de l’ancien premier ministre avait été marquée par des violences et des menaces de mort contre des passants arabes, avant de dégénérer en émeute et en affrontements contre les forces de l’ordre.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/26/israel-benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-a-tel-aviv-contre-son-successeur-gadi-eisenkot_6825498_3210.html",
+   "published": "2026-12-26T13:52",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "b3f5600baeadaf2e",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Risque d’incendie moteur sur l’Alpine A390 : Renault ordonne l’immobilisation d’un millier de voitures après un défaut de pièces",
+   "summary": "Le constructeur automobile Renault a annoncé ce samedi l’immobilisation de 1 152 Alpine A390 électriques en raison d’un défaut de l’onduleur arrière pouvant causer un départ d’incendie. Les clients ont été prévenus en...",
+   "link": "https://www.midilibre.fr/2026/12/26/risque-dincendie-moteur-sur-lalpine-a390-renault-ordonne-limmobilisation-dun-millier-de-voitures-apres-un-defaut-de-pieces-13720585.php",
+   "published": "2026-12-26T12:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
   {
    "id": "93175ba484d51b2e",
    "zone": "montpellier",
@@ -1262,60 +1298,6 @@
    "last_seen": "2026-12-06T17:08"
   },
   {
-   "id": "15d139098f8a55a8",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "high",
-   "title": "PHOTOS - Banquet du Canon français à Vannes : deux interpellations, 400 manifestants, des couteaux saisis",
-   "summary": "Une semaine après les violences à Biarritz, un banquet du Canon français est organisé ce samedi à Vannes, au parc des expositions Chorus. Un dispositif de sécurité \"extrêmement important\" a été mis en place par la préfecture. Deux personnes ont été interpellées, des objets dangereux ont été saisis.",
-   "link": "https://www.ici.fr/bretagne/morbihan-56/vannes/banquet-du-canon-francais-a-vannes-des-violences-redoutees-un-dispositif-de-securite-extremement-important-deploye-9840958?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-05T10:49",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
-   "id": "b9071869f762d729",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "high",
-   "title": "PHOTOS - Banquet du Canon français à Vannes : deux interpellations, 400 manifestants, des couteaux saisis",
-   "summary": "Une semaine après les violences à Biarritz, un banquet du Canon français est organisé ce samedi à Vannes, au parc des expositions Chorus. Un dispositif de sécurité \"extrêmement important\" a été mis en place par la préfecture. Deux personnes ont été interpellées, des objets dangereux ont été saisis.",
-   "link": "https://www.ici.fr/bretagne/morbihan-56/vannes/banquet-du-canon-francais-a-vannes-des-violences-redoutees-un-dispositif-de-securite-extremement-important-deploye-9840958?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-05T10:49",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
-   "id": "9a6b3e4655a0acdb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Banquet du Canon français à Vannes : jusqu’à 3 000 opposants attendus et 650 policiers mobilisés… Va-t-on assister à de nouvelles scènes de violence ce samedi ?",
-   "summary": "Un important dispositif de sécurité est déployé ce samedi 5 décembre à Vannes pour un banquet du Canon français, où quelque 3 000 convives sont attendus. Un rassemblement d’opposants est prévu, une semaine après les...",
-   "link": "https://www.midilibre.fr/2026/12/05/banquet-du-canon-francais-a-vannes-jusqua-3-000-opposants-attendus-et-650-policiers-mobilises-va-t-on-assister-a-de-nouvelles-violences-ce-samedi-13687800.php",
-   "published": "2026-12-05T08:55",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
    "id": "bcaa9335e4e2d7a9",
    "zone": "firenze",
    "affects": [],
@@ -1460,24 +1442,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "277296019feeb460",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Présidentielle 2027 : Jordan Bardella pris à partie en Guadeloupe par des manifestants et empêché de se rendre sur un plateau télévisé",
-   "summary": "Une cinquantaine de personnes ont tenté jeudi 3 décembre soir à Pointe-à-Pitre de bloquer l’accès de Jordan Bardella à Guadeloupe la Première. Les gendarmes ont utilisé des gaz lacrymogènes et le président du RN a pu...",
-   "link": "https://www.midilibre.fr/2026/12/04/presidentielle-2027-jordan-bardella-pris-a-partie-en-guadeloupe-par-des-manifestants-et-empeche-de-se-rendre-sur-un-plateau-televise-13685874.php",
-   "published": "2026-12-04T08:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
    "id": "562fc4e45d7df4dc",
    "zone": "firenze",
    "affects": [],
@@ -1524,12 +1488,138 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-26T08:03",
+   "published": "2026-12-26T14:52",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "89c35ae0b23e4500",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Crise à l’Imperator : l’Inspection du travail relève du travail dissimulé, le mouvement de grève fête son 100e jour",
+   "summary": "Au 100e jour de mobilisation, ce samedi 26 décembre, l’intervention d’une salariée de l’entreprise de nettoyage Sanim dans les chambres de l’hôtel Imperator est au cœur d’une nouvelle controverse. L’Inspection du...",
+   "link": "https://www.midilibre.fr/2026/12/26/crise-a-limperator-linspection-du-travail-releve-du-travail-dissimule-13720577.php",
+   "published": "2026-12-26T14:33",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "37564620234b1514",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Où va ma France ?\" : la justice demande le blocage d'un site qui cartographie \"l’islam\" et \"l’immigration\"",
+   "summary": "Le site recense par exemple les mosquées, les centres de migrants ou encore les boucheries halal. Dans un jugement du 9 décembre, la justice condamne un contenu provoquant \"à la haine et à la discrimination raciale\" et ordonne un blocage avant le 24 décembre.",
+   "link": "https://www.ici.fr/infos/faits-divers-justice/ou-va-ma-france-la-justice-demande-le-blocage-d-un-site-qui-cartographie-l-islam-et-l-immigration-2311189?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-26T13:41",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "2a0b52d24754adec",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Trofeo Trattoria Zà Zà, più di mille di corsa in centro a Firenze. Foto, video e classifica",
+   "summary": "Firenze, 26 dicembre 2026 – Oltre 1.200 podisti hanno scelto di trascorrere il giorno di Santo Stefano correndo per le strade di Firenze partecipando al trofeo Trattoria Zà Zà , una delle manifestazioni più attese del calendario podistico natalizio, giunta alla 26esima edizione. Il tradizionale app…",
+   "link": "https://www.lanazione.it/firenze/sport/trofeo-trattoria-za-za-in-mille-di-corsa-in-centro-a-firenze-foto-video-e-classifica-f47eqke1",
+   "published": "2026-12-26T13:05",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "1840a45faf9012d3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La justice demande le blocage du site \"Où va ma France ?\" en raison de son contenu provoquant \"à la haine et à la discrimination raciale\"",
+   "summary": "La justice considère notamment que ce site utilise des indicateurs subjectifs, et présente les étrangers résidant en France \"d'une manière extrêmement négative\". L'administrateur dénonce un jugement de censure.",
+   "link": "https://www.franceinfo.fr/societe/racisme/la-justice-demande-le-blocage-du-site-ou-va-ma-france-en-raison-de-son-contenu-provoquant-a-la-haine-et-a-la-discrimination-raciale_8345162.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T12:51",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "8e697c3face300c9",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Savoie : barrage filtrant à Moûtiers par les salariés des domaines skiables pour demander une revalorisation salariale",
+   "summary": "Une trentaine de salariés des domaines skiables de Savoie font un barrage filtrant à Moûtiers ce samedi matin. À l'initiative de la CGT, l'opération a pour objectif de sensibiliser les automobilistes sur les conditions de travail en station.",
+   "link": "https://www.ici.fr/auvergne-rhone-alpes/savoie-73/moutiers/savoie-barrage-filtrant-a-moutiers-par-les-salaries-des-domaines-skiables-pour-demande-une-revalorisation-salariale-4369024?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-26T11:45",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "15ddf512375a6b5e",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Gigli aperti a Santo Stefano: tanti clienti fin dal mattino, ma i sindacati tuonano: “Manca il rispetto per i lavoratori”",
+   "summary": "Campi Bisenzio, 26 dicembre 2026 – Shopping di Santo Stefano ai Gigli. Al centro commerciale di Campi, fin dal mattino, sono arrivati tanti visitatori e clienti trovando tutti i punti vendita aperti nonostante lo sciopero indetto da Filcams Cgil e UilTucs Toscana . Le parole dei sindacati “Ancora u…",
+   "link": "https://www.lanazione.it/firenze/cronaca/gigli-aperti-santo-stefano-sgven9rc",
+   "published": "2026-12-26T11:43",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
+  },
+  {
+   "id": "d5a187f4df6f51bc",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Firenze, Soffiano ancora senz'acqua: è la settima rottura in otto anni",
+   "summary": "Firenze, 26 dicembre 2026 – Ancora senz'acqua , e non è la prima volta, in via di San Vito e nelle strade limitrofe. Il disservizio è iniziato nella notte, a causa di una nuova perdita alla conduttura di via di Soffiano , stavolta all'altezza del Boschetto. Un problema che si ripete: è la settima v…",
+   "link": "https://www.lanazione.it/firenze/cronaca/firenze-soffiano-ancora-senzacqua-e-la-settima-rottura-in-otto-anni-36b2ccb8",
+   "published": "2026-12-26T09:50",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T14:52",
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "50d668cd6266a987",
@@ -1547,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1583,7 +1673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1619,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1709,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1745,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1781,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1799,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1817,7 +1907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1835,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "469434f41ab124b9",
@@ -1853,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -1873,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -1891,7 +1981,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -2611,7 +2701,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-26T08:03"
+   "last_seen": "2026-12-26T14:52"
   },
   {
    "id": "740133dae7c5622c",
@@ -7582,24 +7672,6 @@
    "last_seen": "2026-12-07T15:54"
   },
   {
-   "id": "1a9926251442c8cc",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Alloggi Erp in area Unesco. Svolta per via Salvagnoli: \"Oltre 30 nuove abitazioni\"",
-   "summary": "FIRENZE \"Sblocchiamo una trasformazione urbanistica con cui un edificio storico della nostra città tornerà alla vita, e che al tempo stesso libererà risorse preziose a beneficio della città e per la tutela del suo patrimonio storico e architettonico\". Canta vittoria l’assessora all’Urbanistica Cate…",
-   "link": "https://www.lanazione.it/firenze/cronaca/alloggi-erp-in-area-unesco-0e77434d",
-   "published": "2026-12-05T05:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
    "id": "f8a9a873d9b1e423",
    "zone": "firenze",
    "affects": [],
@@ -7726,24 +7798,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "1bacd793b1054e2d",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : Marine Le Pen qualifiée de \"camionneuse\"… des vieux tweets de David Lisnard ressortis par les députés RN",
-   "summary": "Le maire de Cannes et candidat à la présidentielle David Lisnard fait face aux critiques d’élus du Rassemblement national après l’exhumation de deux anciens messages publiés sur X en décembre 2010 et mars 2011,...",
-   "link": "https://www.midilibre.fr/2026/12/04/presidentielle-2027-marine-le-pen-qualifiee-de-camionneuse-des-vieux-tweets-de-david-lisnard-ressortis-par-les-deputes-rn-13686236.php",
-   "published": "2026-12-04T14:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
    "id": "eb82a2eb263a8f3a",
    "zone": "firenze",
    "affects": [],
@@ -7796,24 +7850,6 @@
    "soon": false,
    "first_seen": "2026-12-04T19:18",
    "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "84bcb89aeee1ef06",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Figer ou éloigner\" les sangliers pour éviter les accidents : comment fonctionnent les piquets anti-collision qui ont fait leur apparition dans l’Hérault",
-   "summary": "150 dispositifs ont été positionnés sur trois secteurs : deux dans le Pic Saint-Loup et un à Boisseron. Objectif : éviter les accidents avec \"la grande faune\". Si l’expérience est convaincante, ils seront déployés...",
-   "link": "https://www.midilibre.fr/2026/12/04/figer-ou-eloigner-les-sangliers-pour-eviter-les-accidents-comment-fonctionnent-les-piquets-anti-collision-qui-ont-fait-leur-apparition-dans-lherault-13683271.php",
-   "published": "2026-12-04T06:30",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-05T10:10"
   },
   {
    "id": "d79b6f50b8e5a423",
@@ -8032,24 +8068,6 @@
    "last_seen": "2026-12-06T23:18"
   },
   {
-   "id": "0e4c6b4bc01694a7",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Eduscopio 2026, a Milano il Sacro Cuore supera il Berchet tra i licei classici",
-   "summary": "Nell'hinterland gli istituti con i migliori risultati occupazionali dopo il diploma",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/03/eduscopio-2026-a-milano-il-sacro-cuore-supera-il-berchet-tra-i-licei-classici_cb2cd8d6-dbaf-4763-b69c-ef77a6eecb80.html",
-   "published": "2026-12-03T20:49",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
-  },
-  {
    "id": "3cbe66b860832892",
    "zone": "firenze",
    "affects": [],
@@ -8066,24 +8084,6 @@
    "soon": false,
    "first_seen": "2026-12-03T20:14",
    "last_seen": "2026-12-05T18:46"
-  },
-  {
-   "id": "a3a7d79628f1b2b4",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Estrema destra a convegno a Milano per rileggere la strage di piazza Fontana",
-   "summary": "La provocazione di Presidio Milano e Alcazar Milano",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/03/estrema-destra-a-convegno-a-milano-per-rileggere-la-strage-di-piazza-fontana_b55bb51a-6be8-438e-b8c9-890e9e00a170.html",
-   "published": "2026-12-03T18:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
   },
   {
    "id": "0dc4a0a3c36921ad",
@@ -8138,24 +8138,6 @@
    "soon": false,
    "first_seen": "2026-12-02T19:23",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "435c268a1b008afd",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Droit de vote à 16 ans : le débat est relancé par une tribune, réaction en manifestation à Montpellier",
-   "summary": "Un débat s'ouvre sur l'abaissement du droit de vote à 16 ans, porté par une tribune d'un syndicat lycéen. Des jeunes mobilisés lors de la manifestation de ce mardi 1 er décembre à Montpellier et le politologue David Gouard examinent cette proposition.",
-   "link": "https://www.ici.fr/emissions/l-info-d-ici-ici-herault/droit-de-vote-a-16-ans-le-debat-est-relance-par-une-tribune-reaction-en-manifestation-a-montpellier-5804358?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-02T06:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T10:10"
   },
   {
    "id": "7b47aa744ee6df36",
