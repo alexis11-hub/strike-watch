@@ -5,52 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 514,
-  "error": ""
- },
- {
-  "id": "ici_herault",
-  "name": "ICI / France Bleu 埃罗省",
-  "ok": true,
-  "items": 40,
-  "kept": 3,
-  "ms": 332,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 46,
-  "kept": 6,
-  "ms": 960,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 981,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 19,
-  "kept": 0,
-  "ms": 1003,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 13,
-  "kept": 0,
-  "ms": 1018,
+  "ms": 676,
   "error": ""
  },
  {
@@ -59,7 +14,61 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 1128,
+  "ms": 788,
+  "error": ""
+ },
+ {
+  "id": "ici_herault",
+  "name": "ICI / France Bleu 埃罗省",
+  "ok": true,
+  "items": 40,
+  "kept": 3,
+  "ms": 316,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 45,
+  "kept": 6,
+  "ms": 1357,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 94,
+  "kept": 11,
+  "ms": 1598,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 19,
+  "kept": 0,
+  "ms": 1613,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 1613,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 13,
+  "kept": 0,
+  "ms": 1614,
   "error": ""
  },
  {
@@ -68,25 +77,7 @@
   "ok": true,
   "items": 16,
   "kept": 0,
-  "ms": 147,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 44,
-  "kept": 0,
-  "ms": 166,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 92,
-  "kept": 11,
-  "ms": 1382,
+  "ms": 30,
   "error": ""
  },
  {
@@ -95,7 +86,16 @@
   "ok": true,
   "items": 28,
   "kept": 0,
-  "ms": 514,
+  "ms": 310,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 44,
+  "kept": 0,
+  "ms": 232,
   "error": ""
  },
  {
@@ -104,7 +104,7 @@
   "ok": true,
   "items": 25,
   "kept": 1,
-  "ms": 406,
+  "ms": 416,
   "error": ""
  },
  {
@@ -113,7 +113,7 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 906,
+  "ms": 1273,
   "error": ""
  },
  {
@@ -122,16 +122,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 653,
+  "ms": 799,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 72,
+  "items": 73,
   "kept": 0,
-  "ms": 645,
+  "ms": 803,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1387,
+  "ms": 1729,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 10213,
+  "ms": 10316,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
