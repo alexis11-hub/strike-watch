@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-26T19:14",
+ "updated": "2026-12-26T22:48",
  "events": [
+  {
+   "id": "01137ebe75ebb586",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "strike",
+   "severity": "high",
+   "title": "Le cri d’alerte de Gilles Goujon, un homme meurt dans un incendie, centième jour de grève à l’Imperator : l’essentiel de l’actu en région",
+   "summary": "Tous les soirs à 20 h 30, retrouvez l’essentiel de l’actualité régionale sur midilibre.fr.",
+   "link": "https://www.midilibre.fr/2026/12/26/le-cri-dalerte-de-gilles-goujon-un-homme-meurt-dans-un-incendie-centieme-jour-de-greve-a-limperator-lessentiel-de-lactu-en-region-13720806.php",
+   "published": "2026-12-26T20:30",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-26T22:48",
+   "last_seen": "2026-12-26T22:48"
+  },
   {
    "id": "e07963d05458f4cd",
    "zone": "fr_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "b3f5600baeadaf2e",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1478,6 +1496,24 @@
    "last_seen": "2026-12-06T00:42"
   },
   {
+   "id": "c13b382068315415",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou",
+   "summary": "L'ancien Premier ministre israélien proteste contre la coalition conduite par son successeur Gadi Eisenkot et soutenu par des députés arabes israéliens.",
+   "link": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T23:07",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T22:48",
+   "last_seen": "2026-12-26T22:48"
+  },
+  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1488,12 +1524,48 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-26T19:13",
+   "published": "2026-12-26T22:48",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
+  },
+  {
+   "id": "b0c2fa297b2dc072",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
+   "summary": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
+   "link": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T20:50",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T19:13",
+   "last_seen": "2026-12-26T22:48"
+  },
+  {
+   "id": "1e488b3ee9d663b6",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+   "summary": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant.",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T20:39",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T19:13",
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "14746a3d65edf922",
@@ -1511,43 +1583,25 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
-   "id": "1e488b3ee9d663b6",
+   "id": "f11386d7f8113958",
    "zone": "fr_national",
    "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
+   "source_id": "lemonde",
+   "source": "Le Monde",
    "kind": "protest",
    "severity": "medium",
-   "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
-   "summary": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant.",
-   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-26T17:10",
+   "title": "Le plaidoyer de Dominique Sopo pour replacer la lutte contre le racisme au cœur des préoccupations politiques",
+   "summary": "Dans « Le racisme tue toujours », le président de SOS Racisme insiste sur les ravages de la banalisation du racisme et met en garde contre l’« altérophobie » de l’extrême droite.",
+   "link": "https://www.lemonde.fr/idees/article/2026/12/26/le-plaidoyer-de-dominique-sopo-pour-replacer-la-lutte-contre-le-racisme-au-c-ur-des-preoccupations-politiques_6825519_3232.html",
+   "published": "2026-12-26T19:00",
    "dates": "",
    "national": true,
    "soon": false,
-   "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T19:13"
-  },
-  {
-   "id": "b0c2fa297b2dc072",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
-   "summary": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
-   "link": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-26T16:32",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T19:13"
+   "first_seen": "2026-12-26T22:48",
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "89c35ae0b23e4500",
@@ -1565,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "37564620234b1514",
@@ -1583,7 +1637,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "2a0b52d24754adec",
@@ -1601,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1619,7 +1673,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "8e697c3face300c9",
@@ -1637,7 +1691,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "15ddf512375a6b5e",
@@ -1655,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1673,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "50d668cd6266a987",
@@ -1691,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1727,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1763,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1853,7 +1907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1889,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1925,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1943,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1961,7 +2015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1979,7 +2033,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "469434f41ab124b9",
@@ -1997,7 +2051,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -2017,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -2035,7 +2089,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -2755,7 +2809,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-26T19:13"
+   "last_seen": "2026-12-26T22:48"
   },
   {
    "id": "740133dae7c5622c",
