@@ -1,11 +1,20 @@
 [
  {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
+  "id": "smrtv",
+  "name": "San Marino RTV",
   "ok": true,
-  "items": 68,
-  "kept": 8,
-  "ms": 194,
+  "items": 20,
+  "kept": 0,
+  "ms": 564,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 24,
+  "kept": 4,
+  "ms": 644,
   "error": ""
  },
  {
@@ -14,43 +23,7 @@
   "ok": true,
   "items": 40,
   "kept": 3,
-  "ms": 175,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 14,
-  "kept": 0,
-  "ms": 427,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 16,
-  "kept": 0,
-  "ms": 433,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 13,
-  "kept": 0,
-  "ms": 460,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 1,
-  "ms": 19,
+  "ms": 227,
   "error": ""
  },
  {
@@ -59,16 +32,43 @@
   "ok": true,
   "items": 100,
   "kept": 0,
-  "ms": 496,
+  "ms": 795,
   "error": ""
  },
  {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 22,
-  "kept": 4,
-  "ms": 557,
+  "items": 14,
+  "kept": 0,
+  "ms": 871,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 877,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 14,
+  "kept": 0,
+  "ms": 881,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 2,
+  "ms": 33,
   "error": ""
  },
  {
@@ -76,8 +76,17 @@
   "name": "franceinfo",
   "ok": true,
   "items": 28,
-  "kept": 1,
-  "ms": 151,
+  "kept": 3,
+  "ms": 214,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 67,
+  "kept": 8,
+  "ms": 1012,
   "error": ""
  },
  {
@@ -86,16 +95,7 @@
   "ok": true,
   "items": 44,
   "kept": 2,
-  "ms": 249,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 3,
-  "ms": 367,
+  "ms": 198,
   "error": ""
  },
  {
@@ -104,7 +104,16 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 167,
+  "ms": 222,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 3,
+  "ms": 763,
   "error": ""
  },
  {
@@ -113,16 +122,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 351,
+  "ms": 528,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 66,
+  "items": 67,
   "kept": 0,
-  "ms": 307,
+  "ms": 583,
   "error": ""
  },
  {
@@ -131,17 +140,8 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 704,
+  "ms": 783,
   "error": ""
- },
- {
-  "id": "smrtv",
-  "name": "San Marino RTV",
-  "ok": false,
-  "items": 0,
-  "kept": 0,
-  "ms": 8100,
-  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "mit",
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 8880,
+  "ms": 9293,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]

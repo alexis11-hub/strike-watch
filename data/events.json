@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:52",
+ "updated": "2026-12-26T19:14",
  "events": [
   {
    "id": "e07963d05458f4cd",
@@ -17,7 +17,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "b3f5600baeadaf2e",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1488,12 +1488,66 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-26T14:52",
+   "published": "2026-12-26T19:13",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
+  },
+  {
+   "id": "14746a3d65edf922",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Paris, 28 personnes interpellées après des dégradations lors de « manifestations sauvages », annonce la Préfecture de police",
+   "summary": "Depuis plusieurs jours, « des appels à des manifestations sauvages circulent sur les réseaux sociaux, visant à semer le désordre et à troubler l’ordre public », a affirmé la PP.",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/26/a-paris-28-personnes-interpellees-apres-des-degradations-lors-de-manifestations-sauvages-annonce-la-prefecture-de-police_6825520_3224.html",
+   "published": "2026-12-26T19:09",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T19:13",
+   "last_seen": "2026-12-26T19:13"
+  },
+  {
+   "id": "1e488b3ee9d663b6",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Après une trêve à Noël, le Hezbollah bloque les accès à l'aéroport de Beyrouth pour protester contre une décision du gouvernement libanais",
+   "summary": "L'organisation libanaise proche du régime iranien réagit à la confiscation d'une demi-tonne d'explosifs lui appartenant.",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-bloque-les-acces-a-l-aeroport-de-beyrouth-apres-une-treve-a-noel-pour-protester-contre-une-decision-du-gouvernement-libanais_8345276.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T17:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T19:13",
+   "last_seen": "2026-12-26T19:13"
+  },
+  {
+   "id": "b0c2fa297b2dc072",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En Israël, Benyamin Nétanyahou appelle à une nouvelle manifestation contre le gouvernement de Gadi Eisenkot",
+   "summary": "L'ancien Premier ministre donne rendez-vous à ses partisans pour protester contre le soutien de députés arabes israéliens à la coalition conduite par Gadi Eisenkot.",
+   "link": "https://www.franceinfo.fr/monde/israel/benyamin-netanyahou-appelle-a-une-nouvelle-manifestation-contre-le-nouveau-gouvernement-israelien_8345264.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-26T16:32",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-26T19:13",
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "89c35ae0b23e4500",
@@ -1511,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "37564620234b1514",
@@ -1529,7 +1583,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "2a0b52d24754adec",
@@ -1547,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1565,7 +1619,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "8e697c3face300c9",
@@ -1583,7 +1637,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "15ddf512375a6b5e",
@@ -1601,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1619,7 +1673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "50d668cd6266a987",
@@ -1637,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1673,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1709,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1799,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1835,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1871,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1889,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "2dbcd135adf69724",
@@ -1907,7 +1961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -1925,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "469434f41ab124b9",
@@ -1943,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -1963,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -1981,7 +2035,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -2701,7 +2755,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-26T14:52"
+   "last_seen": "2026-12-26T19:13"
   },
   {
    "id": "740133dae7c5622c",
@@ -7402,24 +7456,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "5cb09132c0e95ef0",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "« Plus rien qui rentre, plus rien qui sort » : la grève des marins remorqueurs français reconduite dans les principaux ports",
-   "summary": "« Ça ne nous fait pas plaisir d’être en grève, on sait que cela a un impact négatif sur beaucoup d’entreprises. Mais on n’a que ça pour se faire entendre », prévient un délégué syndical CGT chez Boluda à Marseille.",
-   "link": "https://www.lemonde.fr/economie-francaise/article/2026/12/05/plus-rien-qui-rentre-plus-rien-qui-sort-la-greve-des-marins-remorqueurs-francais-reconduite-dans-les-principaux-ports_6818580_1656968.html",
-   "published": "2026-12-05T18:10",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-05T18:46"
-  },
-  {
    "id": "53c9b77f13a84613",
    "zone": "it_national",
    "affects": [],
@@ -7472,24 +7508,6 @@
    "soon": false,
    "first_seen": "2026-12-06T00:42",
    "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "8fea45534e9da8d6",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "'Difendiamo la sanità pubblica', migliaia in corteo a Roma",
-   "summary": "Presenti oltre 60 organizzazioni, rivendicano aumenti e assunzioni",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/05/difendiamo-la-sanita-pubblica-migliaia-in-corteo-a-roma_c0189ac7-8f3f-41de-8b34-004b8fe664b9.html",
-   "published": "2026-12-05T16:06",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "8034d9d42344426e",
@@ -8066,24 +8084,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-06T23:18"
-  },
-  {
-   "id": "3cbe66b860832892",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Largo Annigoni, centomila tulipani per il TuliPark Day",
-   "summary": "Firenze, 3 dicembre 2026 – Centomila tulipani, quaranta varietà diverse e un angolo d’Olanda nel cuore di Firenze. Largo Annigoni si prepara a cambiare volto, almeno per un fine settimana. Il 12 e 13 dicembre la grande distesa di cemento, al centro della campagna de La Nazione per il rilancio della…",
-   "link": "https://www.lanazione.it/firenze/cronaca/largo-annigoni-tulipani-fi55tkm2",
-   "published": "2026-12-03T19:19",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-05T18:46"
   },
   {
    "id": "0dc4a0a3c36921ad",
