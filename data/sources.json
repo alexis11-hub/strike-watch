@@ -1,38 +1,20 @@
 [
  {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 0,
-  "ms": 597,
-  "error": ""
- },
- {
   "id": "smrtv",
   "name": "San Marino RTV",
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 725,
+  "ms": 638,
   "error": ""
  },
  {
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 24,
-  "kept": 4,
-  "ms": 871,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 63,
-  "kept": 8,
-  "ms": 928,
+  "items": 28,
+  "kept": 0,
+  "ms": 694,
   "error": ""
  },
  {
@@ -41,43 +23,7 @@
   "ok": true,
   "items": 40,
   "kept": 3,
-  "ms": 403,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 3,
-  "ms": 113,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 14,
-  "kept": 0,
-  "ms": 1243,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 14,
-  "kept": 0,
-  "ms": 1245,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 27,
-  "kept": 4,
-  "ms": 316,
+  "ms": 360,
   "error": ""
  },
  {
@@ -86,16 +32,70 @@
   "ok": true,
   "items": 17,
   "kept": 0,
-  "ms": 1251,
+  "ms": 1049,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 64,
+  "kept": 9,
+  "ms": 1054,
+  "error": ""
+ },
+ {
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 14,
+  "kept": 0,
+  "ms": 1056,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 14,
+  "kept": 0,
+  "ms": 1058,
+  "error": ""
+ },
+ {
+  "id": "libertas",
+  "name": "Libertas.sm",
+  "ok": true,
+  "items": 100,
+  "kept": 0,
+  "ms": 1115,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 15,
+  "kept": 2,
+  "ms": 125,
   "error": ""
  },
  {
   "id": "ici_nat",
   "name": "ICI 全国",
   "ok": true,
-  "items": 43,
+  "items": 44,
   "kept": 2,
-  "ms": 201,
+  "ms": 182,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 27,
+  "kept": 2,
+  "ms": 330,
   "error": ""
  },
  {
@@ -104,25 +104,7 @@
   "ok": true,
   "items": 25,
   "kept": 0,
-  "ms": 237,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 4,
-  "ms": 1132,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 66,
-  "kept": 0,
-  "ms": 689,
+  "ms": 336,
   "error": ""
  },
  {
@@ -131,7 +113,25 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 694,
+  "ms": 626,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 66,
+  "kept": 0,
+  "ms": 617,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 4,
+  "ms": 1190,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1460,
+  "ms": 1332,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 11944,
+  "ms": 10981,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]

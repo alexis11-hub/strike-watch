@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-27T02:08",
+ "updated": "2026-12-27T08:44",
  "events": [
+  {
+   "id": "e64bd82564c73f50",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Le Civette, sit-in il 13 gennaio. Palagi: \"Chiarezza sui costi\"",
+   "summary": "↪Nuovo presidio per salvare la Rsa pubblica Le Civette di San Salvi. Il comitato Salviamo Le Civette e le Rsu della struttura chiamano a raccolta la città per il prossimo 13 gennaio davanti alla sede della Regione, in concomitanza con il tavolo di crisi convocato per decidere il futuro del servizio…",
+   "link": "https://www.lanazione.it/firenze/cronaca/le-civette-sit-in-il-13-40508cb9",
+   "published": "2026-12-27T05:03",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
+  },
   {
    "id": "f09d3e3b1c9e8281",
    "zone": "it_national",
@@ -17,7 +35,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T02:08",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "01137ebe75ebb586",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "e07963d05458f4cd",
@@ -71,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1244,24 +1262,6 @@
    "last_seen": "2026-12-06T17:08"
   },
   {
-   "id": "dc628a8c10263ec0",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_top",
-   "source": "ANSA 头条",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Venezuela: attacco al corteo di Machado, Rodriguez invita alla calma",
-   "summary": "La presidente ad interim: 'Chiedo la fine delle violenze politiche'",
-   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/06/venezuela-attacco-al-corteo-di-machado-rodriguez-invita-alla-calma_f8b0350d-5164-430d-9aad-bbe433cb4a87.html",
-   "published": "2026-12-06T05:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
    "id": "c4c72e368cc172fc",
    "zone": "firenze",
    "affects": [],
@@ -1406,58 +1406,22 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "289c8742902d0fea",
-   "zone": "milano",
+   "id": "7a89e239cea971d4",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, metro, tram e bus in servizio a Milano",
-   "summary": "Possibili disagi su alcune linee di superficie per corteo in centro",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-metro-tram-e-bus-in-servizio-a-milano_68ad6398-1b4f-4de3-b3a3-113f6f96a97f.html",
-   "published": "2026-12-04T16:08",
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Plusieurs milliers de manifestants à Tel-Aviv pour une nouvelle mobilisation antigouvernementale à l'appel de Benyamin Nétanyahou, 31 policiers blessés",
+   "summary": "La police, qui avait mobilisé plus de 2 000 agents, a annoncé avoir interpellé \"29 émeutiers\" et assuré qu'elle s'employait \"à rétablir l'ordre dans un contexte de troubles violents\".",
+   "link": "https://www.franceinfo.fr/monde/israel/plusieurs-milliers-de-manifestants-a-tel-aviv-pour-une-nouvelle-mobilisation-antigouvernementale-a-l-appel-de-benyamin-netanyahou_8345474.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-27T09:13",
    "dates": "",
-   "national": false,
+   "national": true,
    "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "b846736f8fad4441",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale dei sindacati di base, corteo a Milano",
-   "summary": "Alcune centinaia di manifestanti in largo Cairoli",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-dei-sindacati-di-base-corteo-a-milano_93695c19-8d24-4022-90b1-ce061d6d0614.html",
-   "published": "2026-12-04T10:49",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "562fc4e45d7df4dc",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale del 4 dicembre, trasporti e servizi a rischio in Toscana: treni in ritardo e voli cancellati",
-   "summary": "Firenze, 4 dicembre 2026 – Giornata di disagi in Toscana per lo sciopero generale nazionale di 24 ore in programma oggi, venerdì 4 dicembre , che coinvolge sia il settore pubblico sia quello privato. La mobilitazione, proclamata da diverse sigle sindacali, interessa trasporti, scuola, sanità, pubbl…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sciopero-4-dicembre-toscana-bus-treni-tramvia-disagi-xhfnnpzx",
-   "published": "2026-12-04T07:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "4b234b73025dc23e",
@@ -1470,12 +1434,102 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-27T02:08",
+   "published": "2026-12-27T08:44",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
+  },
+  {
+   "id": "20a997c2d2ddd6b8",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le Hezbollah lève le blocage de l'aéroport de Beyrouth après la mort de son chef militaire",
+   "summary": "Les funérailles de Bilal Abou Issa, tué dans un bombardement israélien, sont prévues dimanche au sud de Beyrouth. Afin de permettre à ses partisans d'y assister, le Hezbollah a annoncé suspendre dès dimanche matin le sit-in bloquant la route d'accès à l'aéroport.",
+   "link": "https://www.franceinfo.fr/monde/proche-orient/liban/le-hezbollah-leve-le-blocage-de-l-aeroport-de-beyrouth-apres-la-mort-de-son-chef-militaire_8345771.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-27T07:23",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
+  },
+  {
+   "id": "e0d51a641e5bb037",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Scuola di Musica, futuro caos. Consulta studenti in campo: \"La Torraccia per noi è casa\"",
+   "summary": "Si allarga il fronte della mobilitazione per il futuro di Villa La Torraccia , sede storica della Scuola di Musica di Fiesole , inagibile da oltre un anno e nell’ultimo mese al centro di un braccio di ferro fra Comune di Fiesole e Istituto degli Innocenti, proprietario del complesso di San Domenico…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scuola-di-musica-futuro-caos-ec37cb8f",
+   "published": "2026-12-27T05:42",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
+  },
+  {
+   "id": "77797fcf70f6dd70",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nella farmacia comunale arriva la bilancia dedicata alle persone con disabilità",
+   "summary": "Un passo concreto verso una città sempre più accessibile e attenta ai bisogni reali della comunità. Nella farmacia comunale numero 4 in via Aleardi è stata installata una bilancia pesapersone dedicata alle persone con disabilità : un nuovo servizio completamente gratuito, pensato per garantire a tu…",
+   "link": "https://www.lanazione.it/firenze/cronaca/nella-farmacia-comunale-arriva-la-634039ad",
+   "published": "2026-12-27T05:22",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
+  },
+  {
+   "id": "c2ee5781cf7c65d1",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Gigli, Santo Stefano di shopping: \"Feste calpestate per il profitto\". Chiesto l’intervento della Regione",
+   "summary": "Firenze Serrande alzate e corsie affollate anche a Santo Stefano. Nonostante lo sciopero proclamato da Filcams Cgil e Uiltucs Toscana contro le aperture festive , ieri al centro commerciale I Gigli di Campi Bisenzio tutti i punti vendita hanno accolto fin dal mattino numerosi clienti a caccia di ac…",
+   "link": "https://www.lanazione.it/firenze/cronaca/gigli-santo-stefano-di-shopping-fb42950b",
+   "published": "2026-12-27T04:56",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
+  },
+  {
+   "id": "d81b97ef996ac701",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel-Aviv, contre le gouvernement Eisenkot",
+   "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+   "published": "2026-12-27T00:45",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T08:44",
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "490574e5650d7371",
@@ -1565,7 +1619,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "f11386d7f8113958",
@@ -1601,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "37564620234b1514",
@@ -1619,7 +1673,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "2a0b52d24754adec",
@@ -1637,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1673,7 +1727,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "15ddf512375a6b5e",
@@ -1691,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1709,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "50d668cd6266a987",
@@ -1727,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1763,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1799,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1889,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1925,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2791,7 +2845,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-27T02:08"
+   "last_seen": "2026-12-27T08:44"
   },
   {
    "id": "740133dae7c5622c",
@@ -7312,24 +7366,6 @@
    "last_seen": "2026-12-08T15:58"
   },
   {
-   "id": "2218ddd5fdb445d6",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Un grand moment de mobilisation\" : les jeunes insoumis déterminés à profiter de Noël pour tenter de convaincre leur famille de voter Mélenchon",
-   "summary": "Lors de son meeting au Havre samedi, le candidat de La France insoumise a demandé à ses soutiens de se mettre \"en état d'alerte électorale\" avant Noël.",
-   "link": "https://www.franceinfo.fr/elections/temoignages-un-grand-moment-de-mobilisation-les-jeunes-insoumis-determines-a-profiter-de-noel-pour-tenter-de-convaincre-leur-famille-de-voter-melenchon_8316552.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-06T08:09",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
    "id": "ad935424ac98441e",
    "zone": "firenze",
    "affects": [],
@@ -7438,24 +7474,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "50d5034430862b16",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "La grève des remorqueurs est reconduite dans les ports français, des navires commerciaux toujours bloqués",
-   "summary": "Les marins contestent la procédure d'infraction de la Commission européenne demandant à la France, l'Italie et l'Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l'obligation de battre le pavillon national pour les navires de remorquage.",
-   "link": "https://www.franceinfo.fr/economie/greve/la-greve-des-remorqueurs-est-reconduite-dans-les-ports-francais-des-navires-commerciaux-toujours-bloques_8316426.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-05T18:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
    "id": "52e6bd09bfb72e69",
    "zone": "montpellier",
    "affects": [],
@@ -7490,24 +7508,6 @@
    "soon": false,
    "first_seen": "2026-12-05T18:46",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "53c9b77f13a84613",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "‘La Terra chiamò’, migliaia in piazza a Roma per il clima. Schlein: “Una priorità dei progressisti”. Conte: “Paghi chi inquina”",
-   "summary": "Accelerare l’uscita dai combustibili fossili e lo sviluppo delle rinnovabili, finanziare e attuare con urgenza il Piano nazionale di adattamento ai cambiamenti climatici, tassare gli extraprofitti dell’industria fossile e portare al 30% la superficie terrestre e marina protetta. Sono le richieste p…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/05/manifestazione-clima-roma-terra-chiamo-notizie/8594003/",
-   "published": "2026-12-05T16:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "40ca509d314c3ee4",
@@ -7546,42 +7546,6 @@
    "last_seen": "2026-12-08T04:44"
   },
   {
-   "id": "8034d9d42344426e",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "“Soldi alla sanità pubblica, né ai privati né alla guerra”: medici, infermieri e pazienti in corteo a Roma. I sindacati: “Siamo in 10mila”",
-   "summary": "Da piazza Vittorio Emanuele II, passando per via Merulana, piazza di Santa Maria Maggiore e via Cavour, fino ai Fori Imperiali. Il corteo di medici, infermieri, specializzandi e cittadini percorre le strade della Capitale , in difesa della sanità pubblica e del diritto alla salute. Secondo i sindac…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/05/manifestazione-sanita-pubblica-roma-corteo-notizie/8594026/",
-   "published": "2026-12-05T15:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "b89848d51a1b4dc0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Campus fermé à Paul-Valéry, cours et examens à distance : ces blocages étudiants qui fracturent un peu plus le monde universitaire",
-   "summary": "Dans la foulée du mouvement lycéen, les étudiants maintiennent des blocus sur de nombreux campus. À Paul-Valéry, à Montpellier, la situation est tendue et l’instauration de cours à distance divise la communauté...",
-   "link": "https://www.midilibre.fr/2026/12/05/campus-ferme-a-paul-valery-cours-et-examens-a-distance-ces-blocages-etudiants-qui-fracturent-un-peu-plus-le-monde-universitaire-13684511.php",
-   "published": "2026-12-05T14:25",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
    "id": "4a19fb3d58dc5b41",
    "zone": "montpellier",
    "affects": [],
@@ -7616,42 +7580,6 @@
    "soon": false,
    "first_seen": "2026-12-05T18:46",
    "last_seen": "2026-12-06T17:08"
-  },
-  {
-   "id": "13024d91bd4457f6",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "SONDAGE Présidentielle 2027 : faire barrage à LFI plutôt qu’au RN ? L’écart se resserre, la défiance vis-à-vis de Jean-Luc Mélenchon en baisse",
-   "summary": "Cluster 17 a dévoilé, jeudi 3 décembre, son nouveau sondage sur le rejet des personnalités politiques, ainsi que le rejet des blocs politiques selon la priorité. Voici ce qu’il faut retenir de ce dernier baromètre.",
-   "link": "https://www.midilibre.fr/2026/12/04/sondage-presidentielle-2027-faire-barrage-a-lfi-plutot-quau-rn-lecart-se-resserre-la-defiance-vis-a-vis-de-jean-luc-melenchon-en-baisse-13686608.php",
-   "published": "2026-12-05T11:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "b5462b1c33ba65a0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Je suis suivie je ne me sens pas bien\", \"On passe pour des brebis galeuses\" : l’impact des blocages de facs sur les étudiants en LAS",
-   "summary": "Des étudiantes en Licence avec option Accès Santé expliquent pourquoi les examens en distanciel entament leurs chances de réussite. Elles se disent très impactées mentalement.",
-   "link": "https://www.midilibre.fr/2026/12/05/je-suis-suivie-je-ne-me-sens-pas-bien-on-passe-pour-des-brebis-galeuses-limpact-des-blocages-de-facs-sur-les-etudiants-en-las-13684944.php",
-   "published": "2026-12-05T07:31",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ecf47c022985673c",
@@ -7742,24 +7670,6 @@
    "soon": false,
    "first_seen": "2026-12-05T01:57",
    "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "68cf8b650742b8eb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Pro D2 : l'ASBH s'enfonce et signe une 8e défaite d'affilée, face à Brive",
-   "summary": "Huitième défaite consécutive pour l'ASBH contre Brive (8-17) au stade Raoul-Barrière de Béziers. Le groupe de supporters \"Rugbiterre\" a organisé au coup d'envoi une manifestation pour exiger plus de clarté et de communication de la part du club.",
-   "link": "https://www.ici.fr/occitanie/herault-34/beziers/pro-d2-l-asbh-s-enfonce-et-signe-une-8e-defaite-d-affilee-face-a-brive-9812880?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-05T00:50",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "bf65ebb65c236399",
@@ -7870,78 +7780,6 @@
    "last_seen": "2026-12-06T23:18"
   },
   {
-   "id": "5b874c2e045e43a6",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Corteo per sciopero a Milano aperto dai lavoratori della Scala",
-   "summary": "",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/corteo-per-sciopero-a-milano-aperto-dai-lavoratori-della-scala_4fefaf46-e0a8-480d-83cf-6a3de4b84d85.html",
-   "published": "2026-12-04T11:56",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "d79b6f50b8e5a423",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Tari, stangata imprese. Ira di Confcommercio: \"Più tasse e meno incassi. Aumenti insostenibili\"",
-   "summary": "La Tari aumenta del 4,84% , le imprese pagano il 65% del gettito e gli sgravi per i cantieri della tramvia slittano. È il doppio fronte di protesta aperto da Confcommercio, che contesta il peso crescente della tassa sui rifiuti sulle attività economiche e i tempi con cui vengono riconosciute le age…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tari-stangata-imprese-ira-23af0efd",
-   "published": "2026-12-04T06:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "1e2887251c2b25ab",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sanità privata, esplode la rabbia: \"Contratti scaduti da anni . Stop ai fondi senza rinnovo\"",
-   "summary": "Contratti scaduti da otto anni nella sanità privata e da quattordici nelle Rsa. Sono circa cinquemila in Toscana i lavoratori interessati dalla vertenza per il rinnovo dei contratti nazionali Aiop-Aris. Ieri mattina, per la mobilitazione nazionale, Fp Cgil, Cisl Fp e Uil Fpl hanno organizzato un pr…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sanita-privata-esplode-la-rabbia-f8c6d3eb",
-   "published": "2026-12-04T06:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "f727846024d38bbd",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Regione Toscana a misura di mamma. Spazi per allattamento",
-   "summary": "Spazi per l’allattamento e fasciatoi nelle sedi della Regione Toscana in modo da dare un servizio agli utenti che hanno bambini. È l’iniziativa presentata ieri mattina a dall’assessora alle pari opportunità della Toscana, Cristina Manetti, promossa nell’ambito delle politiche regionali per la parit…",
-   "link": "https://www.lanazione.it/firenze/cronaca/regione-toscana-a-misura-di-7b1e6171",
-   "published": "2026-12-04T06:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
    "id": "86ecbbcb71dadd56",
    "zone": "rimini",
    "affects": [],
@@ -7958,42 +7796,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "ef21100195f94888",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sos ‘Le Civette’. Oggi fiaccolata per salvare la Rsa: \"Venite tutti\"",
-   "summary": "La vera novità è il \"silenzio\", il fatto che \"non ci sono vere novità\". È una corsa contro il tempo per salvare l’Rsa Le Civette, un punto importante per Firenze che resterà aperto fino al 30 giugno 2027 (dopo aver ottenuto la proroga). Ma sul futuro non c’è alcuna certezza. Per questo motivo il co…",
-   "link": "https://www.lanazione.it/firenze/cronaca/sos-le-civette-oggi-c84c6382",
-   "published": "2026-12-04T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
-  },
-  {
-   "id": "6bb7acef1ca27e96",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Critiche al nuovo Franchi. Il Comune difende i lavori: \"Cittadini sempre coinvolti\"",
-   "summary": "FIRENZE La copertura del Franchi cambia il profilo dello stadio e, inevitabilmente, anche quello degli edifici che gli sorgono intorno. In viale Fanti e nelle strade vicine c’è chi comincia a fare i conti con una visuale ridotta e con meno luce nelle proprie abitazioni. A sollevare il problema è st…",
-   "link": "https://www.lanazione.it/firenze/cronaca/critiche-al-nuovo-franchi-il-1eb4bb9b",
-   "published": "2026-12-04T05:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T08:12"
   },
   {
    "id": "ed9bb88157d7b455",
