@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-27T08:44",
+ "updated": "2026-12-27T15:40",
  "events": [
+  {
+   "id": "2115b70f2718ca9a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Israël : une centaine de personnes arrêtées après de nouvelles émeutes lors d’un nouveau rassemblement contre le gouvernement de Gadi Eisenkot",
+   "summary": "Le troisième samedi consécutif de manifestations, appelées par l’ex-premier ministre Benyamin Nétanyahou, a réuni des milliers de personnes à Tel-Aviv, où des émeutes se sont encore produites.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-une-centaine-de-personnes-arretees-apres-de-nouvelles-emeutes-lors-d-un-nouveau-rassemblement-contre-le-gouvernement-de-gadi-eisenkot_6825877_3210.html",
+   "published": "2026-12-27T13:06",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T15:40",
+   "last_seen": "2026-12-27T15:40"
+  },
   {
    "id": "e64bd82564c73f50",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -35,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T02:08",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "01137ebe75ebb586",
@@ -53,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "e07963d05458f4cd",
@@ -89,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1406,6 +1424,96 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
+   "id": "0d28e5d6ccdecf38",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lite tra giovani in piazza: 23enne accoltellato è gravissimo, la droga possibile movente",
+   "summary": "In provincia di Cremona la sera di Santo Stefano, arrestato uno dei due aggressori",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
+   "published": "2026-12-27T16:35",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T15:40",
+   "last_seen": "2026-12-27T15:40"
+  },
+  {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-27T15:40",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-27T15:40"
+  },
+  {
+   "id": "4dfbd7e058de6bf9",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lite tra giovani in piazza, 23enne accoltellato è gravissimo",
+   "summary": "In provincia di Cremona la sera di Santo Stefano, arrestato uno dei due aggressori",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_768bffb2-72eb-4c3a-8b1a-4357520ff6b4.html",
+   "published": "2026-12-27T13:51",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T15:40",
+   "last_seen": "2026-12-27T15:40"
+  },
+  {
+   "id": "bdaa947c09507694",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Disparition de Luka, 21 ans : \"Les deux enquêtes ne progressent pas\"… le père du jeune homme en colère contre les autorités françaises et allemandes",
+   "summary": "Luka Gaugein, 21 ans, est porté disparu depuis le 12 décembre. L’étudiant alsacien n’a plus donné de nouvelles depuis qu’il a passé la soirée du 11 au 12 dans une discothèque de Kehl, en Allemagne. Sur BFMTV, samedi...",
+   "link": "https://www.midilibre.fr/2026/12/27/disparition-de-luka-21-ans-les-deux-enquetes-ne-progressent-pas-le-pere-du-jeune-homme-en-colere-contre-les-autorites-francaises-et-allemandes-13721428.php",
+   "published": "2026-12-27T12:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-27T15:40",
+   "last_seen": "2026-12-27T15:40"
+  },
+  {
+   "id": "373c3563a24c06cc",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Des faits abjects\" Une statue de la vierge dégradée à La-Seyne-sur-Mer (Var), colère du maire",
+   "summary": "Les visages de la statue de la Vierge et de l’Enfant ont été volontairement arrachés, d'après le maire de La-Seyne-sur-Mer (Var), le 26 décembre.",
+   "link": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/la-seyne-sur-mer/des-faits-abjects-une-statue-de-la-vierge-degradee-a-la-seyne-sur-mer-var-colere-du-maire-2666865?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-27T11:22",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T15:40",
+   "last_seen": "2026-12-27T15:40"
+  },
+  {
    "id": "7a89e239cea971d4",
    "zone": "fr_national",
    "affects": [],
@@ -1421,24 +1529,6 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T08:44"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-27T08:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
    "last_seen": "2026-12-27T08:44"
   },
   {
@@ -1475,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1493,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1511,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "d81b97ef996ac701",
@@ -1655,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "37564620234b1514",
@@ -1691,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1745,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1763,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "50d668cd6266a987",
@@ -1781,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1817,7 +1907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1853,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1979,7 +2069,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2845,7 +2935,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-27T08:44"
+   "last_seen": "2026-12-27T15:40"
   },
   {
    "id": "740133dae7c5622c",
