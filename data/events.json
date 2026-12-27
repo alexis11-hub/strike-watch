@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-26T22:48",
+ "updated": "2026-12-27T02:08",
  "events": [
+  {
+   "id": "f09d3e3b1c9e8281",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Polizia Israele, '29 manifestanti arrestati, 31 agenti feriti'",
+   "summary": "Durante la manifestazione antigovernativa organizzata a Tel Aviv",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/27/polizia-israele-29-manifestanti-arrestati-31-agenti-feriti_a67e1ac3-6036-4feb-a7bd-1fbf2e2e4de5.html",
+   "published": "2026-12-27T00:21",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T02:08",
+   "last_seen": "2026-12-27T02:08"
+  },
   {
    "id": "01137ebe75ebb586",
    "zone": "montpellier",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "e07963d05458f4cd",
@@ -53,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1244,24 +1262,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "9a0df1689d688e28",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Banquet du Canon français à Vannes : les convives ont pu participer sans encombre à l’événement, la manifestation d’opposants s’est dispersée « dans le calme »",
-   "summary": "Le préfet a salué le fait que les organisateurs de la manifestation avaient respecté le caractère uniquement « statique » du rassemblement. Tout en critiquant les « violences » menées par 250 personnes, qui ont, selon lui, procédé à « des jets de pierre, des jets d’excréments et des jets de peintur…",
-   "link": "https://www.lemonde.fr/politique/article/2026/12/05/banquet-du-canon-francais-a-vannes-les-convives-ont-pu-participer-sans-encombre-a-l-evenement-la-manifestation-d-opposants-s-est-dispersee-dans-le-calme_6818585_823448.html",
-   "published": "2026-12-05T19:01",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
    "id": "c4c72e368cc172fc",
    "zone": "firenze",
    "affects": [],
@@ -1370,24 +1370,6 @@
    "last_seen": "2026-12-07T15:54"
   },
   {
-   "id": "96a06699c91ccdbe",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Erika, licenciée après avoir fermé sa bijouterie pendant une manifestation sans l’autorisation de sa hiérarchie",
-   "summary": "Le 31 octobre à Montpellier, Erika, responsable d’une boutique rue de la Loge, ferme par anticipation en raison d’affrontements en marge d’une manifestation. Son employeur lui reproche de ne pas avoir suivi les...",
-   "link": "https://www.midilibre.fr/2026/12/04/erika-licenciee-apres-avoir-ferme-sa-bijouterie-pendant-une-manifestation-sans-lautorisation-de-sa-hierarchie-13680857.php",
-   "published": "2026-12-04T17:43",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
    "id": "ed22caa9e2463c53",
    "zone": "firenze",
    "affects": [],
@@ -1478,22 +1460,40 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "53796f8ccc49e8f9",
-   "zone": "rimini",
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
    "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scuola media devastata la notte di Halloween: stanziati oltre 3.500 euro per la sicurezza",
-   "summary": "Il conto del raid vandalico alla scuola media Pazzini di Villa Verucchio durante la notte di Halloween approda in consiglio comunale. Lunedì in aula è stata discussa e approvata la variazione di bilancio da 3.501 euro per coprire i primi interventi di messa in sicurezza del plesso: la sostituzione…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/scuola-media-devastata-la-notte-d727970c",
-   "published": "2026-12-03T04:52",
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-27T02:08",
    "dates": "",
-   "national": false,
+   "national": true,
    "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-06T00:42"
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-27T02:08"
+  },
+  {
+   "id": "490574e5650d7371",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Israël : heurts entre policiers et manifestants lors d’un nouveau rassemblement à Tel Aviv, contre le gouvernement Eisenkot",
+   "summary": "Plusieurs milliers de personnes ont répondu au nouvel appel à descendre dans la rue lancé par l’ancien premier ministre, Benyamin Nétanyahou. La police a annoncé que 31 de ses agents avaient été blessés et que 29 émeutiers avaient été interpellés, dans la nuit de samedi à dimanche.",
+   "link": "https://www.lemonde.fr/international/article/2026/12/27/israel-heurts-entre-policiers-et-manifestants-lors-d-un-nouveau-rassemblement-a-tel-aviv-contre-le-gouvernement-eisenkot_6825498_3211.html",
+   "published": "2026-12-27T00:45",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T02:08",
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "c13b382068315415",
@@ -1511,25 +1511,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-26T22:48"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-26T22:48",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "b0c2fa297b2dc072",
@@ -1547,7 +1529,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "1e488b3ee9d663b6",
@@ -1565,7 +1547,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "14746a3d65edf922",
@@ -1583,7 +1565,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T19:13",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "f11386d7f8113958",
@@ -1601,7 +1583,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "89c35ae0b23e4500",
@@ -1619,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "37564620234b1514",
@@ -1637,7 +1619,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "2a0b52d24754adec",
@@ -1655,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1673,7 +1655,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "8e697c3face300c9",
@@ -1691,7 +1673,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "15ddf512375a6b5e",
@@ -1709,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1727,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "50d668cd6266a987",
@@ -1745,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1781,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "2bdff9b91b3639cd",
@@ -1817,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -1907,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "bf6cc53496035a3a",
@@ -1943,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "531d1c4bda62244c",
@@ -1979,7 +1961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "3a779e66bd7e2f43",
@@ -1997,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "2dbcd135adf69724",
@@ -2015,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "b7f5bc739e4184f7",
@@ -2033,7 +2015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "469434f41ab124b9",
@@ -2051,7 +2033,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "d6cc85926bf5b057",
@@ -2071,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "2a1d3cfc4c5b47bd",
@@ -2089,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "cc91b57a61ab0a9b",
@@ -2809,7 +2791,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-26T22:48"
+   "last_seen": "2026-12-27T02:08"
   },
   {
    "id": "740133dae7c5622c",
@@ -7582,24 +7564,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "4e18554ca1134b26",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Le coup d'envoi de Manchester United-Coventry retardé à cause d'une manifestation de supporters ayant bloqué la route du bus mancunien",
-   "summary": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
-   "link": "https://www.franceinfo.fr/sports/foot/manchester-united/le-coup-d-envoi-de-manchester-united-coventry-reporte-apres-une-manifestation-de-supporters-ayant-bloque-la-route-du-bus-mancunien_8316249.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-05T15:24",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
    "id": "b89848d51a1b4dc0",
    "zone": "montpellier",
    "affects": [],
@@ -8032,24 +7996,6 @@
    "last_seen": "2026-12-06T08:12"
   },
   {
-   "id": "8e80b366de3624ed",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "San Lorenzo 220 controlli e sanzioni per 40.000 euro",
-   "summary": "Oltre 220 controlli e più di settanta violazioni rilevate. E un banco abusivo per il quale è scattato il sequestro. È il bilancio dei servizi mirati effettuati dalla polizia municipale in San Lorenzo da inizio anno. Gli agenti hanno eseguito 223 verifiche sui posteggi riservati ai banchi, con una i…",
-   "link": "https://www.lanazione.it/firenze/cronaca/san-lorenzo-220-controlli-e-82b00685",
-   "published": "2026-12-04T05:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
    "id": "ed9bb88157d7b455",
    "zone": "rimini",
    "affects": [],
@@ -8068,60 +8014,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "9add25befc2b7283",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Una fondazione in nome di Lorena . E la \"sua\" palestra si mobilita : \"Una panchina per ricordarla\"",
-   "summary": "firenze Una mobilitazione per Lorena Isceri organizzata dalla palestra, la ZeroUno di via Caboto, che la donna amava frequentare e dove aveva tante amiche. E’ quella che è in programma domenica 13 dicembre quando sarà inaugurata una panchina rossa , nel parcheggio della palestra, dedicata a Lorena.…",
-   "link": "https://www.lanazione.it/firenze/cronaca/una-fondazione-in-nome-di-5ad5230c",
-   "published": "2026-12-04T05:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
-   "id": "1531ced350e99b65",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Almax, spunta un acquirente. Colpo di scena in Regione. I sindacati: \"Siamo pessimisti\"",
-   "summary": "Vertenza Almax , spunta un possibile acquirente. I sindacati: \"Non siamo ottimisti\", nove giorni per verificare. Il colpo di scena è arrivato durante l’ultimo tavolo di crisi nel palazzo della Regione in piazza del Duomo a Firenze. La proprietà ha annunciato di avere un imprenditore interessato a r…",
-   "link": "https://www.lanazione.it/firenze/cronaca/almax-spunta-un-acquirente-colpo-7f89b547",
-   "published": "2026-12-04T05:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
-   "id": "6a4e9542ceb12f3a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Strade più illuminate e più sicure. Sostituiti oltre 2mila lampioni",
-   "summary": "GREVE IN CHIANTI Più visibilità nelle ore serali, attraversamenti sicuri e un taglio ai consumi energetici. Giunge alle battute finali il piano comunale per la sicurezza stradale a Greve in Chianti, che porta su tutto il territorio una ventina di nuovi attraversamenti pedonali illuminati da proiett…",
-   "link": "https://www.lanazione.it/firenze/cronaca/strade-piu-illuminate-e-piu-2d2b2357",
-   "published": "2026-12-04T04:39",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T00:42"
-  },
-  {
    "id": "a8cc8ebce92fe501",
    "zone": "rimini",
    "affects": [],
@@ -8138,24 +8030,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-06T23:18"
-  },
-  {
-   "id": "0dc4a0a3c36921ad",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Espone foto di Mussolini nella sua vetrina : \"Non sono nostalgico: se dà fastidio la tolgo\"",
-   "summary": "Impossibile non notarla... Tra i gomitoli e i tessuti, i guanti e le sciarpe, ecco spuntare in vetrina una foto di Mussolini. L’immagine è in vendita, come tutto il resto: costa 5 euro. E scoppia la bufera su Gori filati, storico negozio di filati di Paolo Benito Gori in piazza Mazzini. \"Decisament…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/espone-foto-di-mussolini-nella-196d401f",
-   "published": "2026-12-03T05:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-03T20:14",
-   "last_seen": "2026-12-06T00:42"
   },
   {
    "id": "59baa49cd34d5a5a",
