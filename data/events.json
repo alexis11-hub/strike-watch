@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:40",
+ "updated": "2026-12-27T20:00",
  "events": [
   {
    "id": "2115b70f2718ca9a",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -53,7 +53,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T02:08",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "01137ebe75ebb586",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "e07963d05458f4cd",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1262,24 +1262,6 @@
    "last_seen": "2026-12-09T01:42"
   },
   {
-   "id": "d3f37dc8a4ef1ca6",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Inchiesta Marche, i manifestanti lanciano finte banconote da 500 euro con il volto di Castelli (Fdi) – il video",
-   "summary": "Finte banconote da 500 euro con il volto di Guido Castelli, senatore di Fratelli d’Italia e commissario straordinario alla ricostruzione post sisma , lanciate contro gli agenti di polizia. È accaduto giovedì 3 dicembre a Civitanova Marche, dove oltre 500 manifestanti si sono radunati davanti al Tea…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/06/inchiesta-marche-castelli-banconote-notizie/8594588/",
-   "published": "2026-12-06T13:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
    "id": "c4c72e368cc172fc",
    "zone": "firenze",
    "affects": [],
@@ -1316,24 +1298,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "fe8774ef0c40013a",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Banquet du Canon français à Vannes : 650 policiers mobilisés et déjà plusieurs interpellations… Va-t-on assister à de nouvelles scènes de violence ce samedi ?",
-   "summary": "Un important dispositif de sécurité est déployé ce samedi 5 décembre à Vannes pour un banquet du Canon français, où quelque 3 000 convives sont attendus. Un rassemblement d’opposants est prévu, une semaine après les...",
-   "link": "https://www.midilibre.fr/2026/12/05/banquet-du-canon-francais-a-vannes-jusqua-3-000-opposants-attendus-et-650-policiers-mobilises-va-t-on-assister-a-de-nouvelles-violences-ce-samedi-13687800.php",
-   "published": "2026-12-05T11:09",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
    "id": "bcaa9335e4e2d7a9",
    "zone": "firenze",
    "affects": [],
@@ -1350,24 +1314,6 @@
    "soon": false,
    "first_seen": "2026-12-05T10:10",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "aa2c9af2c98d4079",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "high",
-   "title": "Sciopero generale, a Milano chiudono le linee M1, M2 e M3",
-   "summary": "Atm, restano aperte M4 ed M5",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/sciopero-generale-a-milano-chiudono-le-linee-m1-m2-e-m3_4c55fefd-37eb-4afe-947c-225374e72df7.html",
-   "published": "2026-12-04T21:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T17:08"
   },
   {
    "id": "196ca138cd931cb5",
@@ -1424,6 +1370,60 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
+   "id": "67fdb5069edb8709",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Corteo a Milano a un anno dall'arresto di Hannoun, c'è anche Siher",
+   "summary": "'Incarcerati ingiustamente. Non li lasceremo da soli e continueremo la loro battaglia'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/corteo-a-milano-a-un-anno-dallarresto-di-hannoun-ce-anche-siher_b33b75b0-4f51-4f72-a909-2c1c887b0797.html",
+   "published": "2026-12-27T20:10",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T20:00",
+   "last_seen": "2026-12-27T20:00"
+  },
+  {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-27T20:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-27T20:00"
+  },
+  {
+   "id": "f8aeca16740a508a",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lite in piazza fra giovani per la droga, gravissimo un 23enne",
+   "summary": "L'episodio nel cremonese. 15enne accoltellato a Forlì vicino alla pista di pattinaggio",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/27/lite-tra-giovani-in-piazza-23enne-accoltellato-e-gravissimo_49d4ded5-6fce-4883-8af9-f7425f97c8e1.html",
+   "published": "2026-12-27T18:36",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-27T20:00",
+   "last_seen": "2026-12-27T20:00"
+  },
+  {
    "id": "0d28e5d6ccdecf38",
    "zone": "it_national",
    "affects": [],
@@ -1442,24 +1442,6 @@
    "last_seen": "2026-12-27T15:40"
   },
   {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-27T15:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-27T15:40"
-  },
-  {
    "id": "4dfbd7e058de6bf9",
    "zone": "it_national",
    "affects": [],
@@ -1475,7 +1457,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "bdaa947c09507694",
@@ -1493,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "373c3563a24c06cc",
@@ -1511,7 +1493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "7a89e239cea971d4",
@@ -1565,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1583,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1601,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "d81b97ef996ac701",
@@ -1745,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "37564620234b1514",
@@ -1781,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1835,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1853,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "50d668cd6266a987",
@@ -1871,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1943,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -2069,7 +2051,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2935,7 +2917,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-27T15:40"
+   "last_seen": "2026-12-27T20:00"
   },
   {
    "id": "740133dae7c5622c",
@@ -7384,24 +7366,6 @@
    "last_seen": "2026-12-08T15:58"
   },
   {
-   "id": "9931ed4f4d41eb9a",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Dans les ports français, la grève des remorqueurs contre l’ouverture à la concurrence bloque le trafic de « pétroliers, chimiquiers et grands porte-conteneurs »",
-   "summary": "La Commission européenne demande à la France, à l’Italie et à l’Espagne de se mettre en conformité avec la législation européenne, en mettant fin à l’obligation de battre pavillon national pour les navires de remorquage.",
-   "link": "https://www.lemonde.fr/economie/article/2026/12/06/dans-les-ports-francais-la-greve-des-remorqueurs-contre-l-ouverture-a-la-concurrence-bloque-le-trafic-de-petroliers-chimiquiers-et-grands-porte-conteneurs_6818825_3234.html",
-   "published": "2026-12-06T16:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
    "id": "cfc85ef7641d1814",
    "zone": "fr_national",
    "affects": [],
@@ -7636,42 +7600,6 @@
    "last_seen": "2026-12-08T04:44"
   },
   {
-   "id": "4a19fb3d58dc5b41",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lycée Jean-Monnet à Montpellier : retour en distanciel dès le 7 décembre après de nouveaux blocages et incidents",
-   "summary": "Après de nouveaux blocages et des incidents, le lycée Jean-Monnet est le dernier établissement montpelliérain encore perturbé. Les cours repasseront en distanciel dès ce lundi 7 décembre, selon les informations de la...",
-   "link": "https://www.midilibre.fr/2026/12/05/lycee-jean-monnet-a-montpellier-retour-en-distanciel-des-le-7-decembre-apres-de-nouveaux-blocages-et-incidents-13686952.php",
-   "published": "2026-12-05T12:18",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
-   "id": "2399da7e9c34fd75",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Louane dans la fausse playlist de Jordan Bardella : la chanteuse en profite pour tacler le président du Rassemblement national",
-   "summary": "Louane a réagi vendredi 4 décembre à une fausse playlist Spotify de Jordan Bardella publiée par Quotidien, qui inclut une de ses chansons. La chanteuse en a profité pour critiquer le président du Rassemblement...",
-   "link": "https://www.midilibre.fr/2026/12/05/louane-dans-la-fausse-playlist-de-jordan-bardella-la-chanteuse-en-profite-pour-tacler-le-president-du-rassemblement-national-13687920.php",
-   "published": "2026-12-05T12:10",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
    "id": "ecf47c022985673c",
    "zone": "firenze",
    "affects": [],
@@ -7760,42 +7688,6 @@
    "soon": false,
    "first_seen": "2026-12-05T01:57",
    "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "bf65ebb65c236399",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Trenord, in circolazione poco meno del 40% dei treni durante lo sciopero",
-   "summary": "Rilevamento effettuato alle 17, prima delle corse garantite serali",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/trenord-in-circolazione-poco-meno-del-40-dei-treni-durante-lo-sciopero_c02b09af-d5cc-4be6-9a03-1271bdf95087.html",
-   "published": "2026-12-04T21:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T17:08"
-  },
-  {
-   "id": "912de8e9fa0614cc",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Acceso l'Albero del Dono, l'abete di 26 m in piazza Duomo a Milano",
-   "summary": "Piazza gremita di cittadini e turisti nonostante le polemiche dei giorni scorsi",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/04/acceso-lalbero-del-dono-in-piazza-duomo-a-milano_ea290c67-12d9-492d-8932-67fb8e48d27c.html",
-   "published": "2026-12-04T17:44",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T17:08"
   },
   {
    "id": "a96909fbd3c197b3",
