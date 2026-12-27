@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:00",
+ "updated": "2026-12-27T23:46",
  "events": [
   {
    "id": "2115b70f2718ca9a",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "e07963d05458f4cd",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "93175ba484d51b2e",
@@ -1370,6 +1370,24 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-27T23:46",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-27T23:46"
+  },
+  {
    "id": "67fdb5069edb8709",
    "zone": "milano",
    "affects": [],
@@ -1385,25 +1403,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-27T20:00"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-27T20:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1421,7 +1421,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -1475,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "373c3563a24c06cc",
@@ -1493,7 +1493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "7a89e239cea971d4",
@@ -1547,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1565,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1583,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "d81b97ef996ac701",
@@ -1727,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "37564620234b1514",
@@ -1763,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1817,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1835,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "50d668cd6266a987",
@@ -1853,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1925,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -2051,7 +2051,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2917,7 +2917,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-27T20:00"
+   "last_seen": "2026-12-27T23:46"
   },
   {
    "id": "740133dae7c5622c",
@@ -7744,24 +7744,6 @@
    "last_seen": "2026-12-07T04:23"
   },
   {
-   "id": "704e133875ca65f2",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo degli studenti, carica delle forze dell’ordine a Firenze e momenti di tensione. Arrestato un 20enne",
-   "summary": "Firenze, 4 dicembre 2026 – Momenti di tensione questa mattina nel centro storico di Firenze, in occasione della manifestazione studentesca contro il caro vita e il riarmo. Le forze dell’ordine hanno effettuato una carica di alleggerimento in piazza San Firenze. PRESSPHOTO Firenze, corteo studenti R…",
-   "link": "https://www.lanazione.it/firenze/cronaca/corteo-studenti-tensione-carica-polizia-ozn970vw",
-   "published": "2026-12-04T12:15",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-06T23:18"
-  },
-  {
    "id": "86ecbbcb71dadd56",
    "zone": "rimini",
    "affects": [],
@@ -7796,24 +7778,6 @@
    "soon": false,
    "first_seen": "2026-12-04T10:16",
    "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "a8cc8ebce92fe501",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Rifiuti, caos nella raccolta: \"Chi risponde?\"",
-   "summary": "Tre giorni di telefonate, la plastica da ritirare e un servizio di raccolta dei rifiuti del quale non si riesce a individuare nemmeno un referente. A denunciare il disservizio è il titolare del Charles, un hotel residence di Rimini, aperto tutto l’anno, che ha affidato a una lettera la propria prot…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/rifiuti-caos-nella-raccolta-chi-d75c20a0",
-   "published": "2026-12-04T04:20",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-06T23:18"
   },
   {
    "id": "59baa49cd34d5a5a",
