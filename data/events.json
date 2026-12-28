@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:58",
+ "updated": "2026-12-28T23:13",
  "events": [
   {
    "id": "1eace60579e9b245",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -1280,42 +1280,6 @@
    "last_seen": "2026-12-09T01:42"
   },
   {
-   "id": "c4c72e368cc172fc",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Firenze, 200 in piazza per l'arresto del 20enne. Il provvedimento era scattato in base alle nuove norme sulla sicurezza nei cortei",
-   "summary": "Firenze, 5 dicembre 2026 – Circa 200 manifestanti stanno sfilando da piazza Santissima Annunziata al mercato di Sant'Ambrogio a Firenze in segno di protesta dopo l'arresto, ieri, di un ragazzo di 20 anni, durante gli scontri avvenuti al corteo studentesco. I manifestanti, che protestano contro le d…",
-   "link": "https://www.lanazione.it/firenze/cronaca/firenze-200-in-piazza-per-larresto-del-20enne-il-provvedimento-era-scattato-in-base-alle-nuove-norme-sulla-sicurezza-nei-cortei-shfd4tr2",
-   "published": "2026-12-05T15:36",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "196ca138cd931cb5",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Studenti in corteo a Firenze, arrestato un ventenne",
-   "summary": "La manifestazione vicino alla questura. Cariche delle forze dell'ordine",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/studenti-in-corteo-a-firenze-arrestato-un-ventenne_8d838d75-8625-4f9b-acc2-7f6486a60bbd.html",
-   "published": "2026-12-04T18:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1326,12 +1290,174 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-28T12:58",
+   "published": "2026-12-28T23:12",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "c1ae90159ffd42b4",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"L'impérialisme ne passera pas\" : de nombreux rassemblements organisés à La Havane et en Europe pour dénoncer les frappes américaines sur Cuba",
+   "summary": "A Paris, quelques centaines de personnes se sont rassemblées place de la République, à l'appel du Parti communiste et de La France insoumise en soutien à la \"résistance\" cubaine.",
+   "link": "https://www.franceinfo.fr/monde/cuba/frappes-americaines-sur-cuba/l-imperialisme-ne-passera-pas-de-nombreux-rassemblements-organises-a-la-havane-et-en-europe-pour-denoncer-les-frappes-americaines-sur-cuba_8347601.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-28T21:25",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "3f049d3281ccb7f0",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_top",
+   "source": "ANSA 头条",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Al presidio per Cuba a Firenze contestata la delegazione del Pd",
+   "summary": "Tensioni con alcuni manifestanti sotto il consolato Usa, 'Servi della Nato'",
+   "link": "https://www.ansa.it/sito/notizie/topnews/2026/12/28/al-presidio-per-cuba-a-firenze-contestata-la-delegazione-del-pd_f1556f76-dc3c-4d4d-bad7-a73b1b5621f9.html",
+   "published": "2026-12-28T19:58",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "1048430732da2cf7",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Servi degli Usa, via da qui”: spintoni tra centri sociali e Pd alla manifestazione per Cuba di Firenze",
+   "summary": "Firenze, 28 dicembre 2026 – Momenti di tensione, con anche qualche spintone, durante la manifestazione contro l’attacco statunitense a Cuba. Il presidio di Firenze, in lungarno Vespucci, a pochi passi dal consolato americano, ha visto a un certo punto fronteggiarsi i centri sociali e una delegazion…",
+   "link": "https://www.lanazione.it/firenze/politica/manifestazione-cuba-pd-centri-sociali-lite-lk3rfc5i",
+   "published": "2026-12-28T19:29",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "5c639e27c9f39f05",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Milano corteo per Cuba 'contro l'imperialismo Usa'",
+   "summary": "Manifestanti partiti dal presidio vicino al consolato americano",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/28/a-milano-corteo-per-cuba-contro-limperialismo-usa_50b67da6-6628-44b0-a94f-bdcf71aaa820.html",
+   "published": "2026-12-28T19:21",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "1d3f2c0931120457",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "In centinaia a Torino in piazza per Cuba, 'governo italiano condanni attacco'",
+   "summary": "Due cubani contestano i partecipanti, 'nell'isola c'è una dittatura'",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/28/in-centinaia-a-torino-in-piazza-per-cuba-governo-italiano-condanni-attacco_a8acd60f-daee-442a-8a60-707d7d832103.html",
+   "published": "2026-12-28T18:12",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "e096cbe1f617206f",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Giù le mani da Cuba, l’unico pericolo è Trump”: presidio sotto il consolato Usa a Milano",
+   "summary": "Manifestanti in piazza a Milano, davanti al consolato degli Stati Uniti, per un sit-in di solidarietà con Cuba dopo l’attacco all’isola. Tra la folla sventolano bandiere cubane, vessilli con il volto di Che Guevara e bandiere di partiti e organizzazioni sindacali. “Giù le mani da Cuba” e “Trump l’u…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/28/presidio-cuba-milano-consolato-usa-notizie/8614781/",
+   "published": "2026-12-28T17:22",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "fd94d462e5eab096",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Frappes américaines contre Cuba : des appels à se rassembler dans l'Hérault",
+   "summary": "Au lendemain des frappes militaires américaines contre le port de La Havane, à Cuba, le parti communiste français et la France insoumise appellent à des rassemblements un peu partout en France. Trois sont prévus lundi 28 décembre dans l'Hérault.",
+   "link": "https://www.ici.fr/occitanie/herault-34/frappes-americaines-a-cuba-des-appels-a-se-rassembler-dans-l-herault-7825714?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-28T16:42",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "b2e26ee1a79920f3",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_tos",
+   "source": "ANSA 托斯卡纳",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Appalti Unicoop, protesta davanti a Regione Toscana 'stop sfruttamento'",
+   "summary": "Lavoratori della cooperativa Cft: 'Non siamo schiavi, la politica ci ascolti'",
+   "link": "https://www.ansa.it/toscana/notizie/2026/12/28/appalti-unicoop-protesta-davanti-a-regione-toscana-stop-sfruttamento_8bb65471-19ac-4806-a265-e445e4e5cd71.html",
+   "published": "2026-12-28T16:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
+  },
+  {
+   "id": "01a0b45975c08878",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Parc Montcalm : quel sera l’avenir de l’ancien mess des officiers de l’EAI, vestige de l’histoire militaire de ce quartier de Montpellier ?",
+   "summary": "La ville de Montpellier et l’aménageur Altémed lancent un appel à manifestation d’intérêt pour réinventer l’ancien mess des officiers de l’École d’application de l’infanterie. Ce bâtiment de 6 359 m², situé près du...",
+   "link": "https://www.midilibre.fr/2026/12/28/parc-montcalm-quel-sera-lavenir-de-lancien-mess-des-officiers-de-leai-vestige-de-lhistoire-militaire-de-ce-quartier-de-montpellier-13720660.php",
+   "published": "2026-12-28T11:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T23:12",
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "0cb6008f47e99097",
@@ -1349,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "664f7f7665be4351",
@@ -1367,7 +1493,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -1385,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "c637464f8df894f3",
@@ -1439,7 +1565,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1457,7 +1583,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -1511,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "373c3563a24c06cc",
@@ -1583,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1601,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1619,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "d81b97ef996ac701",
@@ -1799,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1853,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1871,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "50d668cd6266a987",
@@ -1961,7 +2087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -2087,7 +2213,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2953,7 +3079,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-28T12:58"
+   "last_seen": "2026-12-28T23:12"
   },
   {
    "id": "740133dae7c5622c",
@@ -7114,24 +7240,6 @@
    "last_seen": "2026-12-08T04:44"
   },
   {
-   "id": "a46cd479aa70071b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "EN DIRECT Mobilisation de la jeunesse : Parcoursup, places dans le supérieur, pression sur les jeunes… les annonces du gouvernement",
-   "summary": "Le Premier ministre Sébastien Lecornu va dévoiler, ce lundi 7 décembre, des mesures à destination de la jeunesse. Ces mesures devront être intégrées au projet de loi de finances 2027, en cours d’examen au Parlement....",
-   "link": "https://www.midilibre.fr/2026/12/07/en-direct-mobilisation-de-la-jeunesse-sebastien-lecornu-va-repondre-aux-lyceens-et-aux-etudiants-suivez-les-annonces-du-premier-ministre-13690824.php",
-   "published": "2026-12-07T16:48",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
    "id": "f1dea56b64972fe8",
    "zone": "fr_national",
    "affects": [],
@@ -7148,60 +7256,6 @@
    "soon": false,
    "first_seen": "2026-12-08T04:44",
    "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "02b13c858fa2b6ea",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation des lycéens et étudiants : Sébastien Lecornu annonce 30 000 nouvelles places et 100 000 boursiers supplémentaires dans le supérieur dès l'année pr…",
-   "summary": "Le gouvernement a détaillé plusieurs nouvelles mesures pour répondre à la mobilisation dans les lycées et les universités.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-07T16:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "29f99a95abc8d036",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève des cliniques privées : \"Moins de 2000 euros par mois avec 38 ans d’ancienneté… On est à la fin d’un système\"",
-   "summary": "Quatre syndicats appellent à la mobilisation dans les cliniques et Ehpad privés, ce lundi 7 décembre, pour réclamer des hausses de salaires. Plus d’une centaine de salariés de la clinique Saint-Jean, à Saint-Jean-de...",
-   "link": "https://www.midilibre.fr/2026/12/07/greve-des-cliniques-privees-moins-de-2000-euros-par-mois-avec-38-ans-danciennete-on-est-a-la-fin-dun-systeme-13690447.php",
-   "published": "2026-12-07T15:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "52510ca0f3bde13d",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sit in non preavvisato, sanzione prevista dal decreto sicurezza a consigliera Fvg",
-   "summary": "Primo caso in Italia; prevista una multa da mille a 10mila euro",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/sit-in-non-preavvisato-sanzione-prevista-dal-decreto-sicurezza-a-consigliera-fvg_969292da-6ba2-49fb-955f-cdcd1b627390.html",
-   "published": "2026-12-07T14:02",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
   },
   {
    "id": "19588913062321cc",
@@ -7274,24 +7328,6 @@
    "soon": false,
    "first_seen": "2026-12-08T04:44",
    "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "085ac744c5405621",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Avant les nouvelles annonces de Sébastien Lecornu, qu'ont obtenu les lycéens depuis le début de leur mobilisation ?",
-   "summary": "Le gouvernement avait déjà présenté, le 26 octobre, une première série de mesures, promettant la fin de Parcoursup dès 2028 et la création de 15 000 places dans l'enseignement supérieur. Sans pleinement convaincre les syndicats lycéens et étudiants, ni faire cesser la mobilisation.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/avant-les-nouvelles-annonces-de-sebastien-lecornu-qu-ont-obtenu-les-lyceens-depuis-le-debut-de-leur-mobilisation_8316315.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-07T05:58",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-07T15:54"
   },
   {
    "id": "0640d1ca0c45f1ec",
@@ -7492,24 +7528,6 @@
    "last_seen": "2026-12-08T15:58"
   },
   {
-   "id": "40ca509d314c3ee4",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_tos",
-   "source": "ANSA 托斯卡纳",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestante arrestato a Firenze, corteo di protesta sfila in centro",
-   "summary": "In 200 da piazza Santissima Annunziata al mercato di Sant'Ambrogio",
-   "link": "https://www.ansa.it/toscana/notizie/2026/12/05/manifestante-arrestato-a-firenze-corteo-di-protesta-sfila-in-centro_7d88ffae-350e-4465-90a6-d7154bb27824.html",
-   "published": "2026-12-05T16:09",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
    "id": "ad64c54f0759ae12",
    "zone": "it_national",
    "affects": [],
@@ -7526,96 +7544,6 @@
    "soon": false,
    "first_seen": "2026-12-06T00:42",
    "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "ecf47c022985673c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il grido d’amore per le Civette: \"La Rsa pubblica resti aperta . Le persone non sono numeri\"",
-   "summary": "Una fiaccolata per difendere il futuro dell’Rsa pubblica Le Civette , la cui apertura al momento è garantita solo fino al 30 giugno 2027. Circa duecento persone, tra lavoratori, familiari, cittadini e sindacati, hanno sfilato ieri pomeriggio con torce, tamburi, bandiere e cartelloni attraversando i…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-grido-damore-per-e59670f3",
-   "published": "2026-12-05T06:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "1588b8fd57b1148c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Accoltella due militari. Portato a Sollicciano. Carabinieri dimessi",
-   "summary": "\"Ci sono porte che sono fatte per accogliere e questo vale in particolar modo per quelle delle stazioni dei carabinieri: da sempre presidio di vicinanza e punto di riferimento per i cittadini, ogni giorno. Essere al servizio dei cittadini significa esserci sempre, anche quando le circostanze sono d…",
-   "link": "https://www.lanazione.it/firenze/cronaca/accoltella-due-militari-portato-a-f89a65f0",
-   "published": "2026-12-05T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "f2ffaae4f97a3faf",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Svolta per via Salvagnoli: \"Oltre 30 nuove residenze\". E si ristrutturano gli alloggi Erp",
-   "summary": "FIRENZE \"Sblocchiamo una trasformazione urbanistica con cui un edificio storico della nostra città tornerà alla vita, e che al tempo stesso libererà risorse preziose a beneficio della città e per la tutela del suo patrimonio storico e architettonico\". Canta vittoria l’assessora all’Urbanistica Cate…",
-   "link": "https://www.lanazione.it/firenze/cronaca/alloggi-erp-in-area-unesco-0e77434d",
-   "published": "2026-12-05T05:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "f8a9a873d9b1e423",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Anche Gavinana in ansia. Intrusioni dal giardino e serrature forzate",
-   "summary": "FIRENZE Non solo le ville sulle colline. L’allarme furti si estende anche al cuore di Gavinana. Tra via Bartolomeo Scala e via di Ripoli i residenti segnalano furti e tentativi di effrazione, con serrature forzate. In via Bartolomeo Scala, secondo le testimonianze raccolte, i ladri sono entrati in…",
-   "link": "https://www.lanazione.it/firenze/cronaca/anche-gavinana-in-ansia-intrusioni-1af806dc",
-   "published": "2026-12-05T05:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-07T15:54"
-  },
-  {
-   "id": "52f418739e3ad7e8",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Elisa e Claudio lasciano il Piemonte per Bellaria e fanno rinascere il bar che fu della Carrà: “Un sogno che si realizza”",
-   "summary": "Bellaria di Rimini, 5 dicembre 2026 – Sognavano Bellaria dal 1996. Per trent’anni Elisa Morlino e Claudio Tronnolone, originari di Torino, hanno scelto la città come tappa inamovibile delle loro vacanze estive . Ora non solo ci abitano – dallo scorso settembre – ma sono anche pronti a far rinascere…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/elisa-claudio-bellaria-bar-carra-ul99zt5h",
-   "published": "2026-12-05T01:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T01:57",
-   "last_seen": "2026-12-07T15:54"
   },
   {
    "id": "a96909fbd3c197b3",
