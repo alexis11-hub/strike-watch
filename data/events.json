@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-28T04:00",
+ "updated": "2026-12-28T12:58",
  "events": [
+  {
+   "id": "1eace60579e9b245",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "high",
+   "title": "\"Faire tomber ce gouvernement de gauchistes maudits\" : en Israël, des scènes de chaos à Tel-Aviv lors de nouvelles manifestations de partisans de Benyamin Néta…",
+   "summary": "En Israël, de nouvelles manifestations ont tourné à l'émeute, samedi 26 décembre. Les partisans les plus radicaux de Benyamin Nétanyahou s'en sont pris aux policiers, mais aussi à des journalistes. Des scènes d'une rare violence, attisées par les déclarations de l'ancien Premier ministre.",
+   "link": "https://www.franceinfo.fr/monde/israel/manifestations-de-partisans-de-benyamin-netanyahou-de-nouvelles-scenes-de-chaos-a-tel-aviv_8346365.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-28T12:11",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
+  },
   {
    "id": "2115b70f2718ca9a",
    "zone": "fr_national",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -71,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T22:48",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "e07963d05458f4cd",
@@ -1280,42 +1298,6 @@
    "last_seen": "2026-12-07T15:54"
   },
   {
-   "id": "ef404bfa9b0ace9f",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Canon français à Vannes : des affrontements violents entre manifestants et policiers, tandis que le banquet a commencé",
-   "summary": "À Vannes, les forces de l’ordre ont utilisé samedi un canon à eau et des grenades lacrymogènes face aux opposants au banquet du Canon français. Quelque 650 policiers et gendarmes sont mobilisés, une semaine après les...",
-   "link": "https://www.midilibre.fr/2026/12/05/canon-francais-a-vannes-des-affrontements-violents-entre-manifestants-et-policiers-tandis-que-le-banquet-a-commence-13687955.php",
-   "published": "2026-12-05T12:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "bcaa9335e4e2d7a9",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Il corteo vuole sfondare. Cariche sui manifestanti. Arrestato uno studente",
-   "summary": "firenze Il corteo degenera in tafferugli e finisce con un arresto per violenza organizzata in occasione di manifestazioni , norma introdotta dall’ultimo pacchetto sicurezza, e resistenza a pubblico ufficiale. Sono partiti in 300 ieri mattina da piazza Santissima Annunziata, a Firenze, per manifesta…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-corteo-vuole-sfondare-cariche-cba308c2",
-   "published": "2026-12-05T04:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T10:10",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
    "id": "196ca138cd931cb5",
    "zone": "firenze",
    "affects": [],
@@ -1334,42 +1316,6 @@
    "last_seen": "2026-12-07T15:54"
   },
   {
-   "id": "ed22caa9e2463c53",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scontri al corteo, giovane arrestato con le nuove norme del pacchetto sicurezza. E i compagni si barricano fuori dalla Questura",
-   "summary": "Firenze, 4 dicembre 2026 – Scattano a Firenze le nuove norme del pacchetto sicurezza . Un ventenne è stato arrestato in seguito alle tensioni tra manifestanti e forze dell’ordine durante il corteo promosso dagli Studenti autorganizzati Firenze (Saf) e dai collettivi delle scuole cittadine contro il…",
-   "link": "https://www.lanazione.it/firenze/cronaca/scontri-corteo-arresto-pacchetto-sicurezza-fx64svqf",
-   "published": "2026-12-04T17:39",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "7c0b1f4047ec6f50",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Gattino seviziato nel Napoletano, in piazza per no alla violenza sugli animali",
-   "summary": "Iniziativa promossa col deputato di Avs Borrelli dopo il video choc virale sul web",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/gattino-seviziato-nel-napoletano-in-piazza-per-no-alla-violenza-sugli-animali_76dc53de-7719-434f-a035-c1bd1d03c659.html",
-   "published": "2026-12-04T17:07",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1380,12 +1326,102 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-28T04:00",
+   "published": "2026-12-28T12:58",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
+  },
+  {
+   "id": "0cb6008f47e99097",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Giù le mani da Cuba”, presidi in tutta la Toscana. A Firenze manifestazione davanti al consolato Usa. La solidarietà di Giani",
+   "summary": "Firenze, 28 dicembre 2026 – Mobilitazione a Firenze in difesa di Cuba dopo l’annuncio dell’attacco del presidente degli Stati Uniti Donald Trump. \"Giù le mani da Cuba”, è questo lo slogan del presidio in programma oggi, lunedì 28 dicembre, a Firenze alle 17 nei pressi del Consolato degli Stati Unit…",
+   "link": "https://www.lanazione.it/firenze/cronaca/giu-le-mani-da-cuba-il-presidio-a-firenze-yybep1d1",
+   "published": "2026-12-28T10:29",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
+  },
+  {
+   "id": "664f7f7665be4351",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "libertas",
+   "source": "Libertas.sm",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fellini, ritrovata una versione inedita del finale di 8½: anteprima al Fellini Museum",
+   "summary": "RIMINI – Una versione precedente e finora poco conosciuta della celebre sfilata circense che conclude “8½” (1963) di Federico Fellini L'articolo Fellini, ritrovata una versione inedita del finale di 8½: anteprima al Fellini Museum proviene da libertas .",
+   "link": "https://www.libertas.sm/fellini-ritrovata-una-versione-inedita-del-finale-di-8%c2%bd-anteprima-al-fellini-museum/",
+   "published": "2026-12-28T09:47",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
+  },
+  {
+   "id": "e61a8f57be9eb9ed",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fine anno amara per i dipendenti di una tipografia. “Azienda in liquidazione, rischiano tutti il licenziamento”",
+   "summary": "Calenzano (Firenze), 28 dicembre 2026 – “Diciassette posti di lavoro a rischio alla Tipografia La Marina di Calenzano , dove si prospetta la liquidazione della società e la conseguente cessazione dei rapporti di lavoro per tutti i dipendenti. Dal 31 dicembre i lavoratori potrebbero ritrovarsi senza…",
+   "link": "https://www.lanazione.it/firenze/cronaca/fine-anno-amara-per-i-dipendenti-di-una-tipografia-azienda-in-liquidazione-rischiano-tutti-il-licenziamento-g6emt3jm",
+   "published": "2026-12-28T09:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
+  },
+  {
+   "id": "c637464f8df894f3",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"En colère et tristes\" : le BHV, emblématique grand magasin parisien, a fermé ses portes",
+   "summary": "Le Bazar de l'Hôtel de Ville (BHV), emblématique grand magasin parisien du quartier du Marais, a fermé définitivement ses portes dimanche, deux heures plus tôt que prévu, dans une atmosphère de désolation. Les employés ont exprimé leur colère et leur écœurement, les clients leur tristesse.",
+   "link": "https://www.ici.fr/ile-de-france/paris-75/paris/en-colere-et-tristes-le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-6145230?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-28T08:57",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
+  },
+  {
+   "id": "09900ca3d2970bea",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Dix ans après l’onde de choc des vidéos tournées en abattoirs par L214 : « On avait une mobilisation exceptionnelle, mais, une fois l’émotion publique retombée…",
+   "summary": "En 2015 et 2016, une série d’enquêtes de l’association a conduit à une rare mobilisation politique sur les conditions d’abattage des animaux. Si la vidéosurveillance se déploie davantage, la volonté d’imposer la transparence s’est étiolée.",
+   "link": "https://www.lemonde.fr/planete/article/2026/12/28/dix-ans-apres-l-onde-de-choc-des-videos-tournees-en-abattoirs-par-l214-on-avait-une-mobilisation-exceptionnelle-mais-une-fois-l-emotion-publique-retombee-ca-n-a-plus-suivi_6826026_3244.html",
+   "published": "2026-12-28T06:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-28T12:58",
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "67fdb5069edb8709",
@@ -1403,7 +1439,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1421,7 +1457,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -1475,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T15:40",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "373c3563a24c06cc",
@@ -1547,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1565,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1583,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "d81b97ef996ac701",
@@ -1727,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "37564620234b1514",
@@ -1763,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "1840a45faf9012d3",
@@ -1817,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "d5a187f4df6f51bc",
@@ -1835,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-26T14:52",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "50d668cd6266a987",
@@ -1853,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T21:46",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "64a0483f218cd7c7",
@@ -1925,7 +1961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -2051,7 +2087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-24T10:56",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "531d1c4bda62244c",
@@ -2917,7 +2953,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-28T04:00"
+   "last_seen": "2026-12-28T12:58"
   },
   {
    "id": "740133dae7c5622c",
@@ -7330,24 +7366,6 @@
    "last_seen": "2026-12-08T15:58"
   },
   {
-   "id": "9e71c1d12ba80096",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "lemonde",
-   "source": "Le Monde",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Au Liban, des partisans du Hezbollah bloquent l’accès à l’aéroport international lors d’une nouvelle journée de mobilisation",
-   "summary": "Selon l’agence officielle libanaise ANI, des soutiens du mouvement chiite ont érigé des barrages sur l’autoroute menant au seul aéroport commercial en activité du pays, en y déversant notamment des gravats.",
-   "link": "https://www.lemonde.fr/international/article/2026/12/07/au-liban-des-partisans-du-hezbollah-bloquent-l-acces-a-l-aeroport-international-lors-d-une-nouvelle-journee-de-mobilisation_6818926_3210.html",
-   "published": "2026-12-07T00:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T04:23",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
    "id": "bacddd714db1609b",
    "zone": "firenze",
    "affects": [],
@@ -7364,42 +7382,6 @@
    "soon": false,
    "first_seen": "2026-12-06T17:08",
    "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "cfc85ef7641d1814",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Les maisons Chanel et Dior mettent en lumière leurs savoir-faire artisanaux à travers leurs défilés respectifs à Rome et à Dublin",
-   "summary": "Domaine d'excellence, la haute couture française est réservée à une élite fortunée et demeure le fruit du travail des créateurs mais aussi de leurs précieux collaborateurs, qui ont su transmettre des savoir-faire séculaires tout en innovant.",
-   "link": "https://www.franceinfo.fr/culture/mode/metiers-art/les-maisons-chanel-et-dior-mettent-en-lumiere-leurs-savoir-faire-artisanaux-a-travers-leurs-defiles-respectifs-a-rome-et-a-dublin_8313984.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-06T14:14",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "dc97955769e31e25",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Terremoto Marche, i manifestanti contestano per l’inchiesta per corruzione e l’eurodeputato Fdi grida “Scemi”. E rivendica: “In piazza c’erano terremotati ment…",
-   "summary": "Ha gridato “ Scemi, scemi ” a chi a Civitanova manifestava contro i dirigenti di Fdi per l’inchiesta per corruzione sulla ricostruzione post-terremoto nelle Marche . Poco dopo, rispondendo a una poliziotta che lo voleva portare alla calma ha risposto “c’ho l’immunità parlamentare “. Il giorno dopo,…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/06/terremoto-marche-i-manifestanti-contestano-per-linchiesta-per-corruzione-e-leurodeputato-fdi-grida-scemi-e-rivendica-in-piazza-cerano-terremotati-mentali/8594449/",
-   "published": "2026-12-06T14:13",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-07T04:23"
   },
   {
    "id": "ba6b434c5c416ac1",
@@ -7492,42 +7474,6 @@
    "last_seen": "2026-12-08T04:44"
   },
   {
-   "id": "65a20ff5a308cf66",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Manifestation du 5 décembre : environ 800 manifestants dans les rues, à Montpellier la mobilisation s’essouffle",
-   "summary": "Quelque huit cents personnes scindées en deux cortèges ont battu le pavé. Loin des 2 500 du 28 novembre. Plus encore des 3 500 du 21.",
-   "link": "https://www.midilibre.fr/2026/12/05/manifs-lessoufflement-touche-le-rassemblement-de-ce-5-decembre-13688328.php",
-   "published": "2026-12-05T21:25",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T00:42",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "e9c1e7d731cf893b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Canon français à Vannes : 84 infractions, trois gardes à vue et des armes saisies, bilan des tensions au banquet ce samedi",
-   "summary": "Le banquet du Canon français et la manifestation de ses opposants se sont déroulés sans incident majeur samedi à Vannes. Un dispositif de 650 policiers et gendarmes était mobilisé. Trois personnes ont été placées en...",
-   "link": "https://www.midilibre.fr/2026/12/05/canon-francais-a-vannes-84-infractions-trois-gardes-a-vue-et-des-armes-saisies-bilan-des-tensions-au-banquet-ce-samedi-13688419.php",
-   "published": "2026-12-05T19:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
    "id": "52e6bd09bfb72e69",
    "zone": "montpellier",
    "affects": [],
@@ -7544,24 +7490,6 @@
    "soon": false,
    "first_seen": "2026-12-05T18:46",
    "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "62677c49bdb9309a",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : jets d’œufs et projectiles, Éric Zemmour chassé par des manifestants à Amiens, il se réfugie dans une cathédrale",
-   "summary": "Éric Zemmour a écourté ce samedi 5 décembre sa visite au marché de Noël d’Amiens, visé par des slogans hostiles et des jets de projectiles, a constaté l’AFP. Le candidat Reconquête à la présidentielle s’est réfugié...",
-   "link": "https://www.midilibre.fr/2026/12/05/presidentielle-2027-jets-doeufs-et-projectiles-eric-zemmour-chasse-par-des-manifestants-a-amiens-il-se-refugie-dans-une-cathedrale-13688358.php",
-   "published": "2026-12-05T18:28",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-07T04:23"
   },
   {
    "id": "40ca509d314c3ee4",
@@ -7708,114 +7636,6 @@
    "last_seen": "2026-12-08T04:44"
   },
   {
-   "id": "bc705ef5fba204c9",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo degli studenti a Firenze, carica delle forze dell'ordine",
-   "summary": "Intervento quando i manifestanti hanno tentato raggiungere piazza della Signoria",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-degli-studenti-a-firenze-carica-delle-forze-dellordine_96b96f08-719a-411a-a993-b795486c0cc7.html",
-   "published": "2026-12-04T14:36",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "eb82a2eb263a8f3a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Corteo studenti a Firenze, carica delle forze dell'ordine",
-   "summary": "Intervento quando i manifestanti hanno tentato raggiungere piazza della Signoria",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/04/corteo-studenti-a-firenze-carica-delle-forze-dellordine_ded364a5-4fb5-4fba-a4dd-411ef7fcccf8.html",
-   "published": "2026-12-04T13:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "86ecbbcb71dadd56",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Nel cuore dello scisma. Viaggio tra i lefebvriani dopo la scomunica: \"Papa Leone ci addolora. Preghiamo anche per lui\"",
-   "summary": "\"Non siamo noi i protestanti. Continuiamo a lottare e a pregare per conservare la vera fede. E preghiamo anche per Papa Leone, nonostante la scomunica che tanto ci addolora...\". Nel Priorato di Madonna di Loreto a Spadarolo, cuore della comunità dei lefebvriani riminesi, le porte della chiesa in qu…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/nel-cuore-dello-scisma-viaggio-55e0952b",
-   "published": "2026-12-04T05:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "ed9bb88157d7b455",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Amici a quattro zampe in corsia. Una carezza aiuta a stare meglio",
-   "summary": "Il giovedì mattina all’ospedale Infermi va in scena un appuntamento speciale. I corridoi si riempiono di zampette che passeggiano, si fermano ed entrano nelle stanze. E tra i pazienti c’è chi li osserva, poi allunga la mano piano piano. Sono Arwen, Cuba, Pepper, Willy e Freeda e ogni settimana fann…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/amici-a-quattro-zampe-e0e4034e",
-   "published": "2026-12-04T05:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T10:16",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "59baa49cd34d5a5a",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "L'autoroute A9 coupée près de Montpellier ce mercredi par des viticulteurs",
-   "summary": "Une opération escargot est mise en place sur l'autoroute A9 depuis ce mercredi 2 décembre midi par des viticulteurs de l'Aude. Ils dénoncent la mise en garde à vue de 11 de leurs collègues, accusés de dégradations pendant une manifestation le 15 novembre 2025.",
-   "link": "https://www.ici.fr/occitanie/herault-34/l-autoroute-a9-coupee-pres-de-montpellier-ce-mercredi-par-des-viticulteurs-1058020?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-02T14:44",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
-   "id": "63e37fd8dad859bb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Condamnation de Robert Ménard : l'incompréhension de ses soutiens à Béziers face à la justice",
-   "summary": "Colère, indignation et incompréhension. Quelques minutes seulement après la condamnation de Robert Ménard, ce mardi 1er décembre, la nouvelle se répand sur le marché de Noël de Béziers. Sur la trentaine de personnes rencontrées, rares sont celles qui approuvent la décision de justice.",
-   "link": "https://www.ici.fr/occitanie/herault-34/beziers/robert-menard-l-incomprehension-de-ses-soutiens-a-beziers-face-a-la-justice-7180280?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-02T09:07",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-02T19:23",
-   "last_seen": "2026-12-07T04:23"
-  },
-  {
    "id": "7b47aa744ee6df36",
    "zone": "sanmarino",
    "affects": [],
@@ -7832,24 +7652,6 @@
    "soon": false,
    "first_seen": "2026-12-01T23:49",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "00e5746565d0c667",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Novembre 1986 : les étudiants montpelliérains dans la rue contre la réforme universitaire",
-   "summary": "En novembre et décembre 1986, Montpellier connaît une mobilisation étudiante d'une ampleur exceptionnelle. Comme partout en France, les jeunes s'opposent au projet de réforme de l'université porté par le ministre Alain Devaquet",
-   "link": "https://www.ici.fr/emissions/les-petites-histoires-de-l-herault/novembre-1986-les-etudiants-montpellierains-dans-la-rue-contre-la-reforme-universitaire-6393760?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-11-25T06:40",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-11-25T10:01",
-   "last_seen": "2026-12-07T04:23"
   }
  ]
 }
