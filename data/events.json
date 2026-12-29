@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:04",
+ "updated": "2026-12-29T20:45",
  "events": [
   {
    "id": "1eace60579e9b245",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -1290,12 +1290,102 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-29T13:03",
+   "published": "2026-12-29T20:45",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "0d4910590c04d77a",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Les pertes liées à la grève à l'Opéra de Paris s'élèvent désormais à 6,2 millions d'euros",
+   "summary": "Depuis le début du mouvement social, 17 représentations ont été annulées, apprend mardi France Inter. Les salariés portent notamment des revendications salariales, \"non réglées depuis le printemps\", selon un syndicat.",
+   "link": "https://www.franceinfo.fr/culture/les-pertes-liees-a-la-greve-a-l-opera-de-paris-s-elevent-desormais-a-6-2-millions-d-euros_8348978.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-29T20:14",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "4c3e41bc6d79257a",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Brindisi di fine anno con le forze dell'ordine in piazza a Milano",
+   "summary": "Scambio di auguri del questore con la cittadinanza e le istituzioni",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/29/brindisi-di-fine-anno-con-le-forze-dellordine-in-piazza-a-milano_6da1abf0-1195-43bd-8b1f-84f8b0a4e599.html",
+   "published": "2026-12-29T20:05",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "a386167d5d4a4f7e",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "ici_herault",
+   "source": "ICI / France Bleu 埃罗省",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "La CGT du CHU de Montpellier appelle à une grève illimitée aux urgences à partir de ce mercredi",
+   "summary": "Le préavis de grève est maintenu pour ce mercredi 30 décembre aux urgences du CHU de Montpellier. La CGT, qui appelle à la grève, dénonce une situation \"particulièrement préoccupante\" alors que les infections respiratoires et les virus sont en \"nette hausse\" selon l'Agence régionale de santé.",
+   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/a-montpellier-la-cgt-du-chu-appelle-a-la-greve-aux-urgences-a-partir-du-mercredi-30-decembre-9523912?at_medium=lien_RSS&at_locale=28",
+   "published": "2026-12-29T17:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "232a2ece764327ff",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rapine in centro con coltello e pistola, arrestati quattro giovanissimi",
+   "summary": "Firenze, 29 dicembre 2026 – Minacciati con un coltello alla gola e con una pistola puntata al volto, aggrediti e derubati nel cuore di Firenze. La polizia di stato ha arrestato quattro giovani, tre di 17 anni e uno di 19, ritenuti responsabili di due rapine aggravate commesse nella notte tra il 26…",
+   "link": "https://www.lanazione.it/firenze/cronaca/rapine-in-centro-con-coltello-e-pistola-arrestati-quattro-giovanissimi-bbfe5e29",
+   "published": "2026-12-29T15:55",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "1ce8ac30a6187650",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "ansa_er",
+   "source": "ANSA 艾米利亚-罗马涅",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Rimini la 'Penultima Notte' e poi dieci feste per il Capodanno",
+   "summary": "Domani Alessandro Baricco al Teatro Galli, il 2 gennaio Goran Bregovic in piazza",
+   "link": "https://www.ansa.it/emiliaromagna/notizie/2026/12/29/a-rimini-la-penultima-notte-e-poi-dieci-feste-per-il-capodanno_e0826b2c-305a-4cab-8166-98c4067370ff.html",
+   "published": "2026-12-29T15:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "f52f70a25d308406",
@@ -1385,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1403,7 +1493,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "4f10ad9944e14ff1",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rsa in Santo Spirito. La società esce allo scoperto: \"Pronti a trovare un’intesa\"",
+   "summary": "In attesa del Ministero della Difesa, qualcosa si muove per il futuro dell’ ex caserma Ferrucci in Santo Spirito, assegnata nel 2022 a Fastpol , società del gruppo Finres intenzionata a realizzare una Rsa di lusso . Da allora, però, il progetto si è arenato, complice anche la mobilitazione di citta…",
+   "link": "https://www.lanazione.it/firenze/cronaca/rsa-di-lusso-in-santo-e5035972",
+   "published": "2026-12-29T05:55",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "043076b5f72f826e",
@@ -1439,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "8439c10b4892e913",
@@ -1457,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "bba7e56a0aeacd87",
@@ -1475,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "5f17b92f384ee3fd",
@@ -1493,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -1511,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "04d645f444089997",
@@ -1529,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "343039e76c2e1402",
@@ -1547,7 +1655,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T04:38",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
+  },
+  {
+   "id": "339cf5c3a06eac53",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "San Marino, il Capodanno è in Piazza Sant'Agata",
+   "summary": "Verso il Capodanno che si accenderà in Piazza Sant’Agata tra musica, brindisi e divertimento. Dall'Ufficio del Turismo i dettagli e le regole per partecipare in sicurezza.",
+   "link": "https://www.sanmarinortv.sm/news/attualita-c4/san-marino-il-capodanno-e-in-piazza-sant-agata-a300387",
+   "published": "2026-12-29T03:13",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T20:45",
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "c1ae90159ffd42b4",
@@ -1583,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "3f049d3281ccb7f0",
@@ -1619,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "5c639e27c9f39f05",
@@ -1637,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "1d3f2c0931120457",
@@ -1655,7 +1781,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "e096cbe1f617206f",
@@ -1691,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -1709,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "01a0b45975c08878",
@@ -1745,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "664f7f7665be4351",
@@ -1763,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -1781,7 +1907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "c637464f8df894f3",
@@ -1835,7 +1961,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1853,7 +1979,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -1979,7 +2105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1997,7 +2123,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -2015,7 +2141,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "d81b97ef996ac701",
@@ -2357,7 +2483,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -3349,7 +3475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-29T13:03"
+   "last_seen": "2026-12-29T20:45"
   },
   {
    "id": "740133dae7c5622c",
@@ -7544,78 +7670,6 @@
    "soon": false,
    "first_seen": "2026-12-07T15:54",
    "last_seen": "2026-12-09T13:40"
-  },
-  {
-   "id": "1bcf4186ff45f972",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Buon compleanno Mascagni. Il livornese Errante etichettato come “l’uomo di una sola opera”",
-   "summary": "Firenze, 7 dicembre 2026 – \" Buon compleanno Mascagni \", è questo il titolo di una serata in musica molto speciale che si svolge stasera al Teatro Goldoni di Livorno, in cui verrà ricordato il grande compositore labronico che nacque proprio in questa data del 1863, nella casa di famiglia in piazza…",
-   "link": "https://www.lanazione.it/firenze/buon-compleanno-mascagni-il-livornese-errante-etichettato-come-luomo-di-una-sola-opera-e7f73edc",
-   "published": "2026-12-07T01:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T04:23",
-   "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "bacddd714db1609b",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sanità pubblica, infermieri a Roma per chiedere maggiori investimenti: “Cure accessibili e di qualità, difendiamo questi diritti”",
-   "summary": "Firenze, 6 dicembre 2026 – Tanti gli infermieri provenienti dai territori di Firenze e Pistoia che hanno preso parte alla manifestazione nazionale dei professionisti sanitari che si è tenuta a Roma. Gli iscritti all’Ordine delle professioni infermieristiche interprovinciale Firenze-Pistoia hanno pa…",
-   "link": "https://www.lanazione.it/firenze/cronaca/manifestazione-infermieri-ab8fdebd",
-   "published": "2026-12-06T16:14",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "ba6b434c5c416ac1",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "VIDÉO Le député RN du Gard Yoann Gillet filmé en train de pousser violemment une manifestante en Guadeloupe",
-   "summary": "Yoann Gillet, député RN du Gard, a poussé une manifestante contre une grille en Guadeloupe, jeudi 3 décembre, lors d’un déplacement de Jordan Bardella. Une cinquantaine de manifestants bloquaient le convoi à Pointe-à...",
-   "link": "https://www.midilibre.fr/2026/12/06/video-le-depute-rn-du-gard-yoann-gillet-filme-en-train-de-pousser-violemment-une-manifestante-en-guadeloupe-13689195.php",
-   "published": "2026-12-06T13:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T17:08",
-   "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "52e6bd09bfb72e69",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"On n'est pas nombreux mais suffisamment\" : à Montpellier, les manifestants veulent que le mouvement continue",
-   "summary": "Quelques centaines de personnes se sont à nouveau réunies à Montpellier, samedi 5 décembre, sur les places Albert 1er et Jean-Jaurès. Une mobilisation en baisse, avec peu de lycéens et d'étudiants, mais qui ne décourage pas ceux qui manifestent.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/on-n-est-pas-nombreux-mais-suffisamment-a-montpellier-les-manifestants-veulent-que-le-mouvement-continue-2621246?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-05T18:39",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-05T18:46",
-   "last_seen": "2026-12-08T15:58"
   },
   {
    "id": "7b47aa744ee6df36",

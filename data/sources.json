@@ -4,53 +4,35 @@
   "name": "San Marino RTV",
   "ok": true,
   "items": 20,
-  "kept": 2,
-  "ms": 541,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 13,
-  "ms": 622,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 66,
-  "kept": 3,
-  "ms": 658,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 31,
-  "kept": 2,
-  "ms": 879,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 22,
-  "kept": 2,
-  "ms": 882,
+  "kept": 1,
+  "ms": 563,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 26,
-  "kept": 0,
-  "ms": 890,
+  "items": 29,
+  "kept": 1,
+  "ms": 845,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 33,
+  "kept": 2,
+  "ms": 850,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 64,
+  "kept": 3,
+  "ms": 911,
   "error": ""
  },
  {
@@ -58,8 +40,26 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 3,
-  "ms": 362,
+  "kept": 4,
+  "ms": 367,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
+  "ok": true,
+  "items": 24,
+  "kept": 2,
+  "ms": 945,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 14,
+  "ms": 1030,
   "error": ""
  },
  {
@@ -68,7 +68,7 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 950,
+  "ms": 1052,
   "error": ""
  },
  {
@@ -77,16 +77,16 @@
   "ok": true,
   "items": 16,
   "kept": 0,
-  "ms": 159,
+  "ms": 191,
   "error": ""
  },
  {
   "id": "ici_nat",
   "name": "ICI 全国",
   "ok": true,
-  "items": 42,
+  "items": 43,
   "kept": 0,
-  "ms": 197,
+  "ms": 201,
   "error": ""
  },
  {
@@ -94,8 +94,8 @@
   "name": "Il Fatto Quotidiano",
   "ok": true,
   "items": 25,
-  "kept": 1,
-  "ms": 174,
+  "kept": 0,
+  "ms": 248,
   "error": ""
  },
  {
@@ -104,7 +104,7 @@
   "ok": true,
   "items": 31,
   "kept": 1,
-  "ms": 419,
+  "ms": 498,
   "error": ""
  },
  {
@@ -113,16 +113,25 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 502,
+  "ms": 401,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 84,
+  "items": 93,
   "kept": 3,
-  "ms": 460,
+  "ms": 381,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 0,
+  "ms": 817,
   "error": ""
  },
  {
@@ -131,16 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1064,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 1466,
+  "ms": 1334,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 10006,
+  "ms": 10862,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
