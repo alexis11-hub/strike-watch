@@ -1,29 +1,11 @@
 [
  {
-  "id": "smrtv",
-  "name": "San Marino RTV",
-  "ok": true,
-  "items": 20,
-  "kept": 0,
-  "ms": 702,
-  "error": ""
- },
- {
   "id": "libertas",
   "name": "Libertas.sm",
   "ok": true,
   "items": 100,
   "kept": 1,
-  "ms": 711,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 32,
-  "kept": 0,
-  "ms": 739,
+  "ms": 429,
   "error": ""
  },
  {
@@ -32,7 +14,25 @@
   "ok": true,
   "items": 40,
   "kept": 4,
-  "ms": 407,
+  "ms": 53,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 36,
+  "kept": 0,
+  "ms": 569,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 84,
+  "kept": 11,
+  "ms": 704,
   "error": ""
  },
  {
@@ -41,16 +41,7 @@
   "ok": true,
   "items": 25,
   "kept": 2,
-  "ms": 1120,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 20,
-  "kept": 2,
-  "ms": 1158,
+  "ms": 743,
   "error": ""
  },
  {
@@ -59,43 +50,16 @@
   "ok": true,
   "items": 24,
   "kept": 0,
-  "ms": 1159,
+  "ms": 744,
   "error": ""
  },
  {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 77,
-  "kept": 10,
-  "ms": 1156,
-  "error": ""
- },
- {
-  "id": "lemonde",
-  "name": "Le Monde",
-  "ok": true,
-  "items": 16,
-  "kept": 0,
-  "ms": 153,
-  "error": ""
- },
- {
-  "id": "ici_nat",
-  "name": "ICI 全国",
-  "ok": true,
-  "items": 43,
-  "kept": 0,
-  "ms": 320,
-  "error": ""
- },
- {
-  "id": "ilfatto",
-  "name": "Il Fatto Quotidiano",
-  "ok": true,
-  "items": 25,
-  "kept": 1,
-  "ms": 429,
+  "items": 20,
+  "kept": 2,
+  "ms": 755,
   "error": ""
  },
  {
@@ -104,7 +68,25 @@
   "ok": true,
   "items": 32,
   "kept": 1,
-  "ms": 671,
+  "ms": 67,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 43,
+  "error": ""
+ },
+ {
+  "id": "ici_nat",
+  "name": "ICI 全国",
+  "ok": true,
+  "items": 43,
+  "kept": 0,
+  "ms": 52,
   "error": ""
  },
  {
@@ -113,7 +95,16 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 1319,
+  "ms": 353,
+  "error": ""
+ },
+ {
+  "id": "ilfatto",
+  "name": "Il Fatto Quotidiano",
+  "ok": true,
+  "items": 25,
+  "kept": 1,
+  "ms": 70,
   "error": ""
  },
  {
@@ -122,7 +113,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1116,
+  "ms": 305,
   "error": ""
  },
  {
@@ -131,7 +122,7 @@
   "ok": true,
   "items": 86,
   "kept": 3,
-  "ms": 1134,
+  "ms": 329,
   "error": ""
  },
  {
@@ -140,8 +131,17 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1971,
+  "ms": 862,
   "error": ""
+ },
+ {
+  "id": "smrtv",
+  "name": "San Marino RTV",
+  "ok": false,
+  "items": 0,
+  "kept": 0,
+  "ms": 8171,
+  "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
   "id": "mit",
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 10500,
+  "ms": 8862,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
