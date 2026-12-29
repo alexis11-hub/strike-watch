@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:39",
+ "updated": "2026-12-29T13:04",
  "events": [
   {
    "id": "1eace60579e9b245",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "f09d3e3b1c9e8281",
@@ -1290,12 +1290,246 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-29T04:38",
+   "published": "2026-12-29T13:03",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "f52f70a25d308406",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "“Qui nessuno si arrende. L’imperialismo vuole schiacciare Cuba”: Diaz Canel alle migliaia di manifestanti sotto l’ambasciata Usa",
+   "summary": "“Patria o morte, vinceremo!”. È questo lo slogan con cui migliaia di cubani si sono radunati in corteo a L’Avana il 28 dicembre, a poche ore dall’attacco degli Stati Uniti contro una struttura militare e un cantiere navale nel porto della capitale. La convocazione è arrivata dal Partito comunista c…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/29/nessuno-si-arrende-imperialismo-cuba-diaz-canel/8615201/",
+   "published": "2026-12-29T11:31",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "02a84a01c6e3e22d",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Mobilisation des lycéens : les directeurs académiques pourront engager une procédure disciplinaire à l'encontre des élèves à la place des proviseurs",
+   "summary": "Un décret publié mardi au Journal officiel élargit les outils disciplinaires permettant de sanctionner les élèves participant à des blocages de lycée.",
+   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/mobilisation-des-lyceens-les-directeurs-academiques-pourront-engager-une-procedure-disciplinaire-a-l-encontre-des-eleves-a-la-place-des-proviseurs_8348339.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-29T11:03",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "b59b466722824fcc",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Tajani su Cuba: \"Capiamo le preoccupazioni degli Stati Uniti, ma quella militare non è la soluzione\"",
+   "summary": "Ieri sera le manifestazioni contro gli Usa. Cuperlo (PD): \"Trump passerà alla storia come un criminale politico\"",
+   "link": "https://www.sanmarinortv.sm/news/italia-c7/tajani-su-cuba-capiamo-le-preoccupazioni-degli-stati-uniti-ma-quella-militare-non-e-la-soluzione-a300367",
+   "published": "2026-12-29T10:39",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "e4027f5a795a1d1a",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "smrtv",
+   "source": "San Marino RTV",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "San Marino festeggia il Capodanno 2027 con una grande serata di musica e divertimento in Piazza Sant’Agata",
+   "summary": "Un viaggio musicale attraverso i decenni, dagli anni ’70 ai successi degli anni 2000 e di oggi, accompagnerà il pubblico nel conto alla rovescia verso il nuovo anno. Protagonisti della serata Eleonora Salvi e Max Pederzini di Radio Studio Più",
+   "link": "https://www.sanmarinortv.sm/news/comunicati-c9/san-marino-festeggia-il-capodanno-2027-con-una-grande-serata-di-musica-e-divertimento-in-piazza-sant-agata-a300363",
+   "published": "2026-12-29T09:57",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "e04b9f34755fa071",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "libertas",
+   "source": "Libertas.sm",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "San Marino e Cuba, relazioni consolidate tra diplomazia, sanità e turismo",
+   "summary": "Vocazione diplomatica nelle realazioni internazionali e preoccupazione alla luce dell’attacco USA all’isola caraibica SAN MARINO – Dalla cooperazione sanitaria agli L'articolo San Marino e Cuba, relazioni consolidate tra diplomazia, sanità e turismo proviene da libertas .",
+   "link": "https://www.libertas.sm/san-marino-e-cuba-relazioni-consolidate-tra-diplomazia-sanita-e-turismo/",
+   "published": "2026-12-29T08:53",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "e6e0666b57f9bb48",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Cuba, ore di apprensione . Solidarietà in piazza: \"Temiamo un’escalation\"",
+   "summary": "La notizia dell’ attacco americano a Cuba ha fatto scattare la mobilitazione anche in provincia di Rimini. Ieri pomeriggio, in piazza Tre Martiri, si è svolto un presidio per esprimere solidarietà alla popolazione cubana. A seguire da vicino quanto sta accadendo sono i membri del circolo riminese d…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/cuba-ore-di-apprensione-ca8f8966",
+   "published": "2026-12-29T06:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "043076b5f72f826e",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Rsa di lusso in Santo Spirito. La società esce allo scoperto: \"Pronti a trovare un’intesa\"",
+   "summary": "In attesa del Ministero della Difesa, qualcosa si muove per il futuro dell’ ex caserma Ferrucci in Santo Spirito, assegnata nel 2022 a Fastpol , società del gruppo Finres intenzionata a realizzare una Rsa di lusso . Da allora, però, il progetto si è arenato, complice anche la mobilitazione di citta…",
+   "link": "https://www.lanazione.it/firenze/cronaca/rsa-di-lusso-in-santo-e5035972",
+   "published": "2026-12-29T05:55",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "898cc7bdd53e97c6",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Da Eron a Enko, gli artisti della street art contro il cemento. Un murale di protesta lungo 100 metri: “Un’opera potente”",
+   "summary": "Rimini, 29 dicembre 2026 – Gli artisti scendono in strada al fianco dei comitati e dei cittadini che lottano contro il cemento. Lo hanno fatto ieri ‘svelando’ quello che chiamano il \"mistero della monumentale opera d’arte indipendente apparsa nei pressi della Fiera di Rimini\" . Nei giorni che hanno…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/gli-artisti-contro-il-cemento-b71d1aa2",
+   "published": "2026-12-29T05:35",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "8439c10b4892e913",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Uffici e servizi . Il Palazzo comunale si amplia",
+   "summary": "L’attenzione si è concentrata ultimamente sulla imminente partenza dei lavori in piazza Vittorio Veneto, con relative polemiche, ma nell’ambito dello stesso progetto partiranno a breve, nei primi mesi del 2027 con tutta probabilità, anche gli interventi per la ristrutturazione funzionale dell’immob…",
+   "link": "https://www.lanazione.it/firenze/cronaca/uffici-e-servizi-il-0b0df171",
+   "published": "2026-12-29T05:23",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "bba7e56a0aeacd87",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "La crisi della tipografia La Marina : \"In 17 sono a rischio licenziamento\"",
+   "summary": "CALENZANO Il nuovo anno si presenta purtroppo a tinte fosche per i lavoratori della Tipografia La Marina di Calenzano su cui grava la scure del licenziamento. Ad esprimere la preoccupazione per la situazione aziendale e per le ricadute che questa sta producendo sui dipendenti, Fistel-Cisl Toscana c…",
+   "link": "https://www.lanazione.it/firenze/cronaca/la-crisi-della-tipografia-la-e7164ed9",
+   "published": "2026-12-29T05:16",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "5f17b92f384ee3fd",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’anno si chiude in bellezza . Il riempimento degli hotel raggiunge l’85 per cento",
+   "summary": "Archiaviate le tensioni, le paure e le polemiche per un Natale diverso da quelli precedenti almeno alla voce eventi, vedi caos sentenza del lungomare, i numeri del Capodanno fanno venire il sorriso. A ieri i dati sulla piattaforma H-Benchmark, utilizzata dalla stessa Federalberghi, vedevano per le…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/lanno-si-chiude-in-bellezza-fe86e32c",
+   "published": "2026-12-29T05:15",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "e2927f8a86bc8b7a",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Foro Boario, la festa si accende. Fuochi artificiali a Firenzuola",
+   "summary": "Il Mugello va in piazza a festeggiare il nuovo anno. Lo fa in quattro comuni, Barberino di Mugello, Firenzuola, Borgo San Lorenzo e Vicchio, dove sono state organizzate feste all’aperto, e non solo. A Barberino l’appuntamento è doppio: per chi vuol chiudere il 2026 con un divertente spettacolo teat…",
+   "link": "https://www.lanazione.it/firenze/cronaca/foro-boario-la-festa-si-7f6ee920",
+   "published": "2026-12-29T05:14",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
+  },
+  {
+   "id": "04d645f444089997",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Elio e le Storie tese in piazza. Concertone a Scandicci. Calenzano onora il ‘Blasco’",
+   "summary": "Tutti in piazza a cantare con Elio e le Storie Tese . Confidando nel meteo, il concertone di fine anno dell’ironica band, in programma dalle 22 in piazzale della Resistenza a Scandicci, si annuncia infatti come uno degli eventi più gettonati del 31 dicembre nell’area fiorentina, in grado di attirar…",
+   "link": "https://www.lanazione.it/firenze/cronaca/elio-e-le-storie-tese-bb9a9264",
+   "published": "2026-12-29T05:07",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "343039e76c2e1402",
@@ -1313,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T04:38",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "c1ae90159ffd42b4",
@@ -1332,6 +1566,24 @@
    "soon": false,
    "first_seen": "2026-12-28T23:12",
    "last_seen": "2026-12-29T04:38"
+  },
+  {
+   "id": "5a747a3730f64b6b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "ansa_tos",
+   "source": "ANSA 托斯卡纳",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Al presidio per Cuba a Firenze contestata la delegazione del Pd",
+   "summary": "Tensioni con alcuni manifestanti sotto il consolato Usa, 'Servi della Nato'",
+   "link": "https://www.ansa.it/toscana/notizie/2026/12/28/al-presidio-per-cuba-a-firenze-contestata-la-delegazione-del-pd_6202744f-09f4-4c47-9992-9de6c3be5b89.html",
+   "published": "2026-12-28T20:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-29T13:03",
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "3f049d3281ccb7f0",
@@ -1367,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "5c639e27c9f39f05",
@@ -1385,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "1d3f2c0931120457",
@@ -1403,7 +1655,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "e096cbe1f617206f",
@@ -1439,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -1457,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "01a0b45975c08878",
@@ -1475,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "0cb6008f47e99097",
@@ -1493,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "664f7f7665be4351",
@@ -1511,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -1529,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "c637464f8df894f3",
@@ -1583,7 +1835,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1601,7 +1853,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -1727,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -1745,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -1763,7 +2015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "d81b97ef996ac701",
@@ -2105,7 +2357,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -3097,7 +3349,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-29T04:38"
+   "last_seen": "2026-12-29T13:03"
   },
   {
    "id": "740133dae7c5622c",
@@ -7132,24 +7384,6 @@
    "last_seen": "2026-12-10T20:12"
   },
   {
-   "id": "abc32d85ddb1e16d",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Annonces pour les lycéens et étudiants : la Fage appelle à mettre fin à la mobilisation, contrairement à l'Unef et l'Union étudiante",
-   "summary": "Le gouvernement a détaillé plusieurs nouvelles mesures pour répondre à la mobilisation dans les lycées et les universités, sans que cela ne satisfasse l'ensemble des organisations étudiantes.",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/direct-mobilisation-de-la-jeunesse-sebastien-lecornu-presente-de-nouvelles-mesures-pour-les-lyceens-et-les-etudiants_8318181.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-07T23:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
    "id": "d35b741394e9418f",
    "zone": "it_national",
    "affects": [],
@@ -7240,42 +7474,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "08305120a3bb85ca",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mouvement lycéen : la Fage appelle à mettre fin à la mobilisation, l'Unef et l'Union étudiante appellent à la poursuivre",
-   "summary": "La Fage, première organisation étudiante, a appelé ce lundi à mettre fin à la mobilisation de la jeunesse après les annonces du gouvernement, qu'elle qualifie de \"réelle victoire\", tandis que l'Unef et l'Union étudiante les jugent insuffisantes et appellent à poursuivre le mouvement.",
-   "link": "https://www.ici.fr/infos/education/mouvement-lyceen-la-fage-appelle-a-mettre-fin-a-la-mobilisation-l-unef-et-l-union-etudiante-appellent-a-la-poursuivre-5053980?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-07T17:03",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "f1dea56b64972fe8",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Aucune consolation possible\" : après la mort du tueur Francis Heaulme, la famille d'une victime vauclusienne en colère",
-   "summary": "En mai dernier, la justice avait décidé du renvoi aux assises de Francis Heaulme, pour le meurtre de Jean-Joseph Clément, ouvrier agricole assassiné en 1989 à Bédarrides. Sa famille se battait depuis longtemps pour l'obtention d'un procès, espoir réduit à néant après la mort du tueur en série.",
-   "link": "https://www.ici.fr/provence-alpes-cote-d-azur/vaucluse-84/bedarrides/aucune-consolation-possible-apres-la-mort-du-tueur-francis-heaulme-la-famille-d-une-victime-vauclusienne-en-colere-4330253?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-07T16:47",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
    "id": "19588913062321cc",
    "zone": "it_national",
    "affects": [],
@@ -7312,42 +7510,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "538734a8e0f61ceb",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation de la jeunesse : que va annoncer le Premier ministre aux lycéens et aux étudiants ce lundi ?",
-   "summary": "Sébastien Lecornu présente ce lundi 7 décembre des mesures pour les lycéens et étudiants mobilisés depuis deux mois. Selon un document consulté par Les Échos, le gouvernement pourrait créer 60 000 places dans le...",
-   "link": "https://www.midilibre.fr/2026/12/07/mobilisation-de-la-jeunesse-que-va-annoncer-le-premier-ministre-aux-lyceens-et-aux-etudiants-ce-lundi-13690272.php",
-   "published": "2026-12-07T07:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "5eacaa73bb4f962e",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Israele, governo Eisenkot verso voto di fiducia: trattative con ultraortodossi",
-   "summary": "Ma il leader del Blocco del Cambiamento deve anche tenere a bada i dissidenti all'interno del suo partito",
-   "link": "https://www.sanmarinortv.sm/news/mondo-c8/israele-governo-eisenkot-verso-voto-di-fiducia-trattative-con-ultraortodossi-a299562",
-   "published": "2026-12-07T07:13",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
    "id": "0640d1ca0c45f1ec",
    "zone": "firenze",
    "affects": [],
@@ -7382,24 +7544,6 @@
    "soon": false,
    "first_seen": "2026-12-07T15:54",
    "last_seen": "2026-12-09T13:40"
-  },
-  {
-   "id": "f12d28310ac0f999",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "smrtv",
-   "source": "San Marino RTV",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Procaccini (FdI): \"In Europa lavoriamo alla 'maggioranza Giorgia'\"",
-   "summary": "Il ministro Foti: \"Nessuna preoccupazione per il reperimento di nuove risorse in manovra\"",
-   "link": "https://www.sanmarinortv.sm/news/italia-c7/procaccini-fdi-in-europa-lavoriamo-alla-maggioranza-giorgia-a299545",
-   "published": "2026-12-07T02:29",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "1bcf4186ff45f972",
@@ -7456,78 +7600,6 @@
    "last_seen": "2026-12-08T15:58"
   },
   {
-   "id": "ad935424ac98441e",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Il piano ‘pollice verde’. Quaranta giardinieri destinati ai 5 Quartieri. Via al decentramento",
-   "summary": "\"Il 2027 sarà l’anno della Pistoiese-Rosselli e della svolta sul Verde con il Global Service\", promette Sara Funaro. Accanto ai 928 milioni di spesa corrente, nel bilancio di previsione 2027-29 figura anche l’altra gamba, quella del programma di investimenti per il triennio: 340 milioni stanziati p…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-piano-pollice-verde-quaranta-caed9a02",
-   "published": "2026-12-06T06:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "ac3a03dce9193848",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Molestata per un anno dai colleghi di lavoro: \"Ora è stata licenziata\"",
-   "summary": "Firenze, 6 dicembre 2026 – Cartelli e megafoni, ieri mattina, per un presidio organizzato da Sudd Cobas all’esterno dell’ aeroporto di Firenze , tra viaggiatori in arrivo e in partenza dallo scalo con bagagli al seguito. L’iniziativa era stata promossa dalla forza sindacale per denunciare un caso p…",
-   "link": "https://www.lanazione.it/firenze/cronaca/molestata-per-un-anno-dai-ad1015a0",
-   "published": "2026-12-06T05:53",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "34e49019d9eeacaa",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Quando San Donnino disse no. Una mostra per ricordare la battaglia all’inceneritore",
-   "summary": "campi bisenzio Quarant’anni dopo l’eco di quando San Donnino alzò la voce è ancora forte. Sono passati infatti esattamente 40 anni dal 1986 dal giorno in cui venne spento per sempre l’inceneritore di San Donnino. Il risultato di una battaglia quasi ventennale che alla fine vide prevalere la volontà…",
-   "link": "https://www.lanazione.it/firenze/cronaca/quando-san-donnino-disse-291975f7",
-   "published": "2026-12-06T05:11",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "e668983776c99768",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Reparto di ortopedia a rischio indebolimento: \"Da tempo non si fanno più le prime visite e il personale chirurgico è ridotto all’osso\"",
-   "summary": "borgo san lorenzo Rischio di ridimensionamento per il servizio di ortopedia e traumatologia dell’ospedale di Borgo San Lorenzo ? A dare l’allarme è il Comitato Difesa Sanità Pubblica Mugello. La preoccupazione si appunta su una constatazione: nella struttura sanitaria mugellana – ospedale e poliamb…",
-   "link": "https://www.lanazione.it/firenze/cronaca/reparto-di-ortopedia-a-rischio-f9fb4548",
-   "published": "2026-12-06T04:36",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-06T08:12",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
    "id": "52e6bd09bfb72e69",
    "zone": "montpellier",
    "affects": [],
@@ -7544,42 +7616,6 @@
    "soon": false,
    "first_seen": "2026-12-05T18:46",
    "last_seen": "2026-12-08T15:58"
-  },
-  {
-   "id": "ad64c54f0759ae12",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "'Difendiamo la sanità pubblica', migliaia in corteo a Roma",
-   "summary": "Presenti oltre 60 organizzazioni, rivendicano aumenti e assunzioni",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/05/difendiamo-la-sanita-pubblica-migliaia-in-corteo-a-roma_4e280a68-94d0-4e13-8f6a-109012d50ee8.html",
-   "published": "2026-12-05T16:06",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-06T00:42",
-   "last_seen": "2026-12-08T04:44"
-  },
-  {
-   "id": "a96909fbd3c197b3",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "ici_herault",
-   "source": "ICI / France Bleu 埃罗省",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "PHOTOS - Les pompiers de l'Hérault montent un cortège symbolique pour dénoncer le manque de moyens et reconnaissance",
-   "summary": "Les pompiers se sont réunis à Montpellier et Béziers ce vendredi 4 décembre, jour de la sainte-Barbe devant les préfectures. Ils suivent la mobilisation nationale de la profession et ont déposé casques et cercueils au sol pour dénoncer un manque de moyens et de reconnaissance de la profession.",
-   "link": "https://www.ici.fr/occitanie/herault-34/montpellier/photos-les-pompiers-de-l-herault-font-un-cortege-symbolique-pour-denoncer-le-manque-de-moyens-et-reconnaissance-4980366?at_medium=lien_RSS&at_locale=28",
-   "published": "2026-12-04T17:18",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-04T19:18",
-   "last_seen": "2026-12-08T04:44"
   },
   {
    "id": "7b47aa744ee6df36",
