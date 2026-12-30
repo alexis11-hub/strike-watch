@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T08:41",
+ "updated": "2026-12-30T16:31",
  "events": [
   {
    "id": "df80e293704d0c77",
@@ -17,7 +17,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "1eace60579e9b245",
@@ -1244,24 +1244,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "7190dba678848d84",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scontri al corteo degli studenti. Il ventenne resta ai domiciliari: \"Gravi indizi contro di lui\"",
-   "summary": "È stato convalidato l’arresto e prosegue la misura degli arresti domiciliari con divieto di comunicazione con terzi (esclusi i familiari conviventi) per lo studente di 20 anni fermato venerdì scorso durante il corteo dei “Saf” (Studenti autorganizzati Firenze) nel centro del capoluogo toscano. È la…",
-   "link": "https://www.lanazione.it/firenze/cronaca/scontri-al-corteo-degli-studenti-60a32757",
-   "published": "2026-12-08T04:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T13:40"
-  },
-  {
    "id": "67db34912406628c",
    "zone": "firenze",
    "affects": [],
@@ -1280,6 +1262,24 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
+   "id": "1176a888d783b5a9",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Capodanno, controlli nei locali per evitare eventi tragici come a Crans",
+   "summary": "'Misure per garantire la sicurezza in piazza Duomo e nelle periferie di Milano'",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/30/capodanno-controlli-nei-locali-per-evitare-eventi-tragici-come-a-crans_c278c4be-3219-45e4-802d-39a1ab10c570.html",
+   "published": "2026-12-30T17:22",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-30T16:31"
+  },
+  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1290,12 +1290,66 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-30T08:41",
+   "published": "2026-12-30T16:31",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
+  },
+  {
+   "id": "2e014e17092737fe",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "A Verona presidio per Cuba, centinaia in piazza",
+   "summary": "Al sit-in sigle della sinistra e del movimento studentesco",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/30/a-verona-presidio-per-cuba-centinaia-in-piazza_1cb4b538-0572-4ba3-85d1-f493c7658da2.html",
+   "published": "2026-12-30T13:08",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-30T16:31"
+  },
+  {
+   "id": "233da7c90f4c63e5",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Borseggio ai mercatini di Natale in piazza Duomo a Milano, due arresti",
+   "summary": "Sfilato l'Iphone 16 a un turista del Qatar",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/30/borseggio-ai-mercatini-di-natale-in-piazza-duomo-a-milano-due-arresti_3f1fbb1c-de9d-43c3-994d-8507fc66c991.html",
+   "published": "2026-12-30T12:15",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-30T16:31"
+  },
+  {
+   "id": "1f57897401191960",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Une main et un doigt amputés à 15 ans après l’explosion d’une grenade : trois mois après, la mère d’Evan raconte son quotidien",
+   "summary": "Evan, 15 ans, a été grièvement blessé par une grenade assourdissante le 5 octobre à Lens, lors de manifestations lycéennes. Amputé de la main gauche et d’un doigt de la main droite, il suit une rééducation intensive....",
+   "link": "https://www.midilibre.fr/2026/12/30/une-main-et-un-doigt-amputes-a-15-ans-apres-lexplosion-dune-grenade-trois-mois-apres-la-mere-devan-raconte-son-quotidien-13725027.php",
+   "published": "2026-12-30T11:37",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "2e575943c4b4f703",
@@ -1314,6 +1368,24 @@
    "soon": false,
    "first_seen": "2026-12-30T08:41",
    "last_seen": "2026-12-30T08:41"
+  },
+  {
+   "id": "17cb8eb01702298d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Piazza Beccaria divide. Luci e ombre sulla zona rinnovata: \"Troppo cemento, volevamo più verde\"",
+   "summary": "Firenze, 30 dicembre 2026 – \"In piazza non c’è del verde. Hanno cementificato tutto. Quando arriverà l’estate qui farà caldissimo e quindi da maggio in poi chi è che si fermerà qua?\" si chiede Angelica Corti, proprietaria di un negozio in piazza Beccaria . I lavori per la riqualificazione dello spi…",
+   "link": "https://www.lanazione.it/firenze/cronaca/beccaria-divide-residenti-e-negozianti-aba44d4e",
+   "published": "2026-12-30T06:10",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1349,7 +1421,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "2ccb34b044ba50ea",
@@ -1367,7 +1439,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -1385,7 +1457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -1403,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -1421,7 +1493,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "616125d7322c3415",
@@ -1439,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "a175172e1870e0b2",
@@ -1457,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "030764f6edd5e614",
@@ -1477,7 +1549,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -1495,7 +1567,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "29754b641d90c4dc",
@@ -1513,7 +1585,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T01:44",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1549,7 +1621,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "a386167d5d4a4f7e",
@@ -1567,7 +1639,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "232a2ece764327ff",
@@ -1585,7 +1657,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -1603,7 +1675,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "f52f70a25d308406",
@@ -1693,7 +1765,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1711,7 +1783,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "4f10ad9944e14ff1",
@@ -1729,7 +1801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "043076b5f72f826e",
@@ -1765,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "8439c10b4892e913",
@@ -1783,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "bba7e56a0aeacd87",
@@ -1801,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "5f17b92f384ee3fd",
@@ -1819,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -1837,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "04d645f444089997",
@@ -1855,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "343039e76c2e1402",
@@ -1873,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T04:38",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "339cf5c3a06eac53",
@@ -1927,7 +1999,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "3f049d3281ccb7f0",
@@ -1963,7 +2035,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "5c639e27c9f39f05",
@@ -1981,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "1d3f2c0931120457",
@@ -1999,7 +2071,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "e096cbe1f617206f",
@@ -2035,7 +2107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -2107,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -2179,7 +2251,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "f8aeca16740a508a",
@@ -3693,7 +3765,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-30T08:41"
+   "last_seen": "2026-12-30T16:31"
   },
   {
    "id": "740133dae7c5622c",
@@ -7350,24 +7422,6 @@
    "last_seen": "2026-12-10T20:12"
   },
   {
-   "id": "68a969ebcb950ef2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Des appels à la grève lancés dans les aéroports de Paris et chez Air France avant Noël",
-   "summary": "Les syndicats des aéroports de Paris protestent pour l'emploi et les rémunérations, et ceux d'Air France pour leurs indemnités de départ à la retraite.",
-   "link": "https://www.franceinfo.fr/economie/greve/des-appels-a-la-greve-lances-dans-les-aeroports-de-paris-et-chez-air-france-avant-noel_8321538.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-09T12:30",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
-  },
-  {
    "id": "619257153fc323a0",
    "zone": "montpellier",
    "affects": [],
@@ -7384,24 +7438,6 @@
    "soon": false,
    "first_seen": "2026-12-09T13:40",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "e7eb1cae2308e4e3",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Stellantis, protesta a Mirafiori dopo la cacciata dei 330 interinali. Intanto Urso continua a credere alle promesse",
-   "summary": "Un presidio davanti ai cancelli dopo l’ennesimo passo verso la dismissione della storica fabbrica di Mirafiori . È stata questa la protesta inscenata dalla Fiom-Cgil di Torino dopo la decisione di Stellantis di non rinnovare i 330 operai interinali , in scadenza a fine dicembre , assunti un anno fa…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/09/stellantis-protesta-a-mirafiori-dopo-la-cacciata-dei-330-interinali-intanto-urso-continua-a-credere-alle-promesse/8597013/",
-   "published": "2026-12-09T11:30",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "4a6585cb4285ed81",
@@ -7744,24 +7780,6 @@
    "soon": false,
    "first_seen": "2026-12-07T15:54",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "67260ca7a729180f",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "I residenti alzano la voce: \"Piazza ‘invasa’ dai locali. L’ambulanza non ci passa\"",
-   "summary": "Dehors più ampi anche nel 2027. Machi vive in centro storico chiede di essere ascoltato. La decisione della giunta di prorogare per un altro anno le agevolazioni per l’occupazione del suolo pubblico di bar e ristoranti preoccupa i residenti di piazzetta San Martino e delle zone limitrofe, che torna…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-residenti-alzano-la-voce-9dc6ffb6",
-   "published": "2026-12-07T04:19",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T13:40"
   },
   {
    "id": "7b47aa744ee6df36",
