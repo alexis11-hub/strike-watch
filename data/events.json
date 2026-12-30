@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T20:45",
+ "updated": "2026-12-30T01:44",
  "events": [
   {
    "id": "1eace60579e9b245",
@@ -1226,24 +1226,6 @@
    "last_seen": "2026-12-09T13:40"
   },
   {
-   "id": "04cf5f6033c287fb",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_tos",
-   "source": "ANSA 托斯卡纳",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Corteo studenti a Firenze, ventenne resta agli arresti a casa",
-   "summary": "Lo ha deciso il gip: contestato recente reato di violenza organizzata in manifestazioni",
-   "link": "https://www.ansa.it/toscana/notizie/2026/12/07/corteo-studenti-a-firenze-ventenne-resta-agli-arresti-a-casa_956758d3-7dd2-49e6-ba88-c62af1760d8f.html",
-   "published": "2026-12-07T14:54",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
    "id": "67db34912406628c",
    "zone": "firenze",
    "affects": [],
@@ -1262,24 +1244,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "525c08aa13a235ad",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Scontri al corteo studentesco, convalidato l’arresto del presunto aggressore. Con le nuove norme rischia cinque anni di carcere e multa fino a 20mila euro",
-   "summary": "Firenze, 7 dicembre 2026 – Il giudice per le indagini preliminari del Tribunale di Firenze ha convalidato l’arresto del ventenne fermato durante gli scontri avvenuti nel corso della manifestazione studentesca del 4 dicembre nel centro storico del capoluogo toscano. Per il giovane è stata disposta l…",
-   "link": "https://www.lanazione.it/firenze/cronaca/scontri-corteo-arresti-domiciliari-mc2dmh75",
-   "published": "2026-12-07T12:18",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1290,12 +1254,30 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-29T20:45",
+   "published": "2026-12-30T01:44",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
+  },
+  {
+   "id": "29754b641d90c4dc",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Elio e le Storie Tese in piazza per dare l'avvio al 2027: “Oggi i cachi sono marci, resistere 47 anni è un miracolo”",
+   "summary": "Scandicci, 30 dicembre 2026 - Sarà un concerto dove tutti potranno cantare, dove i successi degli Elio e Le Storie Tese prenderanno il loro spazio in piazzale della Resistenza. Un modo per dare l’avvio al 2027, immersi nei brani di un gruppo che ha fatto la storia della musica italiana. Perché il 3…",
+   "link": "https://www.lanazione.it/firenze/cultura/cesareo-elio-storie-tese-scandicci-2027-fgntmk7m",
+   "published": "2026-12-30T01:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T01:44",
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1331,7 +1313,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "a386167d5d4a4f7e",
@@ -1349,7 +1331,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "232a2ece764327ff",
@@ -1367,7 +1349,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -1385,7 +1367,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "f52f70a25d308406",
@@ -1475,7 +1457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1493,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "4f10ad9944e14ff1",
@@ -1511,7 +1493,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "043076b5f72f826e",
@@ -1547,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "8439c10b4892e913",
@@ -1565,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "bba7e56a0aeacd87",
@@ -1583,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "5f17b92f384ee3fd",
@@ -1601,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -1619,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "04d645f444089997",
@@ -1637,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "343039e76c2e1402",
@@ -1655,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T04:38",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "339cf5c3a06eac53",
@@ -1673,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "c1ae90159ffd42b4",
@@ -1709,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "3f049d3281ccb7f0",
@@ -1745,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "5c639e27c9f39f05",
@@ -1763,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "1d3f2c0931120457",
@@ -1781,7 +1763,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "e096cbe1f617206f",
@@ -1817,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -1835,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "01a0b45975c08878",
@@ -1871,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "664f7f7665be4351",
@@ -1889,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -1907,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "c637464f8df894f3",
@@ -1961,7 +1943,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "f8aeca16740a508a",
@@ -1979,7 +1961,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-27T20:00",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "0d28e5d6ccdecf38",
@@ -2105,7 +2087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "77797fcf70f6dd70",
@@ -2123,7 +2105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-27T08:44",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "c2ee5781cf7c65d1",
@@ -2483,7 +2465,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-25T16:45",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "aee95ae3bb25bd39",
@@ -3475,7 +3457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-29T20:45"
+   "last_seen": "2026-12-30T01:44"
   },
   {
    "id": "740133dae7c5622c",
@@ -7330,24 +7312,6 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
-   "id": "a56fdca2ef826d67",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"C'est dégueulasse d'en faire tomber un ou deux au hasard\" : rassemblement à Marseille contre des exclusions de lycéens décidées en conseil de discipline",
-   "summary": "Le ministre de l'Éducation réclamait, depuis la mi-novembre, de systématiser les sanctions disciplinaires contre les élèves participant à des blocages. Alors qu'un millier d'élèves, partout en France, a été exclu, un rassemblement à Marseille proteste contre certaines sanctions trop sévères lors de…",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/reportage-c-est-degueulasse-d-en-faire-tomber-un-ou-deux-au-hasard-rassemblement-a-marseille-contre-des-exclusions-de-lyceens-decidees-en-conseil-de-discipline_8320611.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-08T20:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
    "id": "e6f5b5d05fd0d628",
    "zone": "it_national",
    "affects": [],
@@ -7364,24 +7328,6 @@
    "soon": false,
    "first_seen": "2026-12-09T01:42",
    "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "f340419eb377d1af",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Germania, proteste in quasi 250 città per l’elezione in Sassonia-Anhalt del governatore Afd – Video",
-   "summary": "La vittoria del candidato di estrema destra Ulrich Siegmund in Sassonia – Anhalt ha scatenato diverse proteste . Già questa mattina, prima dell’annuncio, centinaia di manifestanti si erano radunati davanti alla stazione centrale di Magdeburgo per marciare verso il parlamento regionale. Una volta ar…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/08/proteste-afd-siegmund-sassonia-anhalt-video/8596502/",
-   "published": "2026-12-08T18:52",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "c4ad797974b3cad6",
@@ -7436,24 +7382,6 @@
    "soon": false,
    "first_seen": "2026-12-08T15:58",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "8c4dfaeee17a07c8",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Des soldats retirés d’Europe, l’aide à l’Ukraine suspendue… Donald Trump menace l’Occident en cas de blocage budgétaire de l’administration américaine",
-   "summary": "Donald Trump a menacé lundi 7 décembre de retirer des troupes américaines d’Asie et d’Europe et de réduire encore l’aide à l’Ukraine si le Congrès n’évite pas une paralysie budgétaire à Noël. Les élus ont jusqu’à...",
-   "link": "https://www.midilibre.fr/2026/12/08/des-soldats-retires-deurope-laide-a-lukraine-suspendue-donald-trump-menace-loccident-en-cas-de-blocage-budgetaire-de-ladministration-americaine-13692015.php",
-   "published": "2026-12-08T07:57",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "fa5739a848859a96",
@@ -7528,60 +7456,6 @@
    "last_seen": "2026-12-10T20:12"
   },
   {
-   "id": "edc1af52a863061b",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "REPLAY Mobilisation de la jeunesse : le gouvernement a dévoilé de nouvelles mesures en réponse à la colère des lycéens et des étudiants",
-   "summary": "Réforme des bourses, 30 000 places supplémentaires dans le supérieur à la rentrée, allégement des emplois du temps et du contrôle continu en 1re au lycée… Le gouvernement a dévoilé lundi 7 décembre de nouvelles...",
-   "link": "https://www.midilibre.fr/2026/12/07/en-direct-mobilisation-de-la-jeunesse-sebastien-lecornu-va-repondre-aux-lyceens-et-aux-etudiants-suivez-les-annonces-du-premier-ministre-13690824.php",
-   "published": "2026-12-07T20:03",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
-   "id": "4f0fe64317e77073",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "40 ans du MHR, épisode 2/7. 1986-1998 : de la montée du club au plus haut niveau jusqu’à une grève historique, récit de douze années fondatrices pour le MRC",
-   "summary": "40 ans de Montpellier Hérault Rugby (2/7). 1986-1998, Montpellier s’inscrit sur la carte du rugby français. Après sa création, le club arrive à atteindre le plus haut niveau possible sur le territoire. Des victoires...",
-   "link": "https://www.midilibre.fr/2026/12/07/40-ans-du-mhr-episode-27-1986-1998-de-la-montee-du-club-au-plus-haut-niveau-jusqua-une-greve-historique-recit-de-douze-annees-fondatrices-pour-le-mrc-13686363.php",
-   "published": "2026-12-07T19:46",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
-   "id": "6879de07fafcb62e",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Grève des cliniques privées : \"Moins de 2 000 euros par mois avec 38 ans d’ancienneté… On est à la fin d’un système\"",
-   "summary": "Quatre syndicats appellent à la mobilisation dans les cliniques et Ehpad privés, ce lundi 7 décembre, pour réclamer des hausses de salaires. Plus d’une centaine de salariés de la clinique Saint-Jean, à Saint-Jean-de...",
-   "link": "https://www.midilibre.fr/2026/12/07/greve-des-cliniques-privees-moins-de-2000-euros-par-mois-avec-38-ans-danciennete-on-est-a-la-fin-dun-systeme-13690447.php",
-   "published": "2026-12-07T17:26",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-09T01:42"
-  },
-  {
    "id": "9ae026329766080c",
    "zone": "it_national",
    "affects": [],
@@ -7634,24 +7508,6 @@
    "soon": false,
    "first_seen": "2026-12-07T15:54",
    "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "0640d1ca0c45f1ec",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mi appello alla Costituzione americana",
-   "summary": "Cara Firenze, ma arrivare all’università in autobus è diventato un’incognita? Scrivo come madre, ma soprattutto come cittadina che si chiede quanto ancora si possa considerare normale una situazione del genere. Mia figlia frequenta l’università a Firenze e poterla raggiungere utilizza la linea urba…",
-   "link": "https://www.lanazione.it/firenze/cronaca/mi-appello-alla-costituzione-americana-15b8f954",
-   "published": "2026-12-07T04:32",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-09T01:42"
   },
   {
    "id": "67260ca7a729180f",
