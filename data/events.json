@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-30T16:31",
+ "updated": "2026-12-30T22:28",
  "events": [
+  {
+   "id": "e6d9aa5124ecca08",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "lemonde",
+   "source": "Le Monde",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Mouvement lycéen : après les menaces de mort adressées à Nathanaël Combary, visage médiatique de la mobilisation, plusieurs enquêtes ouvertes",
+   "summary": "L’étudiant de 18 ans, ancien président de Renouveau lycéen, est devenu une figure des manifestations lycéennes. Courriers de menaces lui reprochant de se « gauchiser », cyberharcèlement, injures racistes et homophobes en ligne… Son cas est un exemple de la violence à laquelle ont été confrontés plu…",
+   "link": "https://www.lemonde.fr/societe/article/2026/12/30/mouvement-lyceen-apres-les-menaces-de-mort-adressees-a-nathanael-combary-visage-mediatique-de-la-mobilisation-plusieurs-enquetes-ouvertes_6826613_3224.html",
+   "published": "2026-12-30T17:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-30T22:28",
+   "last_seen": "2026-12-30T22:28"
+  },
   {
    "id": "df80e293704d0c77",
    "zone": "firenze",
@@ -17,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "1eace60579e9b245",
@@ -1262,6 +1280,42 @@
    "last_seen": "2026-12-10T04:34"
   },
   {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2026-12-30T22:28",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2026-12-30T22:28"
+  },
+  {
+   "id": "f177507f24192633",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Rita Bernardini sospende dopo 37 giorni lo sciopero della fame per chiedere misure contro il sovraffollamento carcerario",
+   "summary": "Rita Bernardini , presidente di Nessuno tocchi Caino , ha deciso di sospendere dopo 37 giorni lo sciopero della fame iniziato il 24 novembre scorso per sollecitare governo e Parlamento ad adottare provvedimenti urgenti contro il sovraffollamento carcerario . La decisione, si legge in una nota, è ma…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/30/sciopero-fame-bernardini-sovraffollamento-carceri-notizie/8616438/",
+   "published": "2026-12-30T17:48",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-30T22:28",
+   "last_seen": "2026-12-30T22:28"
+  },
+  {
    "id": "1176a888d783b5a9",
    "zone": "milano",
    "affects": [],
@@ -1277,25 +1331,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-30T16:31"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-30T16:31",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "2e014e17092737fe",
@@ -1313,7 +1349,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -1331,7 +1367,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "1f57897401191960",
@@ -1349,7 +1385,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "2e575943c4b4f703",
@@ -1385,7 +1421,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1421,7 +1457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "2ccb34b044ba50ea",
@@ -1439,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -1457,7 +1493,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -1475,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -1493,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "616125d7322c3415",
@@ -1511,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "a175172e1870e0b2",
@@ -1529,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "030764f6edd5e614",
@@ -1549,7 +1585,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -1567,7 +1603,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "29754b641d90c4dc",
@@ -1585,7 +1621,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T01:44",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1621,7 +1657,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "a386167d5d4a4f7e",
@@ -1639,7 +1675,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "232a2ece764327ff",
@@ -1657,7 +1693,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -1675,7 +1711,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "f52f70a25d308406",
@@ -1765,7 +1801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1783,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "4f10ad9944e14ff1",
@@ -1801,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "043076b5f72f826e",
@@ -1837,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "8439c10b4892e913",
@@ -1855,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "bba7e56a0aeacd87",
@@ -1873,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "5f17b92f384ee3fd",
@@ -1891,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -1909,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "04d645f444089997",
@@ -1927,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "343039e76c2e1402",
@@ -1945,7 +1981,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T04:38",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "339cf5c3a06eac53",
@@ -2035,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "5c639e27c9f39f05",
@@ -2071,7 +2107,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "e096cbe1f617206f",
@@ -2107,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -2179,7 +2215,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -3765,7 +3801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-30T16:31"
+   "last_seen": "2026-12-30T22:28"
   },
   {
    "id": "740133dae7c5622c",
