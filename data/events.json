@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:55",
+ "updated": "2026-12-31T10:00",
  "events": [
   {
    "id": "e6d9aa5124ecca08",
@@ -17,7 +17,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T22:28",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "df80e293704d0c77",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "1eace60579e9b245",
@@ -1226,60 +1226,6 @@
    "last_seen": "2026-12-10T20:12"
   },
   {
-   "id": "d3c8f5b8a26337b6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Tredicesime. In regione 3,6 miliardi",
-   "summary": "↪In Toscana sono in arrivo 3,6 miliardi di tredicesime. I dati Inps sono stati elaborati dalla Cgia di Mestre. La Toscana è la settima regione d’Italia per importo complessivo. A beneficiare delle mensilità aggiuntive saranno circa 19 milioni di lavoratori dipendenti e 16,5 milioni di pensionati in…",
-   "link": "https://www.lanazione.it/firenze/cronaca/tredicesime-in-regione-36-miliardi-46d5874e",
-   "published": "2026-12-09T04:38",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "eeb665c85ed380e8",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Si accende il Natale in Toscana: città prese d’assalto per l’Immacolata, muro umano a Firenze per l’albero",
-   "summary": "Firenze, 8 dicembre 2026 – Città e centri storici presi d’assalto per l’Immacolata. Un 8 dicembre dedicato allo shopping natalizio e alla visita di monumenti e città d’arte quello che si è vissuto in Toscana. Tantissimi i visitatori arrivati da un po’ tutta Italia. Molti, usufruendo del ponte, hann…",
-   "link": "https://www.lanazione.it/firenze/cronaca/natale-2026-toscana-aj1hz7ug",
-   "published": "2026-12-08T18:23",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "67db34912406628c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Corteo degli studenti a Firenze, ventenne resta agli arresti a casa",
-   "summary": "Lo ha deciso il gip: 'Contestato recente reato di violenza organizzata in manifestazioni'",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/corteo-degli-studenti-a-firenze-ventenne-resta-agli-arresti-a-casa_cedb3039-a5c5-4bf2-a5b8-0cf948468ce9.html",
-   "published": "2026-12-07T14:37",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1290,12 +1236,210 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-31T02:55",
+   "published": "2026-12-31T10:00",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "681da17ccdff0315",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Le syndicat Samu-Urgences de France appelle à une grève à partir de ce lundi et \"sans limitation de durée\"",
+   "summary": "Le syndicat d'urgentistes Samu-Urgences de France lance jeudi un appel à la grève à partir du lundi 4 janvier et \"sans limitation de durée\". Il pointe \"l'absence de réponses\" face à \"des difficultés d'accès à l'hospitalisation\", \"un manque de moyens humains\" et \"des équipes épuisées\".",
+   "link": "https://www.ici.fr/infos/sante-sciences/le-syndicat-samu-urgences-de-france-appelle-a-une-greve-a-partir-du-4-janvier-sans-limitation-de-duree-5861761?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-31T09:51",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "dd262f5ca8218505",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Addio ex palazzo Publiacqua. Demolizione show a Bellariva. In arrivo 21 appartamenti",
+   "summary": "Nel tardo pomeriggio di eri dell’ex palazzo di Publiacqua a Bellariva era rimasto ben poco. Le grandi gru in azione fin dalla mattina, gli operai al lavoro e un continuo via vai di residenti che si sono fermati ad assistere alle operazioni di demolizione che hanno cambiato una skyline a suo modo ‘s…",
+   "link": "https://www.lanazione.it/firenze/cronaca/addio-ex-palazzo-publiacqua-demolizione-3181e451",
+   "published": "2026-12-31T06:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "172125ae0c4690e5",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Le piazze si trasformano in disco. E Castel Sismondo prende fuoco",
+   "summary": "Stasera c’è chi aspetterà il 2027 con il naso all’insù, chi avrà già un bicchiere in mano in mezzo alla folla o chi si scatenerà in pista fino al mattino. In Riviera il Capodanno non ha un solo copione: basta spostarsi di qualche chilometro per cambiare musica, atmosfera e orari. Il viaggio nella n…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/le-piazze-si-trasformano-in-2ab0bac8",
+   "published": "2026-12-31T06:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "0ff853abfef089d1",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "I conti in tasca a San Silvestro. Piada in strada o cenone gourmet. Da 12 a 900 euro per brindare",
+   "summary": "Una piadina mangiata al volo, uno spritz e poi tutti in piazza ad aspettare la mezzanotte ballando e cantando a squarciagola. Oppure un cenone in un ristorante stellato con un menù gourmet, una notte in un albergo di lusso e il taxi per rientrare. Il conto? Da 12,50 euro per i festeggiamenti all’in…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/i-conti-in-tasca-a-73c489f0",
+   "published": "2026-12-31T06:00",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "ed9e0807271d5920",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Lei ha 60 anni, lui 91 sfondano il posto di blocco. Folle fuga nella notte",
+   "summary": "firenze Una situazione grottesca che ha rischiato di diventare pericolosa per i protagonisti. Una donna di 61 anni in auto con un novantenne e il figlio di lui, sessant’anni, tutti residenti in provincia di Pistoia, che scappa all’alt imposto dai carabinieri. Un lungo inseguimento – anche controman…",
+   "link": "https://www.lanazione.it/firenze/cronaca/lei-ha-60-anni-7270f4e2",
+   "published": "2026-12-31T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "63cd8ccd99856480",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Capodanno sotto scorta. La polizia alza la guardia. Treni e movida nel mirino",
+   "summary": "La questura di Rimini stringe le maglie dei controlli in vista del Capodanno, con pattuglie in strada tra Rimini e Riccione, in stazione, all’aeroporto e nelle zone della movida. Quasi 400 persone identificate in una giornata soltanto, quella di martedì. I controlli hanno portato a due denunce, due…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/capodanno-sotto-scorta-la-polizia-757d459b",
+   "published": "2026-12-31T05:51",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "9448d5ca100da196",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Antipasto di Capodanno con Clara . Le sue hit fanno ballare il pubblico",
+   "summary": "Quattro mesi d’attesa, più di qualche grado in meno e un pubblico da piena estate. Clara si è fatta perdonare ieri sera il forfait di agosto, richiamando una folla davanti al Grand Hotel di Riccione. Un bel colpo d’occhio per il debutto della Lungomare music arena , il nuovo palcoscenico affacciato…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/antipasto-di-capodanno-con-clara-e24ecdf3",
+   "published": "2026-12-31T05:34",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "9630c5a3a68ab07e",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Scritte ‘irregolari’ sulle vetrine. Oltre duecento multe ai negozi",
+   "summary": "Il ‘regalo’ post natalizio, decisamente poco gradito, è stato recapitato a centinaia di commercianti sestesi, via Pec, il 28 dicembre. Sarebbero circa 200 i negozi, bar, attività , in particolare del centro sestese, che hanno ricevuto in questi giorni da Ica Spa, gestore per conto del Comune del Ca…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scritte-irregolari-sulle-vetrine-oltre-9f26c9e7",
+   "published": "2026-12-31T05:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "e48aed1a4afe8f7d",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Ordinanza anti-botti. Rischio multe fino a 500 euro",
+   "summary": "GREVE IN CHIANTI Capodanno senza botti : scatta l’ordinanza fino a dopo il giorno della Befana. Multe fino a 500 euro. Da oggi, ultimo giorno dell’anno, al 7 gennaio 2027 a Greve in Chianti scatta lo stop ai botti di Capodanno. Con una nuova ordinanza firmata dal sindaco Paolo Sottani, il Comune vi…",
+   "link": "https://www.lanazione.it/firenze/cronaca/ordinanza-anti-botti-rischio-multe-fino-209853b7",
+   "published": "2026-12-31T04:45",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "5408d9c402d16571",
+   "zone": "sanmarino",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "San Marino balla verso il 2027. Musica e brindisi sotto le stelle alla festa in Piazza Sant’Agata",
+   "summary": "Quando l’ultima pagina del calendario sta per essere strappata, il centro storico smette di guardare indietro e sceglie la musica per dare forma al nuovo anno. Nella notte di San Silvestro, Piazza Sant’Agata questa sera lascia da parte la sua quiete abituale per trasformarsi in una pista da ballo s…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/san-marino-balla-verso-il-e839df19",
+   "published": "2026-12-31T04:44",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
+  },
+  {
+   "id": "778e3f16fe15a0c3",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "\"Cavo mangiato dai topi\". Black out e maxi disagi. Salaiole resta isolata",
+   "summary": "Si può rimanere senza rete telefonica e internet a causa… dei topi? A Borgo San Lorenzo, nella frazione di Salaiole – Sant’Ansano pare che siano stati proprio i roditori a causare un black-out che sta mettendo in grave difficoltà famiglie e attività lavorative di quell’area. E’ da Natale che nella…",
+   "link": "https://www.lanazione.it/firenze/cronaca/cavo-mangiato-dai-topi-black-1eaec23b",
+   "published": "2026-12-31T04:37",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T10:00",
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "f177507f24192633",
@@ -1331,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "2e014e17092737fe",
@@ -1349,7 +1493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -1367,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "1f57897401191960",
@@ -1385,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "2e575943c4b4f703",
@@ -1421,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1457,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "2ccb34b044ba50ea",
@@ -1475,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -1493,7 +1637,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -1511,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -1529,7 +1673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "616125d7322c3415",
@@ -1547,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "a175172e1870e0b2",
@@ -1565,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "030764f6edd5e614",
@@ -1585,7 +1729,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -1603,7 +1747,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "29754b641d90c4dc",
@@ -1621,7 +1765,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T01:44",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1657,7 +1801,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "a386167d5d4a4f7e",
@@ -1675,7 +1819,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "232a2ece764327ff",
@@ -1693,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -1711,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "f52f70a25d308406",
@@ -1801,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1819,7 +1963,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "4f10ad9944e14ff1",
@@ -1837,7 +1981,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "043076b5f72f826e",
@@ -1873,7 +2017,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "8439c10b4892e913",
@@ -1927,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -2107,7 +2251,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "e096cbe1f617206f",
@@ -2143,7 +2287,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T23:12",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "b2e26ee1a79920f3",
@@ -2215,7 +2359,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -3801,7 +3945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-31T02:55"
+   "last_seen": "2026-12-31T10:00"
   },
   {
    "id": "740133dae7c5622c",
@@ -7332,24 +7476,6 @@
    "last_seen": "2026-12-10T20:12"
   },
   {
-   "id": "547f5a294aa78e84",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Vainqueur à Stuttgart, Lille enchaîne un deuxième succès en Ligue des champions et entretient l'espoir d'une qualification en barrages",
-   "summary": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
-   "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-09T22:53",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
    "id": "aac946070216ef3c",
    "zone": "firenze",
    "affects": [],
@@ -7404,24 +7530,6 @@
    "last_seen": "2026-12-11T10:14"
   },
   {
-   "id": "094e3be24ff51af9",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Philippe Joutard, l’emblématique historien des camisards et du protestantisme cévenol, s’est éteint",
-   "summary": "L’ancien président du Club cévenol pendant plus de vingt-cinq ans avait 91 ans. Il a marqué toute une génération de lecteurs et de chercheurs. Il a défendu l’idée que les Cévennes étaient un patrimoine culturel tout...",
-   "link": "https://www.midilibre.fr/2026/12/09/philippe-joutard-lemblematique-historien-des-camisards-et-du-protestantisme-cevenol-sest-eteint-13693865.php",
-   "published": "2026-12-09T17:23",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
    "id": "b01cd7b8b2ebe005",
    "zone": "sanmarino",
    "affects": [],
@@ -7456,60 +7564,6 @@
    "soon": false,
    "first_seen": "2026-12-10T04:34",
    "last_seen": "2026-12-10T20:12"
-  },
-  {
-   "id": "619257153fc323a0",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "Ils avaient pourtant réalisé toutes les démarches : ces retraités attendent depuis des mois les 40 000 euros de MaPrimeRévov'",
-   "summary": "À Vorey-sur-Arzon, en Haute-Loire, une famille attend depuis plus d’un an près de 40 000 euros de MaPrimeRénov’. Alain a menacé d’entamer une grève de la faim. Après avoir reçu le couple le 7 décembre, les services de...",
-   "link": "https://www.midilibre.fr/2026/12/09/ils-avaient-pourtant-realise-toutes-les-demarches-ces-retraites-attendent-depuis-des-mois-les-40-000-euros-de-maprimerevov-13693761.php",
-   "published": "2026-12-09T12:24",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "4a6585cb4285ed81",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Je n’ai qu’une envie c’est de m’en aller\" : le ras-le-bol des commerçants montpelliérains face aux blocus à répétition de l’Université Paul-Valéry",
-   "summary": "Les commerces situés dans le quartier des universités, au nord de Montpellier, subissent de plein fouet la désaffection des campus. Après deux mois de blocages à répétition, ils déplorent une baisse de moitié de leur...",
-   "link": "https://www.midilibre.fr/2026/12/09/je-nai-quune-envie-cest-de-men-aller-le-ras-le-bol-des-commercants-montpellierains-face-aux-blocus-a-repetition-de-luniversite-paul-valery-13692273.php",
-   "published": "2026-12-09T11:26",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "969a8d403408775d",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il récupère sa maison après un squat et veut faire des travaux : la mairie s’y oppose et veut transformer son bien en commerce",
-   "summary": "À Barcelone, la mairie refuse à un propriétaire allemand l’autorisation de réparer sa maison après une occupation illégale, à Vila de Gràcia. Elle exige un usage commercial au premier étage ; le tribunal administratif...",
-   "link": "https://www.midilibre.fr/2026/12/09/il-recupere-sa-maison-apres-un-squat-et-veut-faire-des-travaux-la-mairie-sy-oppose-et-veut-transformer-son-bien-en-commerce-13692675.php",
-   "published": "2026-12-09T07:16",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "5da943038a2e6f55",
@@ -7602,24 +7656,6 @@
    "last_seen": "2026-12-12T03:24"
   },
   {
-   "id": "86c5285660016dae",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "\"Mes collègues ne dorment plus\" : toute la police municipale de Mende en arrêt de travail",
-   "summary": "Dénonçant des pressions et des moqueries de la part de deux élus de la majorité, les agents envisagent de déposer une plainte collective. Le maire, Patrice Saint-Léger, appelle à la réflexion.",
-   "link": "https://www.midilibre.fr/2026/12/08/mes-collegues-ne-dorment-plus-toute-la-police-municipale-de-mende-en-arret-de-travail-13692993.php",
-   "published": "2026-12-08T20:52",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
    "id": "e6f5b5d05fd0d628",
    "zone": "it_national",
    "affects": [],
@@ -7654,42 +7690,6 @@
    "soon": false,
    "first_seen": "2026-12-09T01:42",
    "last_seen": "2026-12-10T20:12"
-  },
-  {
-   "id": "3792582d54f90947",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il coro della Compagnia di Babbo Natale canta con la sindaca Funaro: al via le feste in città",
-   "summary": "Firenze, 8 dicembre 2026 – Tanti cappelli rossi, le più tradizionali canzoni natalizie e un’ Arengario di Palazzo Vecchio vestito a festa. È cominciato così, nel pomeriggio dell’Immacolata, il conto alla rovescia verso il Natale fiorentino . Protagonisti i componenti del coro della Compagnia di Bab…",
-   "link": "https://www.lanazione.it/firenze/cronaca/via-al-natale-fiorentino-funaro-compagnia-babbo-natale-gy8mkjtj",
-   "published": "2026-12-08T16:35",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "9d98445341964c45",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "La Piana accende l’atmosfera. Maxi luminarie per le vie e il Natale si fa più grande",
-   "summary": "Firenze, 8 dicembre 2026 – Se il Natale è la festa della luce, i Comuni della Piana fiorentina sembrano aver preso molto seriamente la definizione. Le luminarie , spesso anche maxi, rappresentano infatti un tratto costante nell’area fiorentina. Sesto Fiorentino, Campi Bisenzio e Calenzano A Sesto F…",
-   "link": "https://www.lanazione.it/firenze/cosa-fare/natale-piana-fiorentina-972a6abb",
-   "published": "2026-12-08T08:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-08T15:58",
-   "last_seen": "2026-12-10T04:34"
   },
   {
    "id": "fa5739a848859a96",
@@ -7762,78 +7762,6 @@
    "soon": false,
    "first_seen": "2026-12-08T04:44",
    "last_seen": "2026-12-10T20:12"
-  },
-  {
-   "id": "9ae026329766080c",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Al presidio davanti alla Scala cartonati di Meloni, ministri e Sala con fucili",
-   "summary": "I manifestanti: \"Date il benvenuto ai signori della guerra\"",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/al-presidio-davanti-alla-scala-cartonati-di-meloni-ministri-e-sala-con-fucili_52e24832-0ada-4c46-b3fa-6e7abbc19b03.html",
-   "published": "2026-12-07T17:10",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-08T04:44",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "19588913062321cc",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Sit in non preavvisato, sanzione decreto sicurezza a consigliera Fvg",
-   "summary": "Primo caso in Italia; prevista una multa da mille a 10mila euro",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/07/sit-in-non-preavvisato-sanzione-decreto-sicurezza-a-consigliera-fvg_18795ead-e7c1-430d-90bc-69bbb68f969e.html",
-   "published": "2026-12-07T13:32",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "90331440c67cd952",
-   "zone": "rimini",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Dallo scivolo per le nozze di Fedez e Chiara Ferragni ai presepi di ghiaccio, il sogno di Davide: “A Rimini lavorerei anche gratis”",
-   "summary": "Rimini, 7 dicembre 2026 — A Lignano Pineta il suo presepe di ghiaccio è già una delle attrazioni del Natale , ma il sogno di Davide Ruggieri resta quello di portare le proprie sculture nel cuore della sua città. Il riminese , titolare di Artice , ha inaugurato sabato il nuovo Pineta Ice Christmas c…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/fedez-chiara-ferragni-ruggieri-ghiaccio-nh9et0di",
-   "published": "2026-12-07T12:07",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-07T15:54",
-   "last_seen": "2026-12-10T04:34"
-  },
-  {
-   "id": "7b47aa744ee6df36",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "libertas",
-   "source": "Libertas.sm",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "San Marino, conclusa l’indagine sui fabbisogni delle imprese: i dati guideranno la formazione professionale",
-   "summary": "SAN MARINO – Si è conclusa lunedì 30 novembre la seconda rilevazione sui fabbisogni formativi e occupazionali delle imprese sammarinesi, L'articolo San Marino, conclusa l’indagine sui fabbisogni delle imprese: i dati guideranno la formazione professionale proviene da libertas .",
-   "link": "https://www.libertas.sm/san-marino-conclusa-lindagine-sui-fabbisogni-delle-imprese-i-dati-guideranno-la-formazione-professionale/",
-   "published": "2026-12-01T14:02",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-01T23:49",
-   "last_seen": "2026-12-10T04:34"
   }
  ]
 }

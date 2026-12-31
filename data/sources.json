@@ -5,7 +5,7 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 554,
+  "ms": 539,
   "error": ""
  },
  {
@@ -14,52 +14,16 @@
   "ok": true,
   "items": 40,
   "kept": 3,
-  "ms": 341,
-  "error": ""
- },
- {
-  "id": "libertas",
-  "name": "Libertas.sm",
-  "ok": true,
-  "items": 100,
-  "kept": 2,
-  "ms": 1093,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 63,
-  "kept": 7,
-  "ms": 1137,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 17,
-  "ms": 1196,
+  "ms": 299,
   "error": ""
  },
  {
   "id": "ansa_lom",
   "name": "ANSA 伦巴第",
   "ok": true,
-  "items": 42,
+  "items": 43,
   "kept": 3,
-  "ms": 1336,
-  "error": ""
- },
- {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
-  "ok": true,
-  "items": 21,
-  "kept": 0,
-  "ms": 1338,
+  "ms": 898,
   "error": ""
  },
  {
@@ -68,52 +32,61 @@
   "ok": true,
   "items": 26,
   "kept": 1,
-  "ms": 1359,
+  "ms": 903,
   "error": ""
  },
  {
-  "id": "ici_nat",
-  "name": "ICI 全国",
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
   "ok": true,
-  "items": 43,
+  "items": 22,
   "kept": 0,
-  "ms": 73,
+  "ms": 907,
+  "error": ""
+ },
+ {
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
+  "ok": true,
+  "items": 81,
+  "kept": 12,
+  "ms": 990,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 16,
+  "ms": 1048,
+  "error": ""
+ },
+ {
+  "id": "libertas",
+  "name": "Libertas.sm",
+  "ok": true,
+  "items": 100,
+  "kept": 2,
+  "ms": 1065,
   "error": ""
  },
  {
   "id": "lemonde",
   "name": "Le Monde",
   "ok": true,
-  "items": 16,
+  "items": 15,
   "kept": 1,
-  "ms": 243,
+  "ms": 174,
   "error": ""
  },
  {
-  "id": "franceinfo",
-  "name": "franceinfo",
+  "id": "ici_nat",
+  "name": "ICI 全国",
   "ok": true,
-  "items": 30,
-  "kept": 0,
-  "ms": 389,
-  "error": ""
- },
- {
-  "id": "ilfatto",
-  "name": "Il Fatto Quotidiano",
-  "ok": true,
-  "items": 25,
+  "items": 44,
   "kept": 1,
-  "ms": 427,
-  "error": ""
- },
- {
-  "id": "midilibre",
-  "name": "Midi Libre",
-  "ok": true,
-  "items": 100,
-  "kept": 1,
-  "ms": 960,
+  "ms": 216,
   "error": ""
  },
  {
@@ -122,16 +95,34 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 633,
+  "ms": 310,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 30,
+  "kept": 0,
+  "ms": 495,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 107,
+  "items": 100,
   "kept": 2,
-  "ms": 728,
+  "ms": 535,
+  "error": ""
+ },
+ {
+  "id": "midilibre",
+  "name": "Midi Libre",
+  "ok": true,
+  "items": 100,
+  "kept": 1,
+  "ms": 1031,
   "error": ""
  },
  {
@@ -140,7 +131,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 2837,
+  "ms": 1257,
   "error": ""
  },
  {
@@ -149,7 +140,16 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 11457,
+  "ms": 9312,
   "error": "HTTPError: HTTP Error 404: Not Found"
+ },
+ {
+  "id": "ilfatto",
+  "name": "Il Fatto Quotidiano",
+  "ok": false,
+  "items": 0,
+  "kept": 0,
+  "ms": 20346,
+  "error": "ParseError: not well-formed (invalid token): line 312, column 345"
  }
 ]
