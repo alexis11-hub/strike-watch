@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-31T10:00",
+ "updated": "2026-12-31T17:52",
  "events": [
+  {
+   "id": "1d14e24583fd30af",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "ici_nat",
+   "source": "ICI 全国",
+   "kind": "protest",
+   "severity": "high",
+   "title": "Un an après le terrible incendie de Crans-Montana, Mélanie Van de Velde témoigne : \"Je n'ai pas envie d'être en colère\"",
+   "summary": "Il y a un an, le réveillon de la Saint-Sylvestre a tourné au drame dans la station de ski de Crans-Montana en Suisse avec l'incendie du bar Le Constellation. Brûlée sur 40% de son corps, l'Angevine Mélanie Van de Velde parle de sa longue reconstruction, avec apaisement.",
+   "link": "https://www.ici.fr/pays-de-la-loire/un-an-apres-le-terrible-incendie-de-crans-montana-melanie-van-de-velde-temoigne-je-n-ai-pas-envie-d-etre-en-colere-7761872?at_medium=lien_RSS&at_locale=56",
+   "published": "2026-12-31T17:00",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
+  },
   {
    "id": "e6d9aa5124ecca08",
    "zone": "fr_national",
@@ -35,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -53,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "1eace60579e9b245",
@@ -1236,12 +1254,102 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2026-12-31T10:00",
+   "published": "2026-12-31T17:51",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "3f73bb22d2f74fe7",
+   "zone": "montpellier",
+   "affects": [],
+   "source_id": "midilibre",
+   "source": "Midi Libre",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Frappes américaines à Cuba : armée vieillissante et matériels militaires dépassés… de quoi est capable l’île face aux États-Unis ?",
+   "summary": "Cuba, visée lundi par des frappes américaines, dispose d’une armée vieillissante et de huit avions aptes au combat, selon l'IISS. L'île miserait sur une résistance populaire en cas d'invasion, mais la mobilisation...",
+   "link": "https://www.midilibre.fr/2026/12/31/frappes-americaines-a-cuba-armee-vieillissante-et-materiels-militaires-depasses-de-quoi-est-capable-lile-face-aux-etats-unis-13726366.php",
+   "published": "2026-12-31T16:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "6e909f51da9777f5",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Nuovo corteo a New York in sostegno del popolo cubano (e contro l’attacco di Trump) – Video",
+   "summary": "Negli Stati Uniti sono state organizzate diverse proteste contro la decisione di Donald Trump di attaccare Cuba. A New York, i manifestanti si sono riuniti presso la Public Library, mentre a Mar-a-Lago un corteo più piccolo ha marciato verso la residenza del tycoon per esprimere il proprio dissenso…",
+   "link": "https://www.ilfattoquotidiano.it/2026/12/31/proteste-trump-cuba-new-york-notizie/8616984/",
+   "published": "2026-12-31T13:58",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "f5dab9b3a9b0f6ba",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fiorentina, monta la protesta: carote e letame davanti al Viola Park. Striscioni anche al Franchi: “Questo clima l’avete creato voi”",
+   "summary": "Firenze, 31 dicembre 2026 – Carote e letame davanti al Viola Park , striscioni di protesta al centro sportivo e allo stadio Artemio Franchi. Si chiude così un anno solare avaro di soddisfazioni per il popolo viola, con la contestazione nei confronti della Fiorentina che assume toni sempre più duri.…",
+   "link": "https://www.lanazione.it/sport/fiorentina-monta-la-protesta-tqimvxjq",
+   "published": "2026-12-31T13:07",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "1176a888d783b5a9",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_lom",
+   "source": "ANSA 伦巴第",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Capodanno, controlli nei locali per evitare eventi tragici come a Crans",
+   "summary": "'Misure per garantire la sicurezza in piazza Duomo e nelle periferie di Milano'",
+   "link": "https://www.ansa.it/lombardia/notizie/2026/12/30/capodanno-controlli-nei-locali-per-evitare-eventi-tragici-come-a-crans_c278c4be-3219-45e4-802d-39a1ab10c570.html",
+   "published": "2026-12-31T12:27",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-30T16:31",
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "0c8e53b807e4d0db",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Le syndicat Samu-Urgences de France appelle à la grève à partir du 4 janvier pour obtenir plus de moyens",
+   "summary": "Dans un communiqué, le syndicat d'urgentistes dénonce une \"crise de trop\" et \"l'absence de réponses\" du gouvernement. Il estimé que \"la qualité, la sécurité comme la continuité des soins sont directement menacées\".",
+   "link": "https://www.franceinfo.fr/sante/hopital/urgences-et-samu/le-syndicat-samu-urgences-de-france-appelle-les-urgentistes-a-la-greve-a-partir-du-4-janvier-pour-obtenir-plus-de-moyens_8351060.html#xtor=RSS-3-[lestitres]",
+   "published": "2026-12-31T11:44",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "681da17ccdff0315",
@@ -1277,7 +1385,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "172125ae0c4690e5",
@@ -1295,7 +1403,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "0ff853abfef089d1",
@@ -1313,7 +1421,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "ed9e0807271d5920",
@@ -1331,7 +1439,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "63cd8ccd99856480",
@@ -1349,7 +1457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "9448d5ca100da196",
@@ -1367,7 +1475,25 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
+  },
+  {
+   "id": "cb3563ead01b9fdc",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Sesto Fiorentino, scritte ‘irregolari’ sulle vetrine. Oltre duecento multe ai negozi",
+   "summary": "Il ‘regalo’ post natalizio, decisamente poco gradito, è stato recapitato a centinaia di commercianti sestesi, via Pec, il 28 dicembre. Sarebbero circa 200 i negozi, bar, attività , in particolare del centro sestese, che hanno ricevuto in questi giorni da Ica Spa, gestore per conto del Comune del Ca…",
+   "link": "https://www.lanazione.it/firenze/cronaca/scritte-irregolari-sulle-vetrine-oltre-9f26c9e7",
+   "published": "2026-12-31T05:11",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2026-12-31T17:51",
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "9630c5a3a68ab07e",
@@ -1403,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "5408d9c402d16571",
@@ -1421,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "778e3f16fe15a0c3",
@@ -1439,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "f177507f24192633",
@@ -1460,24 +1586,6 @@
    "last_seen": "2026-12-31T02:55"
   },
   {
-   "id": "1176a888d783b5a9",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_lom",
-   "source": "ANSA 伦巴第",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Capodanno, controlli nei locali per evitare eventi tragici come a Crans",
-   "summary": "'Misure per garantire la sicurezza in piazza Duomo e nelle periferie di Milano'",
-   "link": "https://www.ansa.it/lombardia/notizie/2026/12/30/capodanno-controlli-nei-locali-per-evitare-eventi-tragici-come-a-crans_c278c4be-3219-45e4-802d-39a1ab10c570.html",
-   "published": "2026-12-30T17:22",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T10:00"
-  },
-  {
    "id": "2e014e17092737fe",
    "zone": "it_national",
    "affects": [],
@@ -1493,7 +1601,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -1511,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "1f57897401191960",
@@ -1565,7 +1673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1601,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "2ccb34b044ba50ea",
@@ -1619,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -1637,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -1655,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -1673,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "616125d7322c3415",
@@ -1691,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "a175172e1870e0b2",
@@ -1709,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "030764f6edd5e614",
@@ -1729,7 +1837,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -1747,7 +1855,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "29754b641d90c4dc",
@@ -1765,7 +1873,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T01:44",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1801,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "a386167d5d4a4f7e",
@@ -1819,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "232a2ece764327ff",
@@ -1837,7 +1945,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -1945,7 +2053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -1963,7 +2071,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "4f10ad9944e14ff1",
@@ -2017,7 +2125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "8439c10b4892e913",
@@ -2071,7 +2179,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "e2927f8a86bc8b7a",
@@ -2359,7 +2467,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -3945,7 +4053,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2026-12-31T10:00"
+   "last_seen": "2026-12-31T17:51"
   },
   {
    "id": "740133dae7c5622c",
