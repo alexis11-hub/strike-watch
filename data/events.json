@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:35",
+ "updated": "2027-01-01T11:50",
  "events": [
   {
    "id": "1d14e24583fd30af",
@@ -53,7 +53,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -71,7 +71,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "1eace60579e9b245",
@@ -1226,6 +1226,24 @@
    "last_seen": "2026-12-12T03:24"
   },
   {
+   "id": "38ed555c47e72194",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "franceinfo",
+   "source": "franceinfo",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "En Grande-Bretagne, des rassemblements masculinistes, inspirés des \"battles d'aura\" inquiètent les autorités",
+   "summary": "Des centaines d’adolescents se retrouvent dans des centres-villes britanniques pour des duels d’apparence, les \"mog battles\". La police a arrêté deux jeunes, soupçonnés de faire partie de la mouvance masculiniste.",
+   "link": "https://www.franceinfo.fr/monde/royaume-uni/en-grande-bretagne-des-rassemblements-masculinistes-inspires-des-battles-d-aura-inquietent-les-autorites_8351429.html#xtor=RSS-3-[lestitres]",
+   "published": "2027-01-01T12:37",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2027-01-01T11:50",
+   "last_seen": "2027-01-01T11:50"
+  },
+  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1236,12 +1254,66 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2027-01-01T03:34",
+   "published": "2027-01-01T11:50",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
+  },
+  {
+   "id": "b91f5ef3a4b41880",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Capodanno, in 60mila in piazza a Genova per il concerto di Max Pezzali",
+   "summary": "Alle 00.30 un minuto di silenzio per le vittime di Crans-Montana",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/capodanno-in-60mila-in-piazza-a-genova-per-il-concerto-di-max-pezzali_b827c523-c955-4db5-b5f7-6ab93d12c3f3.html",
+   "published": "2027-01-01T08:56",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2027-01-01T11:50",
+   "last_seen": "2027-01-01T11:50"
+  },
+  {
+   "id": "6469edd9dc7933b8",
+   "zone": "it_national",
+   "affects": [],
+   "source_id": "ilfatto",
+   "source": "Il Fatto Quotidiano",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "L’ex commissaria prefettizia Rosalba Scialla è indagata per l’occupazione abusiva del Sedil Dominova di Sorrento",
+   "summary": "L’accusa è di favoreggiamento reale , l’articolo 379 del codice penale. È contenuta nell’avviso conclusa indagine notificato al prefetto in pensione Rosalba Scialla , fino a giugno scorso commissario straordinario del Comune di Sorrento . Il Viminale la inviò a traghettare l’ente per un anno, dopo…",
+   "link": "https://www.ilfattoquotidiano.it/2027/01/01/sedil-dominova-sorrento-occupato-abusivamente-indagata-favoreggiamento-ex-commissaria-prefettizia-scialla/8615785/",
+   "published": "2027-01-01T08:02",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2027-01-01T11:50",
+   "last_seen": "2027-01-01T11:50"
+  },
+  {
+   "id": "80c6141616b458ea",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Fiorentina, è il giorno della protesta dei tifosi. La rabbia viola arriva al Viola Park",
+   "summary": "Firenze, 1 gennaio 2027 – Il nuovo anno della Fiorentina si apre nel segno della contestazione. Non poteva esserci un inizio di 2027 più amaro per il club viola, chiamato a fare i conti con una classifica preoccupante e con la rabbia di una tifoseria esasperata da mesi di delusioni. Oggi è il giorn…",
+   "link": "https://www.lanazione.it/sport/fiorentina-il-giorno-della-protesta-f9qwwh8c",
+   "published": "2027-01-01T04:12",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-01T11:50",
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "3f73bb22d2f74fe7",
@@ -1259,7 +1331,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "6e909f51da9777f5",
@@ -1295,7 +1367,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "1176a888d783b5a9",
@@ -1313,7 +1385,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "0c8e53b807e4d0db",
@@ -1367,7 +1439,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "172125ae0c4690e5",
@@ -1385,7 +1457,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "0ff853abfef089d1",
@@ -1403,7 +1475,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "ed9e0807271d5920",
@@ -1421,7 +1493,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "63cd8ccd99856480",
@@ -1439,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "9448d5ca100da196",
@@ -1457,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "cb3563ead01b9fdc",
@@ -1475,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "9630c5a3a68ab07e",
@@ -1511,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "5408d9c402d16571",
@@ -1529,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "778e3f16fe15a0c3",
@@ -1547,7 +1619,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "f177507f24192633",
@@ -1583,7 +1655,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -1655,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1691,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "2ccb34b044ba50ea",
@@ -1709,7 +1781,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -1727,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -1745,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -1763,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "616125d7322c3415",
@@ -1781,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "a175172e1870e0b2",
@@ -1799,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "030764f6edd5e614",
@@ -1819,7 +1891,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -1837,7 +1909,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "29754b641d90c4dc",
@@ -1855,7 +1927,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T01:44",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "0d4910590c04d77a",
@@ -1927,7 +1999,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T20:45",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "1ce8ac30a6187650",
@@ -2035,7 +2107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -2449,7 +2521,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -4035,7 +4107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2027-01-01T03:34"
+   "last_seen": "2027-01-01T11:50"
   },
   {
    "id": "740133dae7c5622c",
@@ -7260,60 +7332,6 @@
    "last_seen": "2026-12-12T03:24"
   },
   {
-   "id": "c00d1c8cbd3aff9e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Budget : les deux motions de censure examinées à l'Assemblée nationale, Mathilde Panot estime que le gouvernement doit sa \"survie à la complicité du Rassemblem…",
-   "summary": "Le RN a annoncé qu'il ne les voterait pas, après avoir obtenu satisfaction sur l'indexation de l'ensemble des pensions de retraite sur l'inflation.",
-   "link": "https://www.franceinfo.fr/politique/direct-budget-les-deux-motions-de-censure-contre-le-gouvernement-lecornu-examinees-a-9-heures-a-l-assemblee-nationale_8324550.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-11T09:46",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "9d4f43e55f350cc2",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "franceinfo",
-   "source": "franceinfo",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "\"Ce n'est que du blabla, on est toujours en colère\" : des lycéens parisiens toujours mobilisés malgré les annonces du Premier ministre",
-   "summary": "La mobilisation lycéenne s'est poursuivie cette semaine devant certains établissements. Le ministre de l'Education nationale parle d'une \"infime minorité d'élèves\".",
-   "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ce-n-est-que-du-blabla-on-est-toujours-en-colere-des-lyceens-parisiens-toujours-mobilises-malgre-les-annonces-du-premier-ministre_8220241.html#xtor=RSS-3-[lestitres]",
-   "published": "2026-12-11T09:44",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "7699408138fef63a",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Mobilisation des lycéens : plusieurs collectifs saisissent la justice contre les \"placements massifs en garde à vue\"",
-   "summary": "Plusieurs collectifs de parents et syndicats ont saisi le Conseil d'Etat ce jeudi, pour dénoncer les interventions policières disproportionnées et les placements en garde à vue massifs des lycéens, depuis le début de la mobilisation. Ils espèrent une audience dans les prochains jours.",
-   "link": "https://www.ici.fr/ile-de-france/paris-75/paris/mobilisation-des-lyceens-plusieurs-collectifs-saisissent-la-justice-contre-les-placements-massifs-en-garde-a-vue-7323446?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-11T08:18",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
    "id": "684ec2aa3966daf7",
    "zone": "firenze",
    "affects": [],
@@ -7494,78 +7512,6 @@
    "last_seen": "2026-12-12T03:24"
   },
   {
-   "id": "3e6e10ada7e9007a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Addio a sei attività in zona piazza Dalmazia. L’idea per aiutare il commercio, una busta speciale ‘griffata’ Rifredi",
-   "summary": "Firenze, 10 dicembre 2026 – Sei attività hanno chiuso nell’ultimo anno nella sola zona di piazza Dalmazia . C’è chi è andato in pensione, chi non è più riuscito a sostenere i costi di gestione e chi ha deciso di trasferirsi altrove, alla ricerca di un affitto più sostenibile. E poi ci sono quelli c…",
-   "link": "https://www.lanazione.it/firenze/cronaca/addio-a-sei-attivita-in-zona-piazza-dalmazia-lidea-per-aiutare-il-commercio-una-busta-speciale-griffata-rifredi-gxf1sq30",
-   "published": "2026-12-10T02:50",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "ba482206ed96183a",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Dalla Calabria fino ai viali, un maxi tir porterà il tram a batteria. Sarà esposto in piazza prima di entrare in attività",
-   "summary": "Firenze, 10 dicembre 2026 – Un trasporto eccezionale dalla Calabria a Firenze , quattro vagoni e una motrice da portare nel cuore della città, con tanto di chiusura temporanea dei lungarni e dei viali per consentire al mezzo pesante di raggiungere la destinazione. Palazzo Vecchio prepara l’arrivo d…",
-   "link": "https://www.lanazione.it/firenze/cronaca/nuovo-tram-batteria-n5yje0jf",
-   "published": "2026-12-10T02:00",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "aac946070216ef3c",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Il Natale a quattro zampe: Golden Retriever (e non solo) in corteo per le vie del centro",
-   "summary": "Firenze, 9 dicembre 2026 – Bandane rosse, cappellini natalizi e tanti amici a quattro zampe. Domenica 13 dicembre le strade del centro storico di Firenze si preparano ad accogliere la tradizionale passeggiata di Natale dei Golden Retriever, un appuntamento che unisce la passione per gli animali all…",
-   "link": "https://www.lanazione.it/firenze/il-natale-a-quattro-zampe-golden-retriever-e-non-solo-in-corteo-per-le-vie-del-centro-677969e1",
-   "published": "2026-12-09T19:21",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
-   "id": "47439c65de0bff53",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Fuggi fuggi in piazza Santa Maria Novella. Tenta il furto poi scappa, i cittadini provano a bloccare il ladro: “Ho sentito le urla e mi sono precipitato”",
-   "summary": "Firenze, 9 dicembre 2026 – “Fermatelo, fermatelo” . Sono circa le 10.30 di mercoledì mattina quando , in piazza Santa Maria Novella , una donna grida aiuto e un giovane corre tra i passanti. Un uomo di 70 anni lo vede arrivare e prova a sbarrargli il passo. “Io ho provato a fermarlo ma non ci sono…",
-   "link": "https://www.lanazione.it/firenze/fuggi-fuggi-in-piazza-santa-maria-novella-tenta-il-furto-poi-scappa-i-cittadini-provano-a-bloccare-il-ladro-ho-sentito-le-urla-e-mi-sono-precipitato-e3a01f4a",
-   "published": "2026-12-09T17:42",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-11T10:14"
-  },
-  {
    "id": "b01cd7b8b2ebe005",
    "zone": "sanmarino",
    "affects": [],
@@ -7600,24 +7546,6 @@
    "soon": false,
    "first_seen": "2026-12-09T13:40",
    "last_seen": "2026-12-12T03:24"
-  },
-  {
-   "id": "e6f5b5d05fd0d628",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Acceso albero di Natale in piazza del Popolo a Roma, luci in via del Corso",
-   "summary": "Luminarie per 2 km fino a piazza Venezia. Messaggio di auguri su facciata Galleria Sordi",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2026/12/08/acceso-albero-di-natale-in-piazza-del-popolo-a-roma-luci-in-via-del_fd832add-957e-40f3-b6f6-29127c594813.html",
-   "published": "2026-12-08T19:40",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-09T01:42",
-   "last_seen": "2026-12-11T10:14"
   }
  ]
 }

@@ -5,34 +5,16 @@
   "ok": true,
   "items": 20,
   "kept": 0,
-  "ms": 854,
+  "ms": 522,
   "error": ""
  },
  {
-  "id": "ansa_tos",
-  "name": "ANSA 托斯卡纳",
+  "id": "carlino_rimini",
+  "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 20,
-  "kept": 0,
-  "ms": 1104,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 34,
-  "kept": 3,
-  "ms": 1110,
-  "error": ""
- },
- {
-  "id": "ansa_er",
-  "name": "ANSA 艾米利亚-罗马涅",
-  "ok": true,
-  "items": 26,
-  "kept": 0,
-  "ms": 1115,
+  "items": 50,
+  "kept": 9,
+  "ms": 624,
   "error": ""
  },
  {
@@ -40,26 +22,44 @@
   "name": "ICI / France Bleu 埃罗省",
   "ok": true,
   "items": 40,
-  "kept": 2,
-  "ms": 346,
-  "error": ""
- },
- {
-  "id": "franceinfo",
-  "name": "franceinfo",
-  "ok": true,
-  "items": 31,
   "kept": 1,
-  "ms": 165,
+  "ms": 136,
   "error": ""
  },
  {
-  "id": "lemonde",
-  "name": "Le Monde",
+  "id": "ansa_er",
+  "name": "ANSA 艾米利亚-罗马涅",
+  "ok": true,
+  "items": 23,
+  "kept": 0,
+  "ms": 848,
+  "error": ""
+ },
+ {
+  "id": "ansa_tos",
+  "name": "ANSA 托斯卡纳",
   "ok": true,
   "items": 16,
   "kept": 0,
-  "ms": 101,
+  "ms": 852,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 30,
+  "kept": 1,
+  "ms": 856,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 96,
+  "kept": 17,
+  "ms": 928,
   "error": ""
  },
  {
@@ -68,7 +68,16 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 1389,
+  "ms": 997,
+  "error": ""
+ },
+ {
+  "id": "lemonde",
+  "name": "Le Monde",
+  "ok": true,
+  "items": 16,
+  "kept": 0,
+  "ms": 158,
   "error": ""
  },
  {
@@ -76,26 +85,17 @@
   "name": "ICI 全国",
   "ok": true,
   "items": 44,
+  "kept": 0,
+  "ms": 214,
+  "error": ""
+ },
+ {
+  "id": "franceinfo",
+  "name": "franceinfo",
+  "ok": true,
+  "items": 30,
   "kept": 1,
-  "ms": 176,
-  "error": ""
- },
- {
-  "id": "carlino_rimini",
-  "name": "Il Resto del Carlino · 里米尼",
-  "ok": true,
-  "items": 81,
-  "kept": 12,
-  "ms": 1537,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 16,
-  "ms": 1653,
+  "ms": 288,
   "error": ""
  },
  {
@@ -103,26 +103,8 @@
   "name": "Il Fatto Quotidiano",
   "ok": true,
   "items": 25,
-  "kept": 0,
-  "ms": 464,
-  "error": ""
- },
- {
-  "id": "ansa_top",
-  "name": "ANSA 头条",
-  "ok": true,
-  "items": 10,
-  "kept": 0,
-  "ms": 773,
-  "error": ""
- },
- {
-  "id": "ansa_cron",
-  "name": "ANSA 全国新闻",
-  "ok": true,
-  "items": 94,
   "kept": 1,
-  "ms": 824,
+  "ms": 178,
   "error": ""
  },
  {
@@ -131,7 +113,25 @@
   "ok": true,
   "items": 100,
   "kept": 1,
-  "ms": 1360,
+  "ms": 720,
+  "error": ""
+ },
+ {
+  "id": "ansa_top",
+  "name": "ANSA 头条",
+  "ok": true,
+  "items": 10,
+  "kept": 0,
+  "ms": 416,
+  "error": ""
+ },
+ {
+  "id": "ansa_cron",
+  "name": "ANSA 全国新闻",
+  "ok": true,
+  "items": 110,
+  "kept": 2,
+  "ms": 442,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 1579,
+  "ms": 1113,
   "error": ""
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 11116,
+  "ms": 9789,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]
