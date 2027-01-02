@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:16",
+ "updated": "2027-01-02T00:51",
  "events": [
   {
    "id": "3ed324dff10de1da",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "1d14e24583fd30af",
@@ -89,7 +89,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "49f6b8c4c4641e25",
@@ -107,7 +107,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "1eace60579e9b245",
@@ -1262,6 +1262,42 @@
    "last_seen": "2026-12-12T03:24"
   },
   {
+   "id": "4b234b73025dc23e",
+   "zone": "fr_national",
+   "affects": [],
+   "source_id": "cgt",
+   "source": "CGT 全国工会",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "OVH en grève dans tous les métiers des datacentres",
+   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
+   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
+   "published": "2027-01-02T00:51",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2026-12-23T11:56",
+   "last_seen": "2027-01-02T00:51"
+  },
+  {
+   "id": "51bbe56227d28fe8",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "ansa_cron",
+   "source": "ANSA 全国新闻",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Successo per i festeggiamenti di Capodanno in piazza, in migliaia da Milano a Palermo",
+   "summary": "Tra musica e dj set gli italiani scoprono un nuovo modo si salutare il nuovo anno",
+   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/successo-per-i-festeggiamenti-di-capodanno-in-piazza-in-migliaia-da-milano-a-palermo_ec5e8bad-f6c7-4c04-a26c-cffd86427f79.html",
+   "published": "2027-01-01T21:04",
+   "dates": "",
+   "national": true,
+   "soon": false,
+   "first_seen": "2027-01-01T19:16",
+   "last_seen": "2027-01-02T00:51"
+  },
+  {
    "id": "823895e4e6b1e41f",
    "zone": "fr_national",
    "affects": [],
@@ -1277,7 +1313,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "b5b491a73fadb314",
@@ -1295,25 +1331,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
-  },
-  {
-   "id": "4b234b73025dc23e",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "cgt",
-   "source": "CGT 全国工会",
-   "kind": "strike",
-   "severity": "medium",
-   "title": "OVH en grève dans tous les métiers des datacentres",
-   "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
-   "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2027-01-01T19:16",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-23T11:56",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "2e8d3e5f6d2f0119",
@@ -1331,7 +1349,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "a209ce11170641ca",
@@ -1349,7 +1367,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "bf6b0481ab50e104",
@@ -1367,7 +1385,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "8a63b0329360f436",
@@ -1385,7 +1403,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "25aa2c58239cac83",
@@ -1403,7 +1421,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "2ba986cfd0c003cd",
@@ -1421,25 +1439,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
-  },
-  {
-   "id": "51bbe56227d28fe8",
-   "zone": "milano",
-   "affects": [],
-   "source_id": "ansa_cron",
-   "source": "ANSA 全国新闻",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Successo per i festeggiamenti di Capodanno in piazza, in migliaia da Milano a Palermo",
-   "summary": "Tra musica e dj set gli italiani scoprono un nuovo modo si salutare il nuovo anno",
-   "link": "https://www.ansa.it/sito/notizie/cronaca/2027/01/01/successo-per-i-festeggiamenti-di-capodanno-in-piazza-in-migliaia-da-milano-a-palermo_ec5e8bad-f6c7-4c04-a26c-cffd86427f79.html",
-   "published": "2027-01-01T14:00",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "d19a8147e718fc20",
@@ -1457,7 +1457,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "38ed555c47e72194",
@@ -1493,7 +1493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T11:50",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "6469edd9dc7933b8",
@@ -1529,7 +1529,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T11:50",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "3f73bb22d2f74fe7",
@@ -1547,7 +1547,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "6e909f51da9777f5",
@@ -1583,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "1176a888d783b5a9",
@@ -1655,7 +1655,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "172125ae0c4690e5",
@@ -1673,7 +1673,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "0ff853abfef089d1",
@@ -1691,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "ed9e0807271d5920",
@@ -1709,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "63cd8ccd99856480",
@@ -1727,7 +1727,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "9448d5ca100da196",
@@ -1745,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "cb3563ead01b9fdc",
@@ -1763,7 +1763,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "9630c5a3a68ab07e",
@@ -1799,7 +1799,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "5408d9c402d16571",
@@ -1817,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "778e3f16fe15a0c3",
@@ -1835,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "f177507f24192633",
@@ -1871,7 +1871,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -1943,7 +1943,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "123ac5be9ceb4164",
@@ -1979,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "cab93ae197f339e5",
@@ -2015,7 +2015,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "fb22fb5ade56074a",
@@ -2033,7 +2033,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "8ccdd3e017b650b5",
@@ -2051,7 +2051,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "4f38545bb023ce6f",
@@ -2069,7 +2069,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "616125d7322c3415",
@@ -2087,7 +2087,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "a175172e1870e0b2",
@@ -2105,7 +2105,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "030764f6edd5e614",
@@ -2125,7 +2125,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "ff0b18c9becbaf76",
@@ -2143,7 +2143,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-30T08:41",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "29754b641d90c4dc",
@@ -2341,7 +2341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -2755,7 +2755,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -4341,7 +4341,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2027-01-01T19:16"
+   "last_seen": "2027-01-02T00:51"
   },
   {
    "id": "740133dae7c5622c",
