@@ -3,9 +3,9 @@
   "id": "carlino_rimini",
   "name": "Il Resto del Carlino · 里米尼",
   "ok": true,
-  "items": 51,
+  "items": 50,
   "kept": 9,
-  "ms": 543,
+  "ms": 406,
   "error": ""
  },
  {
@@ -14,7 +14,16 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 594,
+  "ms": 627,
+  "error": ""
+ },
+ {
+  "id": "nazione_fi",
+  "name": "La Nazione · 佛罗伦萨",
+  "ok": true,
+  "items": 100,
+  "kept": 15,
+  "ms": 1012,
   "error": ""
  },
  {
@@ -23,16 +32,7 @@
   "ok": true,
   "items": 40,
   "kept": 1,
-  "ms": 160,
-  "error": ""
- },
- {
-  "id": "ansa_lom",
-  "name": "ANSA 伦巴第",
-  "ok": true,
-  "items": 25,
-  "kept": 0,
-  "ms": 741,
+  "ms": 610,
   "error": ""
  },
  {
@@ -41,16 +41,25 @@
   "ok": true,
   "items": 13,
   "kept": 2,
-  "ms": 754,
+  "ms": 1115,
+  "error": ""
+ },
+ {
+  "id": "ansa_lom",
+  "name": "ANSA 伦巴第",
+  "ok": true,
+  "items": 25,
+  "kept": 0,
+  "ms": 1119,
   "error": ""
  },
  {
   "id": "ansa_er",
   "name": "ANSA 艾米利亚-罗马涅",
   "ok": true,
-  "items": 20,
+  "items": 21,
   "kept": 0,
-  "ms": 761,
+  "ms": 1120,
   "error": ""
  },
  {
@@ -59,7 +68,7 @@
   "ok": true,
   "items": 16,
   "kept": 0,
-  "ms": 18,
+  "ms": 28,
   "error": ""
  },
  {
@@ -68,16 +77,16 @@
   "ok": true,
   "items": 44,
   "kept": 1,
-  "ms": 35,
+  "ms": 55,
   "error": ""
  },
  {
   "id": "franceinfo",
   "name": "franceinfo",
   "ok": true,
-  "items": 30,
+  "items": 26,
   "kept": 3,
-  "ms": 107,
+  "ms": 183,
   "error": ""
  },
  {
@@ -86,7 +95,7 @@
   "ok": true,
   "items": 100,
   "kept": 2,
-  "ms": 361,
+  "ms": 656,
   "error": ""
  },
  {
@@ -94,17 +103,8 @@
   "name": "Il Fatto Quotidiano",
   "ok": true,
   "items": 25,
-  "kept": 1,
-  "ms": 153,
-  "error": ""
- },
- {
-  "id": "nazione_fi",
-  "name": "La Nazione · 佛罗伦萨",
-  "ok": true,
-  "items": 100,
-  "kept": 17,
-  "ms": 1058,
+  "kept": 0,
+  "ms": 244,
   "error": ""
  },
  {
@@ -113,16 +113,16 @@
   "ok": true,
   "items": 10,
   "kept": 0,
-  "ms": 300,
+  "ms": 529,
   "error": ""
  },
  {
   "id": "ansa_cron",
   "name": "ANSA 全国新闻",
   "ok": true,
-  "items": 108,
+  "items": 110,
   "kept": 3,
-  "ms": 411,
+  "ms": 675,
   "error": ""
  },
  {
@@ -131,7 +131,7 @@
   "ok": true,
   "items": 10,
   "kept": 1,
-  "ms": 945,
+  "ms": 1307,
   "error": ""
  },
  {
@@ -140,7 +140,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 8077,
+  "ms": 8574,
   "error": "HTTPError: HTTP Error 403: Forbidden"
  },
  {
@@ -149,7 +149,7 @@
   "ok": false,
   "items": 0,
   "kept": 0,
-  "ms": 8899,
+  "ms": 10077,
   "error": "HTTPError: HTTP Error 404: Not Found"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:51",
+ "updated": "2027-01-02T07:24",
  "events": [
   {
    "id": "3ed324dff10de1da",
@@ -35,7 +35,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "1d14e24583fd30af",
@@ -1244,24 +1244,6 @@
    "last_seen": "2026-12-13T07:44"
   },
   {
-   "id": "89fe23128e66fcd4",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "high",
-   "title": "Il postino non suona più. La rivolta del Mugello : \"Anche bollette in ritardo\"",
-   "summary": "C’era una volta il postino che suonava sempre due volte. Adesso in qualche comune del Mugello, spesso non suona più neanche una. Come a Palazzuolo sul Senio . Un disservizio che dura da tempo, con gli abitanti che se ne lamentano col sindaco. Che non ha il compito di distribuire lettere, pacchi e r…",
-   "link": "https://www.lanazione.it/firenze/cronaca/il-postino-non-suona-piu-9397e73c",
-   "published": "2026-12-10T04:47",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
    "id": "4b234b73025dc23e",
    "zone": "fr_national",
    "affects": [],
@@ -1272,12 +1254,192 @@
    "title": "OVH en grève dans tous les métiers des datacentres",
    "summary": "OVHcloud, basé à Roubaix est le premier acteur européen du cloud Des salarié·e·s de ce groupe français implanté à l'international qui fabrique ses propres serveurs et héberge nos données dans ses datacentres, dont 11 sites en France et qui réalise plus d'un milliard d'euros de chiffre d'affaires an…",
    "link": "https://www.cgt.fr/actualites/france/mobilisation-conditions-de-travail/ovh-en-greve-dans-tous-les-metiers-des-datacentres",
-   "published": "2027-01-02T00:51",
+   "published": "2027-01-02T07:23",
    "dates": "",
    "national": true,
    "soon": false,
    "first_seen": "2026-12-23T11:56",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "5510bec87b50d9bf",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Dura contestazione. Cori e striscioni: \"Firenze merita rispetto». La protesta colpisce al cuore il Viola Park",
+   "summary": "Un migliaio di persone (per la Questura, almeno il triplo per gli organizzatori...), sotto il nubifragio e nel giorno di Capodanno, per ricordare alla Fiorentina quanto sia grave la situazione nella quale si è cacciata. Un’immagine che farà riflettere tutti, dal presidente Giuseppe Commisso all’ult…",
+   "link": "https://www.lanazione.it/firenze/sport/dura-contestazione-cori-e-striscioni-f73b29e3",
+   "published": "2027-01-02T07:15",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "603730c30decda0f",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Capodanno, è qui la festa: \"Siamo tra le piazze d’Italia\". Brindano anche gli alberghi",
+   "summary": "È qui la festa. Rimini si conferma una delle piazze del Capodanno. Anche senza i i grandi concerti che hanno fatto da colonna sonora in altre città italiane. La formula del Capodanno diffuso , con piazze, teatri e altri luoghi della cultura animati da deejay e concerti, ha funzionato. La musica è s…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/capodanno-e-qui-la-festa-7a03e4d8",
+   "published": "2027-01-02T06:10",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "e778c6cf9154f196",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Un’onda viola di protesta. Migliaia sotto il nubifragio: \"Fermate questo circo\"",
+   "summary": "Né l’enorme nubifragio, né il blocco di viale Europa che ha ostacolato e non poco le adesioni alla manifestazione. E neppure l’influenza che in questi giorni ha decimato Firenze sono bastati per placare l’onda viola di una protesta mai vista negli ultimi anni. Una contestazione trasversale (contro…",
+   "link": "https://www.lanazione.it/firenze/cronaca/unonda-viola-di-protesta-migliaia-8d8ab6f1",
+   "published": "2027-01-02T06:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "c1cfd957849c551a",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Strade e piazze ancora chiuse. Da oggi le prime aperture",
+   "summary": "Ultime ore di divieti e limitazioni alla circolazione in alcune delle principali piazze cittadine interessate dalle manifestazioni del Capodanno più lungo del mondo . Dopo i festeggiamenti di San Silvestro, restano infatti in vigore alcuni dei provvedimenti adottati dall’amministrazione comunale pe…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/strade-e-piazze-ancora-chiuse-29422a76",
+   "published": "2027-01-02T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "b1e343eb921ddce2",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Dai tumulti del ‘90 per Baggio ai 35mila contro Cecchi Gori",
+   "summary": "A Firenze il calcio non è mai stato soltanto una questione di novanta minuti. È identità cittadina, orgoglio rinascimentale, un patto viscerale tra una piazza esigente e la propria squadra. Nei suoi cento anni di storia, la Fiorentina ha vissuto trionfi indimenticabili, ma anche fratture profonde.…",
+   "link": "https://www.lanazione.it/firenze/cronaca/dai-tumulti-del-90-per-ff65f5d5",
+   "published": "2027-01-02T05:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "d9841e7521524fde",
+   "zone": "milano",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Elio infiamma piazzale della Resistenza. Bagno di folla",
+   "summary": "Un vero ‘bagno di folla’ per Elio e le Storie Tese . Circa 7mila persone hanno salutato l’arrivo dell’anno nuovo, in piazzale della Resistenza, con il concerto della band milanese che ha portato sul palco il suo inconfondibile mix di virtuosismo musicale, divertimento e creatività, attraversando ge…",
+   "link": "https://www.lanazione.it/firenze/cronaca/elio-infiamma-piazzale-e843e22c",
+   "published": "2027-01-02T05:34",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "741fdbde76677006",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Boom di furti in casa. L’appello dei residenti: \"Ci sentiamo assediati. Servono più pattuglie\"",
+   "summary": "Sei furti nelle case nel giro di pochi giorni. Perticara è nella morsa dei ladri. Solo nell’ultimo mese, nella frazione di Novafeltria, si sono registrati 6 colpi nelle abitazioni. La sequenza di colpi ha fatto salire la preoccupazione tra i residenti e ha spinto uno di loro a lanciare un appello a…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/boom-di-furti-in-casa-0853c5aa",
+   "published": "2027-01-02T05:02",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "8ccab2dd8d3081f9",
+   "zone": "rimini",
+   "affects": [],
+   "source_id": "carlino_rimini",
+   "source": "Il Resto del Carlino · 里米尼",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "Migliaia in festa in piazza: \"DiscoBorgo è la formula vincente del Capodanno\"",
+   "summary": "Non c’è stato bisogno di un grande palco per far ballare tutti... A Santarcangelo il palcoscenico è stata la città stessa. Il Capodanno diffuso , con la formula di ‘ DiscoBorgo ’ – firmata da ‘Citta viva’ insieme a FoCuS e con il sostegno del Comune – , è stato capace anche stavolta di trasformare…",
+   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/migliaia-in-festa-in-piazza-30d24e40",
+   "published": "2027-01-02T04:54",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "8ca3854e6d53601b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "strike",
+   "severity": "medium",
+   "title": "Panzano, la scuola Rodari riapre dopo i lavori: efficienza e sicurezza per trenta bambini",
+   "summary": "greve in chianti La scuola dell’infanzia Gianni Rodari di Panzano in Chianti riapre le porte il 7 gennaio ai suoi trenta alunni, al termine dei lavori di riqualificazione energetica e adeguamento sismico. L’inaugurazione ufficiale dell’edificio di via dei Macelli è fissata per il giorno dell’Epifan…",
+   "link": "https://www.lanazione.it/firenze/cronaca/panzano-la-scuola-rodari-riapre-cd7b9b77",
+   "published": "2027-01-02T04:47",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
+  },
+  {
+   "id": "110a1399f7350e9b",
+   "zone": "firenze",
+   "affects": [],
+   "source_id": "nazione_fi",
+   "source": "La Nazione · 佛罗伦萨",
+   "kind": "protest",
+   "severity": "medium",
+   "title": "LuisaViaRoma, omologato il concordato. Boutique salve e ristori ai dipendenti",
+   "summary": "Firenze Il tribunale di Firenze ha omologato il concordato semplificato di LuisaViaRoma , spa proprietaria in Toscana di sei negozi di moda di lusso, e uno a New York, e di un avviato sito di e-commerce conosciuto in tutto il mondo. Il piano, approvato dai giudici Cristian Soscia, Rosa Selvarolo e…",
+   "link": "https://www.lanazione.it/firenze/cronaca/luisaviaroma-omologato-il-concordato-boutique-262982a5",
+   "published": "2027-01-02T04:19",
+   "dates": "",
+   "national": false,
+   "soon": false,
+   "first_seen": "2027-01-02T07:23",
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "51bbe56227d28fe8",
@@ -1295,7 +1457,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "823895e4e6b1e41f",
@@ -1313,7 +1475,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "b5b491a73fadb314",
@@ -1331,7 +1493,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "2e8d3e5f6d2f0119",
@@ -1349,7 +1511,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "a209ce11170641ca",
@@ -1367,7 +1529,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "bf6b0481ab50e104",
@@ -1385,7 +1547,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "8a63b0329360f436",
@@ -1403,7 +1565,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "25aa2c58239cac83",
@@ -1421,7 +1583,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "2ba986cfd0c003cd",
@@ -1439,7 +1601,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T19:16",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "d19a8147e718fc20",
@@ -1493,7 +1655,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2027-01-01T11:50",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "6469edd9dc7933b8",
@@ -1529,7 +1691,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2027-01-01T11:50",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "3f73bb22d2f74fe7",
@@ -1547,7 +1709,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "6e909f51da9777f5",
@@ -1583,7 +1745,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "1176a888d783b5a9",
@@ -1655,7 +1817,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "172125ae0c4690e5",
@@ -1673,7 +1835,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "0ff853abfef089d1",
@@ -1691,7 +1853,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "ed9e0807271d5920",
@@ -1709,7 +1871,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "63cd8ccd99856480",
@@ -1727,7 +1889,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "9448d5ca100da196",
@@ -1745,7 +1907,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "cb3563ead01b9fdc",
@@ -1763,7 +1925,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T17:51",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "9630c5a3a68ab07e",
@@ -1799,7 +1961,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "5408d9c402d16571",
@@ -1817,7 +1979,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "778e3f16fe15a0c3",
@@ -1835,7 +1997,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-31T10:00",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "f177507f24192633",
@@ -1871,7 +2033,7 @@
    "national": true,
    "soon": false,
    "first_seen": "2026-12-30T16:31",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "233da7c90f4c63e5",
@@ -2341,7 +2503,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-29T13:03",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "e6e0666b57f9bb48",
@@ -2755,7 +2917,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-28T12:58",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "e61a8f57be9eb9ed",
@@ -4341,7 +4503,7 @@
    "national": false,
    "soon": false,
    "first_seen": "2026-12-21T17:52",
-   "last_seen": "2027-01-02T00:51"
+   "last_seen": "2027-01-02T07:23"
   },
   {
    "id": "740133dae7c5622c",
@@ -7440,60 +7602,6 @@
    "last_seen": "2026-12-14T10:42"
   },
   {
-   "id": "72f5fcd4952ac866",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Vers une nouvelle journée de manifestation le 19 décembre, l'ampleur de la mobilisation incertaine",
-   "summary": "Lancés sur les réseaux sociaux, les appels à manifester samedi 19 décembre partout en France se multiplient. Gilets jaunes, lycéens et Solidaires prévoient d'être dans la rue, mais l'ampleur de la mobilisation et la position de plusieurs syndicats restent incertaines.",
-   "link": "https://www.ici.fr/infos/societe/vers-une-nouvelle-journee-de-manifestation-le-19-decembre-l-ampleur-de-la-mobilisation-incertaine-9258130?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-11T21:29",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
-   "id": "b299a34e1ac4dfff",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Assassinat d'un couple d'octogénaires en Sarthe : la culpabilité et la colère de la famille des victimes",
-   "summary": "La cour d'assises de la Sarthe se concentre ce vendredi, sur la mort d'Alain Pacouret, au quatrième jour du procès du double assassinat d'un couple d'octogénaires à Chahaignes, en décembre 2023 et janvier 2024. La famille des victimes a aussi été entendue, ce vendredi après-midi.",
-   "link": "https://www.ici.fr/pays-de-la-loire/sarthe-72/chahaignes/double-assassinat-d-un-couple-d-octogenaires-en-sarthe-la-culpabilite-et-la-colere-de-la-famille-des-victimes-8921354?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-11T20:57",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
-   "id": "c3a6fe0ac3597ea8",
-   "zone": "fr_national",
-   "affects": [],
-   "source_id": "ici_nat",
-   "source": "ICI 全国",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "VIDÉO - \"Des paillettes dans les yeux des enfants\": de nombreux défilés de tracteurs illuminés en Loire-Atlantique",
-   "summary": "D'un ou deux défilés il y a trois-quatre ans, on est passé à des dizaines de parades de tracteurs illuminés pour Noël en Loire-Atlantique et Vendée cette année ! La plupart sont organisés par les Jeunes Agriculteurs pour valoriser leur métier, et les premiers s'élancent ce vendredi 11 décembre.",
-   "link": "https://www.ici.fr/pays-de-la-loire/loire-atlantique-44/video-des-paillettes-dans-les-yeux-des-enfants-de-nombreux-defiles-de-tracteurs-illumines-en-loire-atlantique-2540441?at_medium=lien_RSS&at_locale=56",
-   "published": "2026-12-11T18:06",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
    "id": "8341d619a4f898d2",
    "zone": "montpellier",
    "affects": [],
@@ -7528,42 +7636,6 @@
    "soon": false,
    "first_seen": "2026-12-12T03:24",
    "last_seen": "2026-12-14T10:42"
-  },
-  {
-   "id": "0895e69b3eb4b572",
-   "zone": "it_national",
-   "affects": [],
-   "source_id": "ilfatto",
-   "source": "Il Fatto Quotidiano",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Giovani e politica: una generazione in piazza per il futuro, raccontata sul mensile MillenniuM",
-   "summary": "Sentiamo dire che ormai ai giovani la politica non interessa più. Ma è davvero così? Il nuovo numero di MillenniuM , il mensile diretto da Peter Gomez, vi porta nel cuore delle proteste giovanili che hanno infiammato l’Europa negli ultimi mesi, ma che hanno radici più profonde, basti pensare alla g…",
-   "link": "https://www.ilfattoquotidiano.it/2026/12/11/giovani-e-politica-una-generazione-in-piazza-per-il-futuro-raccontata-sul-mensile-millennium/8593407/",
-   "published": "2026-12-11T17:19",
-   "dates": "",
-   "national": true,
-   "soon": false,
-   "first_seen": "2026-12-12T03:24",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
-   "id": "1cc3cdd52ec92fdc",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Présidentielle 2027 : ni l’Élysée ni Matignon ? Pourquoi Jordan Bardella pourrait perdre le poste de Premier ministre en cas de victoire de Marine Le Pen",
-   "summary": "Les tensions au sein du Rassemblement national s’intensifient depuis que Marine Le Pen a annoncé sa candidature à la présidentielle. Les divergences idéologiques, mais surtout la nécessité de passer des alliances à...",
-   "link": "https://www.midilibre.fr/2026/12/11/presidentielle-2027-ni-lelysee-ni-matignon-pourquoi-jordan-bardella-pourrait-perdre-le-poste-de-premier-ministre-en-cas-de-victoire-de-marine-le-pen-13696557.php",
-   "published": "2026-12-11T10:24",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-11T10:14",
-   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "684ec2aa3966daf7",
@@ -7620,24 +7692,6 @@
    "last_seen": "2026-12-12T18:40"
   },
   {
-   "id": "dbdb64e4f464d0fa",
-   "zone": "montpellier",
-   "affects": [],
-   "source_id": "midilibre",
-   "source": "Midi Libre",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "En 1942, le jour de l’Assemblée du Désert à Mialet, des juifs cachés dans \"les autocars du salut\"",
-   "summary": "Série Le Refuge juif en Cévennes (1/4) – Des bus affrétés le 6 septembre 1942 étaient remplis pour partie de clandestins pourchassés. Le début officiel de la riposte protestante face à Vichy et aux nazis. Et...",
-   "link": "https://www.midilibre.fr/2026/12/10/en-1942-le-jour-de-lassemblee-du-desert-a-mialet-des-juifs-caches-dans-les-autocars-du-salut-13694718.php",
-   "published": "2026-12-10T18:34",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
    "id": "1e22b7943f4aaf53",
    "zone": "firenze",
    "affects": [],
@@ -7654,42 +7708,6 @@
    "soon": false,
    "first_seen": "2026-12-10T20:12",
    "last_seen": "2026-12-12T18:40"
-  },
-  {
-   "id": "79e4ece8ff3ccbdb",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Fuggi fuggi, urla, caos . Tenta il furto e poi scappa. Ladro fermato dai passanti",
-   "summary": "\"Fermatelo, fermatelo\". Sono circa le 10.30 di ieri mattina quando, in piazza Santa Maria Novella , una donna grida aiuto e un giovane corre tra i passanti. Un uomo di 70 anni lo vede arrivare e prova a sbarrargli il passo. \"Io ho provato a fermarlo ma non ci sono riuscito\". Sono stati attimi conci…",
-   "link": "https://www.lanazione.it/firenze/cronaca/fuggi-fuggi-urla-caos-6ba5dcbb",
-   "published": "2026-12-10T05:41",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
-   "id": "bf8a20f845540db6",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Doppio passo avanti nei soccorsi. Ambulanza e un mezzo nuovo",
-   "summary": "fiesole Un doppio passo avanti per il soccorso, l’inclusione e la vicinanza concreta alla comunità. Sabato, in piazza dei Mezzadri, la Fratellanza Popolare Valle del Mugnone inaugurerà una nuova ambulanza e un nuovo mezzo attrezzato per i servizi sociali e il trasporto disabili . L’iniziativa si in…",
-   "link": "https://www.lanazione.it/firenze/cronaca/doppio-passo-avanti-nei-soccorsi-2fce0ed6",
-   "published": "2026-12-10T05:04",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T20:12",
-   "last_seen": "2026-12-12T03:24"
   },
   {
    "id": "3a718bf367f6f20e",
@@ -7728,24 +7746,6 @@
    "last_seen": "2026-12-12T18:40"
   },
   {
-   "id": "67523ef56f3d4c99",
-   "zone": "firenze",
-   "affects": [],
-   "source_id": "nazione_fi",
-   "source": "La Nazione · 佛罗伦萨",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Intesa Sanpaolo, piano per i territori: \"A Siena tre direzioni regionali. Qui il presidio per il Centro Italia\"",
-   "summary": "FIRENZE Siena e Firenze acquistano peso nella geografia del primo gruppo bancario italiano. Mentre rilancia l’offerta pubblica di acquisto e scambio su Monte dei Paschi di Siena, Intesa Sanpaolo ridisegna la propria organizzazione commerciale, rafforzando il presidio in Toscana. Dall’inizio del 202…",
-   "link": "https://www.lanazione.it/firenze/cronaca/intesa-sanpaolo-piano-per-32ceaf10",
-   "published": "2026-12-10T04:27",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-10T04:34",
-   "last_seen": "2026-12-12T03:24"
-  },
-  {
    "id": "b01cd7b8b2ebe005",
    "zone": "sanmarino",
    "affects": [],
@@ -7762,24 +7762,6 @@
    "soon": false,
    "first_seen": "2026-12-10T04:34",
    "last_seen": "2026-12-19T08:34"
-  },
-  {
-   "id": "32210144ec89c51d",
-   "zone": "sanmarino",
-   "affects": [],
-   "source_id": "carlino_rimini",
-   "source": "Il Resto del Carlino · 里米尼",
-   "kind": "protest",
-   "severity": "medium",
-   "title": "Lavoro e maternità, l’allarme dell’Usl: \"Giovani donne vengono scartate ai colloqui\"",
-   "summary": "Un muro invisibile, ma ancora troppo solido continua a sbarrare la strada dell’occupazione alle giovani donne sul Titano. A lanciare l’allarme è l’Unione sammarinese lavoratori, che raccoglie le testimonianze di tante ragazze, spesso laureate, alle prese con una ricerca d’impiego che si trasforma i…",
-   "link": "https://www.ilrestodelcarlino.it/rimini/cronaca/lavoro-e-maternita-lallarme-dellusl-3aecec19",
-   "published": "2026-12-09T04:18",
-   "dates": "",
-   "national": false,
-   "soon": false,
-   "first_seen": "2026-12-09T13:40",
-   "last_seen": "2026-12-12T03:24"
   }
  ]
 }
